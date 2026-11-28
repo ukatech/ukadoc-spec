@@ -2,24 +2,25 @@
 
 **カテゴリ:** internal_system
 
-返回调用内置模块函数的方法（位置参数的数量、接受的选项、按名称选择的候选项）。<br />
-内置模块函数收到未知选项或未知算法名称时，会以 400（`invalid parameter`或`unsupported algorithm`）失败。在较旧的 SSP 中使用新增选项或算法时，就会出现这种情况。事先通过此函数查询，即可在不调用函数的情况下判断是否可用。[ListFunctions](internal_system.ListFunctions.md)只会回答函数是否存在。
+返回内置模块函数的调用方式（位置参数数量、接受的选项、按名称选择的候选值）。<br />
+向内置模块的函数传递未知选项或未知算法名称时，会以400（`invalid parameter`或`unsupported algorithm`）失败。在旧版SSP中使用新版SSP增加的选项或算法时就会发生这种情况。通过此函数预先查询，即可不调用函数而判断其是否可用。[ListFunctions](internal_system.ListFunctions.md)只能查询函数是否存在。
 
-- **Argument1**: 模块名（不区分大小写）
-- **Argument2**: 函数名（不区分大小写）
+- **Argument1**: 模块名称（不区分大小写）
+- **Argument2**: 函数名称（不区分大小写）
 
-名称不是内置模块的名称（包括兼容模块）时返回 400（`unknown module`）；函数名不属于该模块时返回 400（`unknown function`）。任一参数缺失时返回 400（`invalid parameter`）。
+未注册的名称返回400（`unknown module`），模块中不存在的函数名返回400（`unknown function`）。缺少其中任一项时返回400（`invalid parameter`）。<br />
+\[SSP 2.9.40\] [兼容模块](../compat.md)没有按函数区分的位置参数或选项（只有与原作相同的`Argument0`和`Argument1`及后续参数，也不接受`--async`），因此无法提供结果，返回400（`unsupported module`）。不检查函数名。兼容模块的命令名可通过[ListFunctions](internal_system.ListFunctions.md)查询。在SSP 2.9.39及以前版本中，兼容模块也返回400（`unknown module`）。
 
 结果如下。
 
-- **Result**: 函数名（规范拼写）。
-- **Value0**: 位置参数的最大数量。即从`Argument1`开始、可置于选项之前的参数数量。位置参数数量可变的函数（例如`internal_file`的`MediaInfo`）中，此值为上限。
+- **Result**: 函数名称（规范拼写）。
+- **Value0**: 位置参数的最大数量。即`Argument1`及后续参数中可放在选项之前的数量。对于位置参数数量可变的函数（如`internal_file`的`MediaInfo`），这是其上限。
 - **Value1**: 必需的位置参数数量。
-- **Value2**: 位置参数数量可变时为`1`，固定时为`0`。对于可变参数函数，从第二个位置参数开始，遇到第一个以`--`开头的值后，其后的内容会作为选项读取（[通用规则](../internal.md#関数と引数)）。
-- **Value3**: 以逗号分隔列出的可接受选项名称。不加`--`。包括所有函数都接受的`async`。形如`--数据名-in=`的选项（例如`data-in`、`key-in`）也会原样列出。
-- **Value4以降**: 如果参数或选项需要从固定候选项中选择，则每项对应一个值。格式为`名称=候选项|候选项|…`，名称为位置参数时是`Argument1`等（与请求中的`ArgumentN`编号相同），选项时是`--digest`等。候选项的拼写与各函数说明中列出的名称相同。对于可选名称不固定的函数，不会返回Value4及后续值。
+- **Value2**: 位置参数数量可变时为`1`，数量固定时为`0`。参数数量可变的函数从第二个位置参数开始，将第一个以`--`开头的值及其后续内容解析为选项（[通用约定](../internal.md#関数と引数)）。
+- **Value3**: 接受的选项名称，以逗号分隔。不带`--`。包含所有函数都接受的`async`。`--データ名-in=`形式的选项（如`data-in`、`key-in`）也按原样列出。
+- **Value4以降**: 如果有从固定候选值中选择的参数或选项，每一项占一个值。格式为`名前=候補|候補|…`，名称对于位置参数为`Argument1`等（编号与请求中的`ArgumentN`相同），对于选项为`--digest`等。候选值的拼写与各函数说明中列出的名称相同。没有固定可选名称的函数不包含Value4及后续值。
 
-形如`--out=`或`--data-in=`的名称（[通用规则](../internal.md#バイト列の入力の形式)）以及[Format](../internal_time/internal_time.Format.md)的格式名称不包含在候选项中。
+`--out=`和`--data-in=`等格式的名称（[通用约定](../internal.md#バイト列の入力の形式)）以及[Format](../internal_time/internal_time.Format.md)的格式名称不包含在候选值中。
 
 ## 記述例
 
@@ -36,6 +37,6 @@ Argument2: KeyAgreement
 → Value4: Argument1=secp256k1|x25519|p256
 ```
 
-根据此结果，可以通过用`=`和`|`拆分`Value4`，检查其中是否包含`x25519`，来判断`x25519`是否可用。
+根据此结果，可将`Value4`按`=`和`|`分割，判断是否包含`x25519`，从而确定`x25519`是否可用。
 
 **対応:** SSP 2.9.27

@@ -1,11 +1,12 @@
 # internal_system
 
-A list of built-in modules and how to call their functions. Use this to check from a script which functions are available and which options and algorithm names can be used.<br />
-Only modules whose names begin with `internal_` appear in the list ([compatibility modules](../compat.md) do not appear).<br />
-The results of `ListModules` / `ListFunctions` are comma-separated in `Result`, with one item each from `Value0` onward. The order has no meaning.
+Lists built-in modules and describes how to call their functions. Use it from scripts to check which functions, options, and algorithm names are available.<br />
+`ListModules` returns only modules whose names begin with `internal_`. \[SSP 2.9.40\] Use `ListModulesCompat` to check the names of [compatibility modules](../compat.md).<br />
+The results of `ListModules` / `ListModulesCompat` / `ListFunctions` are returned as a comma-separated list in `Result` and individually in `Value0` onward. The order has no significance.
 
 ## 一覧
 
 - [ListModules](internal_system.ListModules.md)
+- [ListModulesCompat](internal_system.ListModulesCompat.md)
 - [ListFunctions](internal_system.ListFunctions.md)
 - [Describe](internal_system.Describe.md)

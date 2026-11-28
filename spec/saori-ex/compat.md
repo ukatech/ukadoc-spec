@@ -5,6 +5,8 @@ SSPはよく使われていた次のSAORI DLLの互換の機能を内蔵して�
 
 `houchi` `clipcopy` `textcopy` `saori_ip` `saori_cpuid` `mciaudio` `cpuusage` `httpc` `string` `hanayu` `osuwari`（`osuwari`は \[SSP 2.9.33\]）
 
+\[SSP 2.9.40\] 互換モジュールの名前は、[internal_system](internal_system/index.md)の[ListModulesCompat](internal_system/internal_system.ListModulesCompat.md)で、命令名は[ListFunctions](internal_system/internal_system.ListFunctions.md)で、Direct SSTPから調べられます。
+
 \[SSP 2.9.40\] `dsaudio`は、これらと違ってDLLのloadを内蔵の機能に差し替えません。Direct SSTPから`Module: dsaudio`で呼ぶときだけ使えます（ゴーストが`dsaudio.dll`を持っていれば、本物のDLLが読まれます）。
 
 - Direct SSTPには`load` / `unload`が無いので、ゴーストごとに状態を持つもの（`mciaudio` / `httpc` / `string` / `hanayu` / `dsaudio`）は、そのゴーストの最初の呼び出しで用意し、ゴーストの終了（SHIORIの再読み込みを含む）で捨てます。DLLとしてloadしたものとは状態を共有しません。

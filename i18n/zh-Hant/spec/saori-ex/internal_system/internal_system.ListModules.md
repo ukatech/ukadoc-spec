@@ -2,7 +2,8 @@
 
 **カテゴリ:** internal_system
 
-傳回內建模組名稱清單（也包含`internal_system`本身）。
+回傳內建模組的名稱清單（包含 `internal_system` 本身）。<br />
+只會回傳名稱以 `internal_` 開頭的模組，不包含[相容模組](../compat.md)。相容模組的名稱可透過 [ListModulesCompat](internal_system.ListModulesCompat.md) 查詢。
 
 - **引數**: 無
 

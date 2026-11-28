@@ -2,9 +2,10 @@
 
 **カテゴリ:** internal_system
 
-Returns a list of the names of built-in modules (including `internal_system` itself).
+Returns a list of built-in module names (including `internal_system` itself).<br />
+Only modules whose names begin with `internal_` are returned. [Compatibility modules](../compat.md) are not included. Use [ListModulesCompat](internal_system.ListModulesCompat.md) to check their names.
 
-- **引数**: None
+- **Arguments**: None
 
 ## 記述例
 

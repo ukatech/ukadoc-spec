@@ -2,7 +2,8 @@
 
 **カテゴリ:** internal_system
 
-内蔵モジュールの名前の一覧を返す（`internal_system`自身も含む）。
+内蔵モジュールの名前の一覧を返す（`internal_system`自身も含む）。<br />
+返るのは名前が`internal_`で始まるモジュールだけである。[互換モジュール](../compat.md)は出ない。その名前は[ListModulesCompat](internal_system.ListModulesCompat.md)で調べる。
 
 - **引数**: なし
 

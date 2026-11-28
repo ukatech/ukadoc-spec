@@ -8,7 +8,8 @@
 - **Argument1**: モジュール名（大文字小文字は区別しない）
 - **Argument2**: 関数名（大文字小文字は区別しない）
 
-内蔵モジュールでない名前（互換モジュールを含む）は400（`unknown module`）、そのモジュールに無い関数名は400（`unknown function`）。どちらかが足りなければ400（`invalid parameter`）。
+登録のない名前は400（`unknown module`）、そのモジュールに無い関数名は400（`unknown function`）。どちらかが足りなければ400（`invalid parameter`）。<br />
+\[SSP 2.9.40\] [互換モジュール](../compat.md)は、関数ごとの位置引数やオプションを持たない（原作どおりの`Argument0`と`Argument1`以降だけで、`--async`も受けない）ので、答えられない。400（`unsupported module`）になる。関数名は見ない。互換モジュールの命令名は[ListFunctions](internal_system.ListFunctions.md)で調べられる。SSP 2.9.39以前は、互換モジュールも400（`unknown module`）だった。
 
 結果は次のとおり。
 
