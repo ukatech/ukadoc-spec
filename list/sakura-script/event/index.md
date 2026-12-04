@@ -37,6 +37,7 @@
 - [`\![set,othersurfacechange,trueかfalse]`](bang-set-othersurfacechange-true-false.md)
 - [`\![raise,イベント名,r0,r1,r2...]`](bang-raise-r0-r1-r2.md)
 - [`\![embed,イベント名,r0,r1,r2...]`](bang-embed-r0-r1-r2.md)
+- [`\![embedrestart,イベント名,r0,r1,r2...]`](bang-embedrestart-r0-r1-r2.md)
 - [`\![timerraise,時間,繰り返すか否か,イベント名,r0,r1,r2...]`](bang-timerraise-r0-r1-r2.md)
 - [`\![raiseother,ゴースト名,イベント名,r0,r1,r2...]`](bang-raiseother-r0-r1-r2.md)
 - [`\![timerraiseother,時間,繰り返すか否か,ゴースト名,イベント名,r0,r1,r2...]`](bang-timerraiseother-r0-r1-r2.md)

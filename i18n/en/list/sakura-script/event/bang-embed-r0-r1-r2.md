@@ -2,13 +2,15 @@
 
 **カテゴリ:** Event command
 
-A special tag that **“embeds”** an event's result in this tag within the currently executing script.<br />
-The options are used in the same way as for `\![raise]`; the third and subsequent arguments are stored in Reference0 onward, in order.
+A special tag that **embeds** the result of an event in place of this tag in the currently running script.<br />
+The options work the same way as in `\![raise]`: the third and subsequent arguments are stored in Reference0 and subsequent references, in order.
 
-When the `\![embed]` tag is encountered during execution, the specified event is called. If it returns a result, the entire `\![embed]` tag is replaced with the result string, and script execution resumes from the first character of the replacement string.<br />
-(This feature provides a broader, more general-purpose mechanism for synchronous SAORI calls during Satori execution.)
+When a running script encounters an `\![embed]` tag, it calls the specified event. If a result (Result) is returned, the entire `\![embed]` tag is replaced with the result string, and script execution continues from the first character of that string.<br />
+(This feature provides a more general and broadly applicable version of Satori's synchronous SAORI call mechanism, "sync", during script execution.)
 
-This was initially implemented for use with the property system as a way to call the property system, which does not itself return a result, and then use the result in the immediately following `\![embed]` tag to dynamically change processing, all “within a single script execution.” However, there is no such restriction in particular; this feature can be used whenever you want to perform some processing in sync with script execution.
+After replacement, the executed portion remains in the script. For scripts that run for a long time by repeatedly using `\![embed]`, use [`\![embedrestart]`](bang-embedrestart-r0-r1-r2.md) to prevent the script from growing. \[SSP 2.9.43～\]
+
+This was originally implemented for use with the property system: the property system call itself returns no result, and an `\![embed]` tag placed immediately after it dynamically changes the processing according to the result within a single script execution. However, it is not restricted to that use and can be used whenever processing needs to run synchronously with script execution.
 
 **対応:** SSP / Ninix
 
