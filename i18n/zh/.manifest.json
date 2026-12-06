@@ -1,5 +1,5 @@
 {
-"INDEX.md": "ba3a24ed00804fd4d022f64b339440f03d70427bf8f29a5e0058c1dd43b44d48",
+"INDEX.md": "542148cbc8dd817f73dd9cddd7444391f728cc344844346128045041d49bf2b0",
 "descript/balloon/balloonsoption/arrow.filename.md": "64eb7eee309b858c40f2141e13689c44f5739930e129877f1837ff410f80039e",
 "descript/balloon/balloonsoption/balloons-s-txt-balloonk-s-txt.md": "278f458b5964ada60e49dd920d3f31f6a2ac64c8407a43f8ba006c823091b876",
 "descript/balloon/balloonsoption/clickwaitmarker.filename.md": "119638489ce0abd2b86786e9afaa496681e1ae4a9f9a28bd0969d07dc35fdbe1",
@@ -2067,9 +2067,9 @@
 "spec/web/index.md": "297de8911cfe94fa9f383ebfd928cb63c2fc629e3af0d205ea67b5c3f81c62c0",
 "spec/web/x-ukagaka-link.md": "2eeb2783a54cb9451784c49a3bf4f5083aaad5b6b6949968b1f2fd7c595a43a1",
 "templates/frame-close.html": "90783df4f4ec8c7fa56d2541d060d5247179823bd1e4b8d01c213c6053b2b5f7",
-"templates/menu-header.html": "a908ce4f1039329c4990dcb3c1071f1025341faa3994c2c96510583d0f8219a2",
+"templates/menu-header.html": "3344e5cc2dcc91eac3799c1adae887e1a7ed0b0f9216e7f6e6f0a2e5f8335fa2",
 "templates/navigation.html": "795865feab442ef38b2421879d04a7ebc0ab2f751688b6789660ed34ba2022d1",
 "templates/search-main.html": "9cb426e4755db65e7adfe409872f4f221229fa7101a17656574f6d1db69aa0f6",
-"templates/sidemenu.html": "5fe652f11a043c92329a45d0640e24f995f82c3cabec5d724466a2955b2b3603",
+"templates/sidemenu.html": "8de88e0f5a981b7dd9bc45cd63ae918e4285ff6f7b8799fc5f229be263e81e4a",
 "templates/target-ghost.html": "bdd19178d644e3a3f6dd15df09ee3d326608f72cc25b4890eff4b5ba4d3edc89"
 }

@@ -127,6 +127,7 @@
 - [DLL](spec/dll.md)
 - [FMO/Mutex](spec/fmo-mutex/index.md)
 - [Web関連](spec/web/index.md)
+- [metainfo-standard（外部サイト）](https://github.com/ukatech/metainfo-standard)
 - [仕様メモ（外部サイト）](http://emily.shillest.net/specwiki/index.php?%E4%BB%95%E6%A7%98%E3%83%A1%E3%83%A2)
 
 ### HowTo

@@ -1,72 +1,72 @@
-# UKADOC Home
+# UKADOC Home Page
 
 ## About ukadoc
 
-This document collection is edited by the [UKADOC project](https://github.com/ukatech/ukadoc-spec), a project that consolidates specification documents related to Ukagaka.
+This collection of documents is edited by the [UKADOC project](https://github.com/ukatech/ukadoc-spec), a project to consolidate Ukagaka-related specifications.
 
-*The documents here are treated as the official documentation for [SSP](http://ssp.shillest.net/).*
+*The documents here are treated as official documentation for [SSP](http://ssp.shillest.net/).*
 
-Please send reports of errors, questions, opinions, requests, and information to [Bugtra Research Institute ToDo](http://ssp.shillest.net/bts/?project=misc&action=top).
+Please submit corrections, questions, opinions, requests, and information to [BugTra Laboratory ToDo](http://ssp.shillest.net/bts/?project=misc&action=top).
 
-If you would like to propose adding or revising a specification or event but are not familiar with using GitHub or git, you do not need to create a pull request. Post the details to [Bugtra Research Institute ToDo](http://ssp.shillest.net/bts/?project=misc&action=top) or a [GitHub Issue](https://github.com/ukatech/ukadoc-spec/issues), and we will handle it.
+If you want to propose additions or changes to specifications or events but are unfamiliar with GitHub or git, you do not need to create a pull request. Submit the details to [BugTra Laboratory ToDo](http://ssp.shillest.net/bts/?project=misc&action=top) or a [GitHub Issue](https://github.com/ukatech/ukadoc-spec/issues), and we will take care of it.
 
-Administrator: [UKADOC Project](https://github.com/ukatech/ukadoc-spec)
+Maintainer: [UKADOC Project](https://github.com/ukatech/ukadoc-spec)
 
 Banner for linking:
 
 ![ukadoc banner](assets/image/ukadoc_banner1.png)
 
-The text on this site is available under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ja) license. You are free to quote, reproduce, and modify it, not only for ghost creation. If you do, please credit the original author by naming this project (UKADOC project) or linking to this site.
+The text on this site is available under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ja). You are free to quote, redistribute, and modify it, not only for ghost development. When doing so, please credit the original author by naming this project (UKADOC project) or linking to this site.
 
-> An archive containing this site's HTML, CSS, JS, and images is available as [ukadoc-spec-offline.zip](https://ukatech.shillest.net/ukadoc-spec/ukadoc-spec-offline.zip) for offline reading. Extract it and open `ukadoc-spec/index.html`.
+> For offline reading, [ukadoc-spec-offline.zip](https://ukatech.shillest.net/ukadoc-spec/ukadoc-spec-offline.zip) contains the site's HTML, CSS, JS, and images. After extracting it, open `ukadoc-spec/index.html`.
 >
-> For AI agents, we provide [llms.txt](https://ukatech.shillest.net/ukadoc-spec/llms.txt), which explains how to find information. The Markdown source for each page is available at the `.md` file at the same path in the repository (for example: `https://ukatech.shillest.net/ukadoc-spec/manual/ghost.md`).
+> For AI agents, [llms.txt](https://ukatech.shillest.net/ukadoc-spec/llms.txt) provides guidance on finding information. The Markdown source for each page is available as an `.md` file at the same path as in the repository (e.g., `https://ukatech.shillest.net/ukadoc-spec/manual/ghost.md`).
 
 ## Target versions
 
-- [SSP](http://ssp.shillest.net/) latest version (official specifications)
+- [SSP](http://ssp.shillest.net/) latest version (official specification)
 - [MATERIA](http://usada.sakura.vg/) period 583
 - [CROW](http://crow.aqrs.jp/) ver0.5.2 (development version)
-- [ninix-kagari](http://github.com/Tatakinov/ninix-kagari) latest version
+- [ninix-kagari](http://github.com/Tatakinov/ninix-kagari) recent version
 
 ## External links
 
 - [Ukagaka development information search](http://ukadev.shillest.net/)
 - [SSP startup options (SSP Help)](https://ukatech.shillest.net/ukadoc-ssp/functions/option/)
-- [Official Ukagaka specifications](http://usada.sakura.vg/contents/specification.html)
+- [Ukagaka official specification](http://usada.sakura.vg/contents/specification.html)
 - [CROW and SSP specifications](http://crow.aqrs.jp/reference/all/)
-- [Ooyashima.NET unofficial specifications](http://www.ooyashima.net/db/)
-- [Dadebe Wiki specification notes](http://emily.shillest.net/specwiki/index.php?%E4%BB%95%E6%A7%98%E3%83%A1%E3%83%A2)
+- [Ooyashima.NET unofficial specification](http://www.ooyashima.net/db/)
+- [Dadede wiki specification notes](http://emily.shillest.net/specwiki/index.php?%E4%BB%95%E6%A7%98%E3%83%A1%E3%83%A2)
 
 ## How to use ukadoc
 
-The articles in the sidebar cover the following topics, grouped by category.
+The articles in the sidebar cover the following topics by category.
 
-- **File structure**: Describes the files that make up Ukagaka-related content and its directory structure.
+- **File structure**: Describes the files and directory structures that make up Ukagaka-related content.
 
-  Refer to this section to get an overview of the files that are required or can be used.
+  Refer to this section for an overview of which files are required or available.
 
-- **Configuration files**: Explains the contents of individual configuration files used for Ukagaka-related content.
+- **Configuration files**: Describes the contents of individual configuration files used in Ukagaka-related content.
 
-  You can refer to it when writing each configuration file. Examples are provided wherever possible.
+  Refer to this section when writing configuration files. Examples are provided wherever possible.
 
-- **Sakura Script**: Explains each Sakura Script command, which instructs a ghost how to behave.
+- **Sakura Script**: Describes the individual commands of Sakura Script, which instructs ghosts how to behave.
 
   Refer to this section to learn what commands are available and how to use them.
 
-- **Events**: Explains each event ID that the baseware sends to SHIORI, PLUGIN, and others.
+- **Events**: Describes the individual IDs of events that baseware sends to SHIORI, PLUGIN, and other components.
 
-  When creating a ghost, PLUGIN, SHIORI, and so on, refer to this section if you need information about individual events or their Reference.
+  Refer to this section when developing ghosts, PLUGIN, SHIORI, and similar components to learn about individual events and their Reference values.
 
-- **Specifications**: A collection of various specifications related to Ukagaka content.
+- **Specifications**: Summarizes various specifications related to Ukagaka content.
 
-  This section mainly covers information related to the core components of the system, such as SHIORI, SAORI, and baseware.
+  This information primarily concerns core system components such as SHIORI, SAORI, and baseware.
 
 - **HowTo**: Introduces basic methods for creating Ukagaka-related content.
 
-  However, it is not practical to cover tips for every individual case, so look for external sites if you need more specific information.
+  It is not practical to cover tips for every individual case, so please also consult external sites for more specific information.
 
-- **Other**: Notes and supplementary articles about the specifications of baseware such as SSP.
+- **Other**: Notes and supplementary articles on specifications for SSP and other baseware.
 
 ## 目次
 
@@ -75,7 +75,7 @@ The articles in the sidebar cover the following topics, grouped by category.
 - [Overall structure](manual/directory.md)
 - [Ghost](manual/ghost.md)
 - [Shell](manual/shell.md)
-- [Owner-draw menu](manual/owner-draw-menu.md)
+- [Owner draw menu](manual/owner-draw-menu.md)
 - [Installation](manual/install.md)
 - [Network update](manual/update.md)
 - [Translator](manual/translator.md)
@@ -126,16 +126,17 @@ The articles in the sidebar cover the following topics, grouped by category.
 - [HEADLINE/2.0](spec/headline.md)
 - [DLL](spec/dll.md)
 - [FMO/Mutex](spec/fmo-mutex/index.md)
-- [Web-related](spec/web/index.md)
+- [Web-related specifications](spec/web/index.md)
+- [metainfo-standard (external site)](https://github.com/ukatech/metainfo-standard)
 - [Specification notes (external site)](http://emily.shillest.net/specwiki/index.php?%E4%BB%95%E6%A7%98%E3%83%A1%E3%83%A2)
 
 ### HowTo
 
-- [Creating files for distribution](dev/nar.md)
-- [Supporting network updates](dev/update.md)
+- [Creating distribution files](dev/nar.md)
+- [Supporting network update](dev/update.md)
 - [Creating a shell](dev/shell.md)
 - [Configuring dressup](dev/bind.md)
-- [Configuring an owner-draw menu](dev/ownerdraw.md)
+- [Configuring owner draw menus](dev/ownerdraw.md)
 - [Resolving error messages](dev/shell-error.md)
 
 ### Other
