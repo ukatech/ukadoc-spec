@@ -2,25 +2,25 @@
 
 ## 關於 ukadoc
 
-本文件集由彙整伺か (Ukagaka) 相關規格文件的專案 [UKADOC project](https://github.com/ukatech/ukadoc-spec) 編輯。
+本文件集由彙整伺か (Ukagaka) 相關規格文件的 [UKADOC project](https://github.com/ukatech/ukadoc-spec) 編輯。
 
-*[SSP](http://ssp.shillest.net/) 的相關文件以此處的文件為官方文件*。
+*關於 [SSP](http://ssp.shillest.net/) 的文件以此處的文件作為官方文件*。
 
-如需指出錯誤、提出問題、意見或需求，或提供資訊等，請至[ばぐとら研究所 ToDo](http://ssp.shillest.net/bts/?project=misc&action=top)。
+如需指出錯誤、提出問題、意見或需求，或提供資訊，請至[ばぐとら研究所ToDo](http://ssp.shillest.net/bts/?project=misc&action=top)。
 
-如果想提議新增或修改規格或事件，但不熟悉 GitHub 或 git 的操作，不必建立 pull request。只要在[ばぐとら研究所 ToDo](http://ssp.shillest.net/bts/?project=misc&action=top) 或 [GitHub Issue](https://github.com/ukatech/ukadoc-spec/issues) 發布詳細內容，我們就會處理。
+如果想提議新增或修改規格及事件，但不熟悉 GitHub 或 git 的操作，則不必建立 pull request。只要在[ばぐとら研究所ToDo](http://ssp.shillest.net/bts/?project=misc&action=top)或 [GitHub Issue](https://github.com/ukatech/ukadoc-spec/issues) 中詳細說明，我們就會處理。
 
-管理者: [UKADOC Project](https://github.com/ukatech/ukadoc-spec)
+管理員: [UKADOC Project](https://github.com/ukatech/ukadoc-spec)
 
 供連結使用的橫幅:
 
 ![ukadoc 橫幅](assets/image/ukadoc_banner1.png)
 
-本網站的文字以[創用 CC 姓名標示 4.0 國際授權條款（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.ja)授權使用。不限於製作 ghost，歡迎自由引用、轉載及改作。使用時請以「原作者署名」標示本專案（UKADOC project）的名稱，或提供本網站的連結。
+本網站的文章可依照[創用 CC 姓名標示 4.0 國際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.ja)授權使用。不限於製作 ghost，歡迎自由引用、轉載及改作。使用時請以「原作者署名」標示本專案（UKADOC project）的名稱，或提供本網站的連結。
 
-> 為了方便離線閱讀，我們提供了包含本網站所有 HTML、CSS、JS 和圖片的封存檔 [ukadoc-spec-offline.zip](https://ukatech.shillest.net/ukadoc-spec/ukadoc-spec-offline.zip)。解壓縮後可從 `ukadoc-spec/index.html` 開始閱讀。
+> 為了離線閱讀，本站提供包含 HTML、CSS、JS 和所有圖片的封存檔 [ukadoc-spec-offline.zip](https://ukatech.shillest.net/ukadoc-spec/ukadoc-spec-offline.zip)。解壓縮後可從 `ukadoc-spec/index.html` 開始閱讀。
 >
-> 我們也為 AI 代理提供了搜尋指引 [llms.txt](https://ukatech.shillest.net/ukadoc-spec/llms.txt)。各頁面的 Markdown 原稿可透過與儲存庫相同路徑的 `.md` 檔案取得（例: `https://ukatech.shillest.net/ukadoc-spec/manual/ghost.md`）。
+> 本站提供供 AI 代理程式使用的查找指南 [llms.txt](https://ukatech.shillest.net/ukadoc-spec/llms.txt)。各頁面的 Markdown 原稿可透過與儲存庫相同路徑的 `.md` 取得（例: `https://ukatech.shillest.net/ukadoc-spec/manual/ghost.md`）。
 
 ## 適用版本
 
@@ -36,37 +36,37 @@
 - [伺か (Ukagaka) 官方規格文件](http://usada.sakura.vg/contents/specification.html)
 - [CROW・SSP 規格文件](http://crow.aqrs.jp/reference/all/)
 - [大八州.NET 非官方規格文件](http://www.ooyashima.net/db/)
-- [駄でべ wiki 規格備忘錄](http://emily.shillest.net/specwiki/index.php?%E4%BB%95%E6%A7%98%E3%83%A1%E3%83%A2)
+- [駄でべwiki 規格筆記](http://emily.shillest.net/specwiki/index.php?%E4%BB%95%E6%A7%98%E3%83%A1%E3%83%A2)
 
-## 如何使用 ukadoc
+## 如何閱讀 ukadoc
 
 側邊欄中的文章依類別分別涵蓋以下內容。
 
 - **檔案結構**: 說明構成各種伺か (Ukagaka) 相關內容的檔案及目錄結構。
 
-  想要掌握需要或可以使用哪些檔案的整體概況時，可參考此類文章。
+  想要掌握需要哪些檔案、可以使用哪些檔案的整體概況時，可參閱此處。
 
-- **設定檔**: 說明各種伺か (Ukagaka) 相關內容所使用的個別設定檔中應記述的內容。
+- **設定檔**: 說明各種伺か (Ukagaka) 相關內容所使用的個別設定檔及其記述內容。
 
-  編寫各設定檔時可參考此類文章。也盡可能提供了範例。
+  編寫各設定檔時可參閱此處。文件也盡可能提供範例。
 
-- **Sakura Script**: 說明作為 ghost 動作指示的「Sakura Script」各項命令。
+- **Sakura Script**: 說明用於指示 ghost 動作的「Sakura Script」各項指令。
 
-  想了解有哪些可用命令，或使用命令時，可參考此類文章。
+  可參閱此處，瞭解有哪些可用的指令及其用法。
 
-- **事件**: 說明 baseware 通知 SHIORI、PLUGIN 等元件的各個事件 ID。
+- **事件**: 分別說明 baseware 通知 SHIORI、PLUGIN 等對象的事件 ID。
 
-  製作 ghost、PLUGIN、SHIORI 等元件時，若想了解個別事件及其 Reference，可參考此類文章。
+  製作 ghost、PLUGIN、SHIORI 等內容時，若想瞭解個別事件及其 Reference，可參閱此處。
 
-- **規格**: 彙整各種伺か (Ukagaka) 相關內容的各項規格。
+- **規格**: 彙整各種伺か (Ukagaka) 相關內容的規格。
 
   這些資訊主要與 SHIORI、SAORI、baseware 等系統核心部分有關。
 
-- **HowTo**: 介紹製作各種伺か (Ukagaka) 相關內容的基本方法。
+- **HowTo**: 介紹建立各種伺か (Ukagaka) 相關內容的基本方法。
 
-  不過，實際上難以涵蓋各種個別情況的技巧，因此若需要更具體的資訊，也請搜尋外部網站。
+  但實際上難以涵蓋各種個別情況的技巧；若需要更具體的資訊，也請搜尋外部網站。
 
-- **其他**: 其他關於 SSP 等 baseware 規格的備忘錄及補充文章。
+- **其他**: 其他關於 SSP 等 baseware 規格的筆記及補充文章。
 
 ## 目次
 
@@ -127,14 +127,14 @@
 - [DLL](spec/dll.md)
 - [FMO/Mutex](spec/fmo-mutex/index.md)
 - [Web 相關](spec/web/index.md)
-- [metainfo-standard（外部網站）](https://github.com/ukatech/metainfo-standard)
-- [規格備忘錄（外部網站）](http://emily.shillest.net/specwiki/index.php?%E4%BB%95%E6%A7%98%E3%83%A1%E3%83%A2)
+- [metainfo-standard（外部網站）](https://ukatech.shillest.net/metainfo-standard/)
+- [規格筆記（外部網站）](http://emily.shillest.net/specwiki/index.php?%E4%BB%95%E6%A7%98%E3%83%A1%E3%83%A2)
 
 ### HowTo
 
-- [製作發布用檔案](dev/nar.md)
+- [建立發布用檔案](dev/nar.md)
 - [支援 network update](dev/update.md)
-- [製作 shell](dev/shell.md)
+- [建立 shell](dev/shell.md)
 - [設定 dressup](dev/bind.md)
 - [設定 owner draw 選單](dev/ownerdraw.md)
 - [排除錯誤訊息](dev/shell-error.md)
@@ -142,4 +142,4 @@
 ### 其他
 
 - [補充: 什麼是 SHIORI Event](memo/shiori-event.md)
-- [備忘錄](memo/memo.md)
+- [筆記](memo/memo.md)

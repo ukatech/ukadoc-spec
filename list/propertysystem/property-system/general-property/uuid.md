@@ -2,7 +2,7 @@
 
 **カテゴリ:** プロパティシステム \> 汎用プロパティ名
 
-対象の UUID。[metainfo-standard](https://github.com/ukatech/metainfo-standard) の手順で、SSP が手元の情報だけから計算する。ネットワークアクセスはしない。
+対象の UUID。[metainfo-standard](https://ukatech.shillest.net/metainfo-standard/) の手順で、SSP が手元の情報だけから計算する。ネットワークアクセスはしない。
 
 1. `uuidvalue` を選ぶ。
    - metainfo フォルダがあれば、その URL。descript.txt の [metainfo](../../../../descript/ghost/descript-txt/metainfo.md) の値、なければ [githubrepo](../../../../descript/ghost/descript-txt/githubrepo.md) から導いた URL(既定ブランチは `master` とみなす)。

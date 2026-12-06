@@ -153,7 +153,7 @@ makoto.dllについては「[トランスレータ](translator.md)」のペー�
 
   省略可能。
 
-- **(myghost)\\.ukagaka\\**: metainfoフォルダ。ゴーストの名前、作者、プレビュー画像、タグなどを、ゴーストを紹介するWebサイトや管理ツールが読める形で置く。書式は[metainfo-standard](https://github.com/ukatech/metainfo-standard)で定められている。
+- **(myghost)\\.ukagaka\\**: metainfoフォルダ。ゴーストの名前、作者、プレビュー画像、タグなどを、ゴーストを紹介するWebサイトや管理ツールが読める形で置く。書式は[metainfo-standard](https://ukatech.shillest.net/metainfo-standard/)で定められている。
 
   ベースウェアの動作には関係しない(SSPはmetainfoフォルダにアクセスしない)。<br />
   ネット上(GitHubなど)に置くだけでなく、ゴーストのNARとネットワーク更新にも含めることが推奨される。ネット上のmetainfoフォルダのURLは、`ghost\master\descript.txt`の[metainfo](../descript/ghost/descript-txt/metainfo.md)に書く。

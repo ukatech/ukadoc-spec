@@ -41,7 +41,7 @@ Commandヘッダに指定できる文字列と、responseの「追加データ�
 - **GetGhostUUIDList \[SSP 2.9.35\]**: SSPで認識している全ゴーストの[UUID](../../list/propertysystem/property-system/general-property/uuid.md)の改行区切りリスト。並びはGetGhostNameListと同じ。<br />
   **GetBalloonUUIDList \[SSP 2.9.35\]**: 全バルーンのUUID。並びはGetBalloonNameListと同じ。<br />
   **GetShellUUIDList \[SSP 2.9.35\]**: 起動中のゴーストで認識している全シェルのUUID。並びはGetShellNameListと同じ。<br />
-  UUIDは[metainfo-standard](https://github.com/ukatech/metainfo-standard)の手順で、descript.txtの値から計算する(プロパティシステムの`uuid`と同じ)。
+  UUIDは[metainfo-standard](https://ukatech.shillest.net/metainfo-standard/)の手順で、descript.txtの値から計算する(プロパティシステムの`uuid`と同じ)。
 - **GetGhostMetaInfoList \[SSP 2.9.35\]**: SSPで認識している全ゴーストの、metainfoフォルダのURLの改行区切りリスト。並びはGetGhostNameListと同じ。<br />
   **GetBalloonMetaInfoList \[SSP 2.9.35\]**: 全バルーンのmetainfoフォルダのURL。並びはGetBalloonNameListと同じ。<br />
   **GetShellMetaInfoList \[SSP 2.9.35\]**: 起動中のゴーストで認識している全シェルのmetainfoフォルダのURL。並びはGetShellNameListと同じ。<br />

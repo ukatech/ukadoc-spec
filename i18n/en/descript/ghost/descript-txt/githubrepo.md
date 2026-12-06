@@ -2,18 +2,18 @@
 
 **カテゴリ:** descript.txt
 
-The URL of the ghost's GitHub project. This is one of the entries that [metainfo-standard](https://github.com/ukatech/metainfo-standard) recommends including in the ghost's descript.txt.<br />
+The URL of the ghost's GitHub project. This is one of the entries that [metainfo-standard](https://ukatech.shillest.net/metainfo-standard/) recommends writing in the ghost's descript.txt as well.<br />
 It has the same effect as [metainfo](metainfo.md), and both may be specified. If both are present, `metainfo` takes precedence.
 
 ```txt
 githubrepo,https://github.com/Taromati2/Taromati2
 ```
 
-Under metainfo-standard, if a ghost specifies only `githubrepo`, its metainfo folder is assumed to be at `https://github.com/<owner>/<repo>/tree/<default-branch>/.ukagaka`.<br />
+In metainfo-standard, if a ghost specifies only `githubrepo`, its metainfo folder is assumed to be at `https://github.com/<owner>/<repo>/tree/<default-branch>/.ukagaka`.<br />
 SSP does not access the network to determine the default branch, so when [calculating the UUID](../../../list/propertysystem/property-system/general-property/uuid.md), it assumes the default branch is `master` and uses `https://raw.githubusercontent.com/<owner>/<repo>/master/.ukagaka/` as the metainfo folder URL.<br />
-For repositories whose default branch is not `master`, the UUID calculated by SSP may differ from the UUID calculated by an application. Such ghosts should also specify `metainfo`.
+For repositories whose default branch is not `master`, the UUID calculated by SSP may differ from the UUID expected by the application. Such ghosts should also specify `metainfo`.
 
-The value can be retrieved from [githubrepo](../../../list/propertysystem/property-system/general-property/githubrepo.md) in the property system.
+The value can be obtained through the property system's [githubrepo](../../../list/propertysystem/property-system/general-property/githubrepo.md) property.
 
 **既定値:** No value
 
