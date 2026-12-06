@@ -60,6 +60,19 @@
 - 別のページへは相対パスで `.md` まで書く（例: `[OnBoot](../boot-close-change/OnBoot.md)`）。見出しへのリンクは `file.md#見出し`（GitHub と同じく日本語の見出しをそのまま使う）
 - 外部サイトへは URL をそのまま書く
 
+## metainfo-standard との関係
+
+[metainfo-standard](https://github.com/ukatech/metainfo-standard)（`.ukagaka` フォルダでゴーストの情報を配る規格。ローカルでは `GitHub/metainfo-standard`）と、このリポジトリの次のページは、内容が連動している。どちらかを直すときは、もう一方に影響しないかを確かめ、必要なら両方を直す。
+
+- `descript/ghost/descript-txt/` の `metainfo.md` `githubrepo.md` `uuid_base.md`（ゴーストの descript.txt に書く項目）
+- `descript/shell/descript-txt/metainfo.md` と `descript/balloon/descript-txt/metainfo.md`
+- `list/propertysystem/property-system/general-property/` の `metainfo.md` `uuid.md` `uuid_base.md` `githubrepo.md`（UUID の計算手順は規格の手順と同じにする）
+- `spec/sstp/method_execute.md` の `GetGhostMetaInfoList` など
+- `manual/directory.md`（ゴーストのフォルダ構成の図と、`.ukagaka` の説明）
+- `descript/install/narignore-updateignore-narinclude-updateinclude.md` と `spec/update-file/generation.md`（`.ukagaka` を NAR・更新ファイルに含めるときの除外設定）
+
+metainfo-standard 側にも、同じ趣旨の確認手順を `CLAUDE.md` に書いてある。
+
 ## 項目を追加・改名したとき
 
 1. 該当カテゴリのディレクトリに項目の `.md` を作る（既存の項目をひな形にする）

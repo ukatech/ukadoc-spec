@@ -1,12 +1,12 @@
 # 整体结构
 
-## ghost 与 shell
+## ghost 和 shell
 
-ghost 的构成文件放置在 baseware（SSP、materia 等）的 ghost 存放文件夹中。
+ghost 的配置文件放在 baseware（SSP、materia 等）的 ghost 存放文件夹中。
 
-所有 ghost 都必须有一个 master ghost 和 master shell。
+每个 ghost 都必须有一个 master ghost 和一个 master shell。
 
-从 shell 的角度来看，所有 shell 都必须属于某一个 ghost。
+从 shell 的角度来看，每个 shell 都必须属于某一个 ghost。
 
 因此，两者的文件结构如下所示，shell 包含在 ghost 中。
 
@@ -45,6 +45,7 @@ ghost 的构成文件放置在 baseware（SSP、materia 等）的 ghost 存放�
 　　+-.updateignore (必要な時のみ)(SSPのみ)
 　　+-.narinclude (必要な時のみ)(SSPのみ)
 　　+-.updateinclude (必要な時のみ)(SSPのみ)
+　　+-.ukagaka (必要な時のみ)
 　　+-readme.txt または readme.md (必要な時のみ)
 　　+-terms.txt または terms.md (必要な時のみ)
 　　+-thumbnail.png
@@ -52,9 +53,9 @@ ghost 的构成文件放置在 baseware（SSP、materia 等）的 ghost 存放�
 
 ## balloon
 
-balloon 不是按 ghost 分别管理，而是由一个 baseware 统一管理，并由所有 ghost 共享。
+balloon 不按 ghost 分别管理，而是在一个 baseware 下统一管理，由所有 ghost 共享。
 
-各 balloon 的构成文件放置在 baseware 的 balloon 存放文件夹下，结构如下所示。
+各 balloon 的配置文件按如下结构放在 baseware 的 balloon 存放文件夹下。
 
 ```filetree
 +-(myballoon)
@@ -81,79 +82,88 @@ balloon 不是按 ghost 分别管理，而是由一个 baseware 统一管理，�
 　　+-delete1.txt (delete[数字].txtも追加で認識できる)
 ```
 
-- **(myghost)\\**：各 ghost 主目录（根文件夹）。
+- **(myghost)\\**: 各 ghost 的主目录（根文件夹）。
 
-  文件夹名称建议使用英数字。
+  建议文件夹名称使用英文字母和数字。
 
-- **(myghost)\\ghost\\**：用于 ghost 内部运行的文件夹。
+- **(myghost)\\ghost\\**: 存放 ghost 内部运行文件的文件夹。
 
-- **(myghost)\\ghost\\master\\**：ghost 默认使用的文件夹。
+- **(myghost)\\ghost\\master\\**: ghost 默认使用的文件夹。
 
-  目前只使用 master（这是过去设计遗留下来的）。
+  目前只使用 master（这是过去设计的遗留）。
 
-ghost 文件夹内文件结构的详细信息，请参阅「[ghost](ghost.md)」页面。
+ghost 文件夹内的文件结构详情参见「[ghost](ghost.md)」页面。
 
-有关 makoto.dll，请参阅「[转换器](translator.md)」页面。
+makoto.dll 的详情参见「[翻译器](translator.md)」页面。
 
-- **(myghost)\\shell\\**：用于存放 ghost 的 shell（用于显示图形的一组文件）的文件夹。
+- **(myghost)\\shell\\**: 存放 ghost 的 shell（用于图形显示的文件集合）文件夹的文件夹。
 
-- **(myghost)\\shell\\master\\**：默认 shell 的文件夹。必需。
+- **(myghost)\\shell\\master\\**: 默认 shell 的文件夹。必需。
 
-- **(myghost)\\shell\\(additional_shell)\\**：附加 shell 的文件夹。名称任意（建议使用英数字）。文件结构与 master 相同。
+- **(myghost)\\shell\\(additional_shell)\\**: 追加 shell 的文件夹。名称任意（建议使用英文字母和数字）。文件结构与 master 相同。
 
-  可以存在任意多个。存在时，可以通过 owner draw 菜单等进行切换选择。
+  可以有任意多个。存在时可从 owner draw 菜单等处切换选择。
 
-shell 文件夹内文件结构的详细信息，请参阅「[shell](shell.md)」页面。
+shell 文件夹内的文件结构详情参见「[shell](shell.md)」页面。
 
-有关 menu_background.png、menu_foreground.png、menu_sidebar.png，请参阅「[owner draw 菜单](owner-draw-menu.md)」页面。
+menu_background.png、menu_foreground.png、menu_sidebar.png 的详情参见「[owner draw 菜单](owner-draw-menu.md)」页面。
 
-有关 makoto.dll，请参阅「[转换器](translator.md)」页面。
+makoto.dll 的详情参见「[翻译器](translator.md)」页面。
 
-- **(myghost)\\[delete.txt](../descript/install/delete.txt/index.md)**：文件删除设置文件。
+- **(myghost)\\[delete.txt](../descript/install/delete.txt/index.md)**: 文件删除设置文件。
 
-  详情请参阅[链接目标](../descript/install/delete.txt/index.md)。
-
-  可省略。
-
-- **(myghost)\\[developer_options.txt](../descript/install/developer_options.txt/index.md)**：仅限 SSP 使用。用于设置 NAR 和更新文件创建功能的文件。
-
-  详情请参阅[链接目标](../descript/install/developer_options.txt/index.md)。
+  详情参见[链接页面](../descript/install/delete.txt/index.md)。
 
   可省略。
 
-- **(myghost)\\readme.txt または readme.md**：整个 ghost 的 readme。
+- **(myghost)\\[developer_options.txt](../descript/install/developer_options.txt/index.md)**: SSP 专用。nar 及更新文件生成功能的设置文件。
 
-  通常会注明发布者、发布来源等信息。
+  详情参见[链接页面](../descript/install/developer_options.txt/index.md)。
 
-  在第 1 行写入 charset,UTF-8，或包含 BOM，即可使用 Shift JIS 以外的编码。
+  可省略。
 
-  安装时会打开，也可以通过 owner draw 菜单等打开。
+- **(myghost)\\readme.txt 或 readme.md**: 整个 ghost 的 readme。
 
-  可以省略，但建议提供。
+  通常会注明发布者和发布来源等信息。
 
-  可以使用 readme.md 代替 readme.txt，此时会解析 Markdown 格式，并以带有文字大小、表格等装饰的形式显示。<br />
-  也可以解析图像嵌入 `\![画像説明]`(画像パス)，但只有在图像路径为相对路径、文件实际存在于 ghost 中，并且图像为 PNG 或 JPEG 时才能使用。
+  在第 1 行写入 charset,UTF-8 或包含 BOM，即可使用 Shift JIS 以外的编码。
 
-- **(myghost)\\terms.txt または terms.md**：显示使用条款。安装 NAR/ZIP 文件前，会弹出显示其内容的对话框。
+  除安装时打开外，也可从 owner draw 菜单等处打开。
 
-  由于会中断安装并显示对话框，因此只在确实需要时才添加。
+  可省略，但建议提供。
 
-  与 readme 一样，在第 1 行写入 charset,UTF-8，或包含 BOM，即可使用 Shift JIS 以外的编码。
+  可以使用 readme.md 代替 readme.txt，此时会解析 Markdown 格式，以带有文字大小、表格等格式的形式显示。<br />
+  也能解析嵌入图片 `\![画像説明]`(图片路径)，但仅当图片路径为相对路径、文件实际存在于 ghost 中且为 PNG 或 JPEG 格式时可用。
 
-  可以省略，而且*如果不需要，建议省略*。
+- **(myghost)\\terms.txt 或 terms.md**: 使用条件说明。安装 NAR/ZIP 文件前会弹出对话框显示其内容。
 
-  terms.md 也可以在与 readme.md 相同的条件下使用。
+  由于会中断安装并显示对话框，只有确实需要时才应加入。
 
-- **(myghost)\\thumbnail.png**：在菜单树中选择 ghost 时显示的缩略图。
+  与 readme 一样，在第 1 行写入 charset,UTF-8 或包含 BOM，即可使用 Shift JIS 以外的编码。
 
-  可使用的图像格式为 PNG 或 JPG。
+  可省略，且*不需要时建议省略*。
 
-  将 PNG 重命名为 PNR 后，图像左上角 1 个点（坐标 0,0）的同色区域会变为透明。
+  terms.md 也可在与 readme.md 相同的条件下使用。
 
-  可以省略。
+- **(myghost)\\thumbnail.png**: 在菜单树中选择 ghost 时显示的缩略图。
 
-- **(myballoon)\\**：各 balloon 主目录（根文件夹）。
+  可使用的图片格式为 png 或 jpg。
 
-  文件夹名称建议使用英数字。
+  将 png 重命名为 pnr 后，图片左上角的 1 个像素（坐标 0,0）所对应的颜色将变为透明。
 
-balloon 文件夹内文件结构的详细信息，请参阅「[balloon](balloon.md)」页面。
+  可省略。
+
+- **(myghost)\\.ukagaka\\**: metainfo 文件夹。以介绍 ghost 的网站和管理工具可读取的形式存放 ghost 的名称、作者、预览图片、标签等信息。格式由 [metainfo-standard](https://github.com/ukatech/metainfo-standard) 定义。
+
+  与 baseware 的运行无关（SSP 不会访问 metainfo 文件夹）。<br />
+  建议不仅将其放在网上（如 GitHub），还应将其包含在 ghost 的 NAR 和 network update 中。网上 metainfo 文件夹的 URL 应填写在 `ghost\master\descript.txt` 的 [metainfo](../descript/ghost/descript-txt/metainfo.md) 中。
+
+  将其包含在 NAR 和更新文件中时，应检查是否通过 [.narignore / .updateignore / .narinclude / .updateinclude](../descript/install/narignore-updateignore-narinclude-updateinclude.md) 或 [developer_options.txt](../descript/install/developer_options.txt/index.md) 排除了 `.ukagaka`。[生成更新文件](../spec/update-file/generation.md)时会排除隐藏文件。
+
+  可省略。
+
+- **(myballoon)\\**: 各 balloon 的主目录（根文件夹）。
+
+  建议文件夹名称使用英文字母和数字。
+
+balloon 文件夹内的文件结构详情参见「[balloon](balloon.md)」页面。

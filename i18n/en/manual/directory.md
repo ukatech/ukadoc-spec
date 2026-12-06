@@ -6,9 +6,9 @@ Ghost configuration files are placed in the ghost storage folder of the baseware
 
 Every ghost must have one master ghost and one master shell.
 
-From the shell's perspective, every shell must belong to exactly one ghost.
+From the shell's perspective, every shell belongs to exactly one ghost.
 
-Therefore, the file structure of the two is arranged so that the shell is contained within the ghost, as shown below.
+Accordingly, their file structures are arranged as shown below, with the shell contained within the ghost.
 
 ```filetree
 +-(myghost)
@@ -45,6 +45,7 @@ Therefore, the file structure of the two is arranged so that the shell is contai
 　　+-.updateignore (必要な時のみ)(SSPのみ)
 　　+-.narinclude (必要な時のみ)(SSPのみ)
 　　+-.updateinclude (必要な時のみ)(SSPのみ)
+　　+-.ukagaka (必要な時のみ)
 　　+-readme.txt または readme.md (必要な時のみ)
 　　+-terms.txt または terms.md (必要な時のみ)
 　　+-thumbnail.png
@@ -52,9 +53,9 @@ Therefore, the file structure of the two is arranged so that the shell is contai
 
 ## Balloons
 
-Balloons are managed centrally by the baseware, not separately for each ghost, and are shared by all ghosts.
+Balloons are managed centrally by each baseware rather than per ghost, and are shared by all ghosts.
 
-Each balloon's configuration files are placed in the baseware's balloon storage folder in the following layout.
+Each balloon's configuration files are placed under the baseware's balloon storage folder as shown below.
 
 ```filetree
 +-(myballoon)
@@ -81,41 +82,41 @@ Each balloon's configuration files are placed in the baseware's balloon storage 
 　　+-delete1.txt (delete[数字].txtも追加で認識できる)
 ```
 
-- **(myghost)\\**: Each ghost's home directory (root folder).
+- **(myghost)\\**: The home directory (root folder) of each ghost.
 
   Alphanumeric folder names are recommended.
 
-- **(myghost)\\ghost\\**: The folder for files used in the ghost's internal operations.
+- **(myghost)\\ghost\\**: The folder for files used by the ghost's internal operations.
 
 - **(myghost)\\ghost\\master\\**: The folder used by default for the ghost.
 
-  Currently, only master is used (a remnant of the original design).
+  Currently, only master is used; this is a remnant of an earlier design.
 
-For details about the file structure inside the ghost folder, see the [Ghost](ghost.md) page.
+For details of the file structure inside the ghost folder, see [Ghost](ghost.md).
 
-For details about makoto.dll, see the [Translator](translator.md) page.
+For makoto.dll, see [Translator](translator.md).
 
-- **(myghost)\\shell\\**: The folder that contains the ghost's shell (the files used to display graphics).
+- **(myghost)\\shell\\**: The folder containing the ghost's shell folders (groups of files for graphical display).
 
 - **(myghost)\\shell\\master\\**: The default shell folder. Required.
 
-- **(myghost)\\shell\\(additional_shell)\\**: An additional shell folder. The name is arbitrary (alphanumeric names are recommended). Its file structure is the same as master.
+- **(myghost)\\shell\\(additional_shell)\\**: An additional shell folder. The name is arbitrary; alphanumeric names are recommended. Its file structure is the same as master.
 
-  Any number of these can exist. When present, they can be selected from the owner-draw menu and other menus.
+  Any number can exist. When present, they can be selected from the owner draw menu and elsewhere.
 
-For details about the file structure inside the shell folder, see the [Shell](shell.md) page.
+For details of the file structure inside the shell folder, see [Shell](shell.md).
 
-For details about menu_background.png, menu_foreground.png, and menu_sidebar.png, see the [Owner-draw menu](owner-draw-menu.md) page.
+For menu_background.png, menu_foreground.png, and menu_sidebar.png, see [Owner draw menu](owner-draw-menu.md).
 
-For details about makoto.dll, see the [Translator](translator.md) page.
+For makoto.dll, see [Translator](translator.md).
 
-- **(myghost)\\[delete.txt](../descript/install/delete.txt/index.md)**: File deletion settings file.
+- **(myghost)\\[delete.txt](../descript/install/delete.txt/index.md)**: The file deletion configuration file.
 
   See the [linked page](../descript/install/delete.txt/index.md) for details.
 
   Optional.
 
-- **(myghost)\\[developer_options.txt](../descript/install/developer_options.txt/index.md)**: SSP-only settings file for creating nar and update files.
+- **(myghost)\\[developer_options.txt](../descript/install/developer_options.txt/index.md)**: SSP only. The configuration file for the NAR and update file creation functions.
 
   See the [linked page](../descript/install/developer_options.txt/index.md) for details.
 
@@ -123,37 +124,46 @@ For details about makoto.dll, see the [Translator](translator.md) page.
 
 - **(myghost)\\readme.txt or readme.md**: The readme for the entire ghost.
 
-  It is common to specify the distributor and distribution source.
+  It generally identifies the distributor and distribution source.
 
-  You can use encodings other than Shift JIS by writing charset,UTF-8 on the first line or including a BOM.
+  Encodings other than Shift JIS can be used if the first line contains charset,UTF-8 or the file includes a BOM.
 
-  It is opened during installation and can also be opened from the owner-draw menu and other menus.
+  It is opened during installation and can also be opened from the owner draw menu and elsewhere.
 
   Optional, but recommended.
 
-  You can use readme.md instead of readme.txt; in that case, it is displayed with Markdown formatting, such as text sizes and tables.<br />
-  Embedded images `\![画像説明]`(image path) are also supported, but can only be used if the image path is relative, the file actually exists inside the ghost, and the image is in PNG or JPEG format.
+  readme.md can be used instead of readme.txt. In that case, Markdown is interpreted and displayed with formatting such as text sizes and tables.<br />
+  Embedded images in the form `\![画像説明]`(image path) are also supported, but only if the image path is relative, the file exists in the ghost, and it is a PNG or JPEG.
 
-- **(myghost)\\terms.txt or terms.md**: Displays terms of use. A dialog displaying this content appears before a NAR/ZIP file is installed.
+- **(myghost)\\terms.txt or terms.md**: Displays the terms of use. A dialog displaying this content appears before a NAR/ZIP file is installed.
 
-  Since installation is interrupted to show the dialog, include this file only when absolutely necessary.
+  Since installation is interrupted to display the dialog, include it only when absolutely necessary.
 
-  As with the readme, you can use encodings other than Shift JIS by writing charset,UTF-8 on the first line or including a BOM.
+  As with readme, encodings other than Shift JIS can be used if the first line contains charset,UTF-8 or the file includes a BOM.
 
-  Optional, and *best omitted if unnecessary*.
+  Optional, and *preferably omitted if unnecessary*.
 
   terms.md can also be used under the same conditions as readme.md.
 
-- **(myghost)\\thumbnail.png**: The thumbnail displayed when selecting a ghost in the menu tree.
+- **(myghost)\\thumbnail.png**: The thumbnail displayed when the ghost is selected in the menu tree.
 
-  Supported image formats are PNG and JPG.
+  Supported image formats are png and jpg.
 
-  Renaming a PNG file to PNR makes pixels with the same color as the top-left pixel (coordinates 0,0) transparent.
+  If png is renamed to pnr, pixels matching the color of the top-left pixel (coordinates 0,0) are made transparent.
 
   Optional.
 
-- **(myballoon)\\**: Each balloon's home directory (root folder).
+- **(myghost)\\.ukagaka\\**: The metainfo folder. It stores the ghost's name, author, preview image, tags, and other information in a form readable by websites and management tools that present ghosts. The format is defined by [metainfo-standard](https://github.com/ukatech/metainfo-standard).
+
+  It does not affect baseware operation (SSP does not access the metainfo folder).<br />
+  In addition to placing it online (on GitHub, for example), including it in the ghost's NAR and network update is recommended. Specify the URL of the online metainfo folder in [metainfo](../descript/ghost/descript-txt/metainfo.md) in `ghost\master\descript.txt`.
+
+  When including it in NAR and update files, check that `.ukagaka` is not excluded by [.narignore / .updateignore / .narinclude / .updateinclude](../descript/install/narignore-updateignore-narinclude-updateinclude.md) or [developer_options.txt](../descript/install/developer_options.txt/index.md). Hidden files are excluded during [update file generation](../spec/update-file/generation.md).
+
+  Optional.
+
+- **(myballoon)\\**: The home directory (root folder) of each balloon.
 
   Alphanumeric folder names are recommended.
 
-For details about the file structure inside the balloon folder, see the [Balloon](balloon.md) page.
+For details of the file structure inside the balloon folder, see [Balloon](balloon.md).

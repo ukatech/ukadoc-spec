@@ -11,6 +11,8 @@ uuid_base,sample-ghost-1
 
 値はプロパティシステムの [uuid_base](../../../list/propertysystem/property-system/general-property/uuid_base.md) で取得できる。
 
+metainfo-standard では、`metainfo.uuid_base` のように `metainfo.` を頭に付ける書き方は廃止された。ここに書くのは、接頭辞のない `uuid_base` である。
+
 **既定値:** 値なし
 
 **対応:** SSP 2.9.35

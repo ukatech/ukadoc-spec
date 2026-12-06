@@ -45,6 +45,7 @@
 　　+-.updateignore (必要な時のみ)(SSPのみ)
 　　+-.narinclude (必要な時のみ)(SSPのみ)
 　　+-.updateinclude (必要な時のみ)(SSPのみ)
+　　+-.ukagaka (必要な時のみ)
 　　+-readme.txt または readme.md (必要な時のみ)
 　　+-terms.txt または terms.md (必要な時のみ)
 　　+-thumbnail.png
@@ -149,6 +150,15 @@ makoto.dllについては「[トランスレータ](translator.md)」のペー�
   使用可能な画像形式はpngもしくはjpg。
 
   pngをpnrにリネームすると画像左上の1ドット(座標0,0)と同色が透過される。
+
+  省略可能。
+
+- **(myghost)\\.ukagaka\\**: metainfoフォルダ。ゴーストの名前、作者、プレビュー画像、タグなどを、ゴーストを紹介するWebサイトや管理ツールが読める形で置く。書式は[metainfo-standard](https://github.com/ukatech/metainfo-standard)で定められている。
+
+  ベースウェアの動作には関係しない(SSPはmetainfoフォルダにアクセスしない)。<br />
+  ネット上(GitHubなど)に置くだけでなく、ゴーストのNARとネットワーク更新にも含めることが推奨される。ネット上のmetainfoフォルダのURLは、`ghost\master\descript.txt`の[metainfo](../descript/ghost/descript-txt/metainfo.md)に書く。
+
+  NARと更新ファイルに含めるときは、[.narignore / .updateignore / .narinclude / .updateinclude](../descript/install/narignore-updateignore-narinclude-updateinclude.md)や[developer_options.txt](../descript/install/developer_options.txt/index.md)で`.ukagaka`を除外していないかを確かめる。隠しファイルは[更新ファイルの生成](../spec/update-file/generation.md)で除外される。
 
   省略可能。
 
