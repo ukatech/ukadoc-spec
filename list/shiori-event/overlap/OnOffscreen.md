@@ -9,5 +9,10 @@
   \[`\1`\] はバイト値1<br />
   例：1 \[`\1`\] 2 で、1番ウインドウと2番ウインドウが見切れていることを示す。
 - **Reference1**: Reference0と同じフォーマットで、状態が変わる前（＝1回前のイベント発生時のReference0）が通知される。
+- **Reference2**: `\![move]`・`\![moveasync]`で動いているキャラクターのうち、Reference0かReference1に出てくるもののID（複数は \[`\1`\] 区切り）。動いているキャラクター（`\![set,sticky-window]`で連動する相方を含む）が関わらない変化（ドラッグ・`\![set,position]`・サーフェス切り替えなど）では空。\[2.9.45\]
+- **Reference3**: Reference2の各キャラクターを動かしている、このゴースト自身の移動の`--event=`のID（Reference2と同じ並び。IDの無い移動は空要素）。どの移動を`\![moveasync,cancel]`するかの手がかりに使う。\[2.9.45\]
+
+`\![move]`・`\![moveasync]`が動いている間は、約100ミリ秒周期で判定される（動いていないときは約2秒周期）。移動中に重なり・見切れを検出して、応答のスクリプトの`\![moveasync,cancel]`で止められる。\[2.9.45\]<br />
+利用者設定（ghost.nomikire・ghost.nokasanari）で止められているときは発生しないが、`\![move]`・`\![moveasync]`に`--option=force-overlap-events`を付けると、その移動が動いている間だけ、動かしているゴーストに限って発生する（`#kasanari`・`#mikire`の自動再生とプロパティは設定どおり）。\[2.9.45\]
 
 **対応:** SSP / Ninix

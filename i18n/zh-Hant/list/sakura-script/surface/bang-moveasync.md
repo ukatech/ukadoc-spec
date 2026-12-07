@@ -2,9 +2,9 @@
 
 **カテゴリ:** surface 指令
 
-非同步移動至指定座標。[※請參閱下方說明](bang-moveasync.note.md)
+非同步移動至指定座標。[※參見下文](bang-moveasync.note.md)
 
-`\![moveasync]` 可在移動途中使用 `\![moveasync,cancel]` 停止。
+`\![moveasync]` 可以在移動途中透過 `\![moveasync,cancel]` 停止。若以 `--event=` 指定事件，即可透過 [OnMoveComplete](../../shiori-event/surface/OnMoveComplete.md) 取得停止位置與剩餘移動量。\[2.9.45\]
 
 **対応:** SSP
 

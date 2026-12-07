@@ -4,7 +4,7 @@
 
 指定座標まで非同期移動。[※下記参照](bang-moveasync.note.md)
 
-`\![moveasync]`は、動作途中に`\![moveasync,cancel]`で停止することができる。
+`\![moveasync]`は、動作途中に`\![moveasync,cancel]`で停止することができる。停止した位置と残りの移動量は、`--event=`で指定すれば[OnMoveComplete](../../shiori-event/surface/OnMoveComplete.md)で受け取れる。\[2.9.45\]
 
 **対応:** SSP
 

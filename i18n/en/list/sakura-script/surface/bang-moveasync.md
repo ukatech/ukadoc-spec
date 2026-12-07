@@ -1,10 +1,10 @@
 # `\![moveasync]`
 
-**カテゴリ:** Surface command
+**カテゴリ:** surface command
 
-Move asynchronously to the specified coordinates. [※See below](bang-moveasync.note.md)
+Moves asynchronously to the specified coordinates. [See below](bang-moveasync.note.md)
 
-`\![moveasync]` can be stopped while in progress with `\![moveasync,cancel]`.
+`\![moveasync]` can be stopped while in progress with `\![moveasync,cancel]`. If `--event=` is specified, the stop position and remaining movement can be received through [OnMoveComplete](../../shiori-event/surface/OnMoveComplete.md).\[2.9.45\]
 
 **対応:** SSP
 

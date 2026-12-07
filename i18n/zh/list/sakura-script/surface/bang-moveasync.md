@@ -1,10 +1,10 @@
 # `\![moveasync]`
 
-**カテゴリ:** 表面命令
+**カテゴリ:** surface 命令
 
 异步移动到指定坐标。[※参见下文](bang-moveasync.note.md)
 
-移动过程中可以使用`\![moveasync,cancel]`停止`\![moveasync]`。
+`\![moveasync]`可在移动过程中通过`\![moveasync,cancel]`停止。指定`--event=`后，可通过[OnMoveComplete](../../shiori-event/surface/OnMoveComplete.md)获取停止位置和剩余移动量。\[2.9.45\]
 
 **対応:** SSP
 

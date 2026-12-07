@@ -52,6 +52,7 @@
   - `--event=`: 1 つのオプションで同期と非同期の両方を扱う。付けると非同期で、省略すると処理が完了するまで止まる（上の文面）
   - `--async=`: 非同期で動かすことを明示する。http/rss/ical/websocket の系統では、止めて待つ `--sync=` と対になる（`list/sakura-script/misc/notes_executehttp.md`）。SAORI の内蔵モジュール（`internal_*`）では、付けると非同期になる（`spec/saori-ex/async.md`）
   - `\![execute,dumpsurface]` と `\![execute,dumpballoon]` は、`--event=` と `--async=` のどちらでも同じ意味になる
+  - `\![move]` と `\![moveasync]`（SSTP の `MoveAsync` も）は、`--event=` と `--async=` のどちらでも同じ意味になる。付けると完了イベント（`OnMoveComplete`）が起きる。付けなくても動き、同期（`\![move]`）は止まって待つ（SSP 2.9.45）
 - フルパス指定: 「指定はフルパスで行うこと(相対パス指定不可)」
 - セキュリティ上の制限: 「セキュリティ上の観点から、[操作先]は、SSP管理下のフォルダ(ghostフォルダ、balloonフォルダなど「フォルダ」設定で指定した場所)以下への展開に制限される。また、この制限は適宜強化される可能性があるため、ゴースト自身のデータが置かれているフォルダ以下に限定するのが無難。」
 
