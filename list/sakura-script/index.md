@@ -13,6 +13,7 @@
 - [選択肢マーカー変更コマンド](choice-marker/index.md)
 - [イベントコマンド](event/index.md)
 - [サウンドコマンド](sound/index.md)
+- [ゲームパッドコマンド](gamepad/index.md)
 - [オープンコマンド](open/index.md)
 - [プロパティシステム操作コマンド](property-system-operation/index.md)
 - [未分類コマンド](misc/index.md)

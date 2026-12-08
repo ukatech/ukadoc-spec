@@ -56,6 +56,9 @@ Value: \1\s[10]\0\s[0]\e
   - `\![notifyplugin]`
   - `\![get,property]` ＋2.6.82
   - `\![set,property]` ＋2.6.82
+  - `\![gamepad,keyassign]` ＋2.9.45
+  - `\![gamepad,keyunassign]` ＋2.9.45
+  - `\![gamepad,keyclear]` ＋2.9.45
 
 - **SecurityLevel \[SSP拡張\]**: 下記のいずれか。
 

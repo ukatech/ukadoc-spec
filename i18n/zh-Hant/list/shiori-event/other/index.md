@@ -16,7 +16,7 @@
 - [OnMusicPlayEx](OnMusicPlayEx.md)
 - [OnVideoPlayEx](OnVideoPlayEx.md)
 - [OnMusicPlay](OnMusicPlay.md)
-- [OnMusicPlayEx擴充資訊列表](caption_musicplayex_codes.md)
+- [OnMusicPlayEx 的擴充資訊清單](caption_musicplayex_codes.md)
 - [OnTextDrop](OnTextDrop.md)
 - [OnShellScaling](OnShellScaling.md)
 - [OnBalloonScaling](OnBalloonScaling.md)
@@ -31,3 +31,4 @@
 - [property.get](property.get.md)
 - [property.set](property.set.md)
 - [封存檔操作錯誤代碼](caption_archive_error_codes.md)
+- [按鍵名稱一覧](caption_keyname.md)

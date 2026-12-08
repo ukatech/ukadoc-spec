@@ -2,12 +2,12 @@
 
 **カテゴリ:** Other events
 
-Occurs when a key is pressed while the baseware is active.
+Occurs when a key is entered while the main application is active.
 
-- **Reference0**: The key pressed. (The character printed on the key)
-- **Reference1**: The key pressed. (Win32 virtual-key code)
-- **Reference2**: SSP only. Key press-and-hold count.
-- **Reference3**: SSP only. Character window ID where the key event occurred.
-- **Reference4**: SSP only. Modifier keys, listed as comma-separated values. Example: "ctrl,alt"
+- **Reference0**: The key entered. (The character printed on the keycap, using a name from the [key name list](caption_keyname.md); keys without a name use the numeric virtual key code.)
+- **Reference1**: The key entered. (Win32 virtual key code.)
+- **Reference2**: SSP only: The count of repeated input while the key is held down.
+- **Reference3**: SSP only: The ID of the character window that received the key event.
+- **Reference4**: SSP only: A comma-separated list of modifier keys. Example: "ctrl,alt"
 
 **対応:** Materia / SSP / CROW / Ninix
