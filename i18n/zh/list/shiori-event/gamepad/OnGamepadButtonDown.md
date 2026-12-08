@@ -2,11 +2,11 @@
 
 **カテゴリ:** 游戏手柄事件
 
-游戏手柄按钮按下的瞬间触发。<br />
-持续按住按钮期间不会触发（仅在按下瞬间触发）。<br />
-多个按钮同时发生变化时，每个按钮分别触发事件。<br />
+在游戏手柄的按钮被按下的瞬间触发。<br />
+持续按住按钮时不会触发（仅在按下瞬间触发）。<br />
+多个按钮同时变化时，每个按钮分别触发事件。<br />
 实体游戏手柄的事件会同时广播给所有运行中的 ghost。<br />
-\[2.9.45\] 按下通过[按键分配](../../sakura-script/gamepad/notes_gamepad_keyassign.md)分配的按键时，视为虚拟游戏手柄（手柄索引 4）的按钮被按下，仅在分配了按键的 ghost 中触发。
+\[2.9.45\] 按下通过[按键分配](../../sakura-script/gamepad/notes_gamepad_keyassign.md)指定的按键时，视为虚拟游戏手柄（手柄索引 4）的按钮被按下，仅对分配了按键的 ghost 触发。
 
 - **Reference0**: [手柄索引](caption_gamepad_padindex.md)。
 - **Reference1**: [按钮名称](caption_gamepad_button.md)。

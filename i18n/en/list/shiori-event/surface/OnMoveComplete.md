@@ -1,26 +1,27 @@
 # OnMoveComplete
 
-**カテゴリ:** Surface events
+**カテゴリ:** Surface event
 
-Occurs when a movement initiated by `\![move]` or `\![moveasync]` (or SSTP `EXECUTE MoveAsync`) ends, if an ID was assigned using `--event=` or `--async=` (which have the same meaning).<br />
-The event does not occur if no ID was assigned.<br />
-If the ID does not start with `On`, `OnMoveComplete` occurs and the ID is placed in Reference0. If the ID starts with `On`, an event with that ID as its name occurs instead (the ID is also placed in Reference0).<br />
-The same event occurs whether the destination is reached or the movement is stopped early; Reference2 distinguishes the results.
+Occurs when a move finishes after an ID has been assigned to `\![move]` or `\![moveasync]` (also applies to `EXECUTE MoveAsync` in SSTP) using `--event=` or `--async=` (which have the same meaning).<br />
+It does not occur if no ID is assigned.<br />
+The event provides the end state of the move (completion or interruption), the final position, the remaining movement, and the elapsed time.<br />
+If the ID does not begin with `On`, this `OnMoveComplete` event occurs and the ID is passed in Reference0. If the ID begins with `On`, the event occurs with that ID as its name (and the ID is passed in Reference0).<br />
+Whether the move arrives or is stopped midway, only one event occurs, and Reference2 distinguishes the result.
 
-- **Reference0**: The ID specified by `--event=` or `--async=`.
+- **Reference0**: The ID specified with `--event=` or `--async=`.
 - **Reference1**: The scope number of the character that was moved.
-- **Reference2**: The result: `complete` (the destination was reached, including movements with no displacement or instantaneous movements) or `canceled` (stopped by `\![moveasync,cancel]`, replaced by another movement of the same type, or the character's window does not exist).
-- **Reference3**: The X position at the end of the movement. This is the left edge of the bounding box of the moved character's surface image, in the same coordinate system as `--base=global`. Empty if the window does not exist.
-- **Reference4**: The Y position at the end of the movement (the top edge). Empty if the window does not exist.
-- **Reference5**: The remaining X distance (in pixels, signed: "original target − actual position"). 0 for `complete`. Empty if the window does not exist.
-- **Reference6**: The remaining Y distance.
-- **Reference7**: Milliseconds elapsed since the movement started.
+- **Reference2**: The result. Either `complete` (arrived at the destination; also applies to moves with no movement and immediate moves) or `canceled` (stopped by `\![moveasync,cancel]`, replaced by another move for the same character, or the character has no window).
+- **Reference3**: The final X position. The left edge of the bounding box of the moved character's surface image, in the same coordinate system as `--base=global`. Empty if there is no window.
+- **Reference4**: The final Y position (similarly, the top edge). Empty if there is no window.
+- **Reference5**: The remaining X movement (pixels, signed; "original target − actual position"). 0 for `complete`. Empty if there is no window.
+- **Reference6**: The remaining Y movement.
+- **Reference7**: Milliseconds elapsed since the move started.
 
-For `\![move]` (synchronous), the paused script resumes after this event has been processed. The resumed script can read results recorded in variables by the event handler. However, because the event is sent as a notification in synchronous mode, its response script is not played.<br />
-For `\![moveasync]`, the response script is played as with a normal event (the character can speak on arrival).<br />
-The event does not occur if the movement is discarded because the ghost exits or the shell is switched.
+With `\![move]` (synchronous), the paused script resumes after this event has been handled. The resumed script can read results recorded in variables by the event handler. However, in the synchronous case, the event is sent as a notification, so the response script is not played.<br />
+With `\![moveasync]`, the response script is played as with a normal event (allowing the character to speak upon arrival).<br />
+The event does not occur when a move is discarded because the ghost exits or the shell is switched.
 
-A subsequent movement can be specified with `--base=me` (coordinates relative to the character being moved). To continue for the remaining distance from the stopped position, put Reference5 and Reference6 in `--X=` and `--Y=`. To slide along a wall, set `--X=0` and move vertically only.
+A subsequent move can be written using `--base=me` (coordinates relative to the character being moved). To continue the remaining distance from the stopped position, put Reference5 and Reference6 in `--X=` and `--Y=`. To slide along a wall, set `--X=0` and move only vertically.
 
 **対応:** SSP 2.9.45
 

@@ -2,7 +2,9 @@
 
 **カテゴリ:** Surface command
 
-Move to the specified coordinates. [※See below](bang-moveasync.note.md)
+Moves to the specified coordinates. [See note below](bang-moveasync.note.md)
+
+When an ID is assigned with `--event=` (`--async=` has the same meaning), [OnMoveComplete](../../shiori-event/surface/OnMoveComplete.md) reports the end of movement (completion or interruption), position, remaining movement, and elapsed time. \[2.9.45\]
 
 **対応:** SSP / CROW
 

@@ -52,7 +52,7 @@ screen指定の場合はbase、global指定の場合はright,bottom,centerが利
 
 *イベントID*（`--event=ID`。`--async=ID`も同じ意味）を付けると、移動が終わったときに[OnMoveComplete](../../shiori-event/surface/OnMoveComplete.md)が発生する。IDが`On`で始まるときは、そのIDをイベント名にする。付けなければ発生しない。`\![move]`（同期）にも付けられ、その場合はイベントの処理が終わってからスクリプトが再開する（応答のスクリプトは再生されない）。\[2.9.45\]
 
-*緩急*（`--ease=`）は移動の速さの付け方。省略時は`linear`。\[2.9.45\]
+*緩急*（`--ease=`）は、移動に緩急を付ける指定。省略時は`linear`。\[2.9.45\]
 
 - **linear**: 等速。従来の動き
 - **in**: 加速（だんだん速く）

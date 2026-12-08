@@ -1,21 +1,21 @@
 # Key name list
 
-The same table is used for situations where keys are specified by name (such as the key names for [`\![gamepad,keyassign]`](../../sakura-script/gamepad/bang-gamepad-keyassign.md) and the speed-up key in SSP settings) and for the names in Reference0 of [OnKeyPress](OnKeyPress.md).<br />
-Names are case-insensitive (Reference0 receives them in the lowercase form shown here). Keys without a name in the table have no name in Reference0; instead, it contains the same numeric virtual key code as Reference1.<br />
-Virtual key codes are Windows VK_* values in decimal. Where a virtual key code can be specified instead of a name, write it after `vk:` (example: `vk:96`).<br />
-Symbol names are the characters shown on **keycaps on a Japanese-layout keyboard**. On other layouts, keys with the same characters may be in different positions (in that case, specify the virtual key code).<br />
-\[2.9.45\] The name table is also used for key names in `\![gamepad,keyassign]` (specification with `vk:` is also supported from this version).
+The same table is used for specifying keys by name (such as key names for [`\![gamepad,keyassign]`](../../sakura-script/gamepad/bang-gamepad-keyassign.md) and the speed-up key in SSP settings) and for the names passed in Reference0 of [OnKeyPress](OnKeyPress.md).<br />
+Names are case-insensitive (Reference0 receives them in lowercase as shown here). Keys without a name in the table do not have a name in Reference0; instead, Reference0 contains the same numeric virtual key code as Reference1.<br />
+Virtual key codes are Windows VK_* values (decimal). Where a virtual key code can be specified instead of a name, write it after `vk:` (example: `vk:96`).<br />
+Symbol names are the characters printed on the **keycaps of a Japanese-layout keyboard**. On other layouts, keys with the same characters may be in different positions (in that case, specify the virtual key code).<br />
+\[2.9.45\] The name table is also used for key names in `\![gamepad,keyassign]` (specification using `vk:` is also available from this version).
 
 ## Letters, numbers, and symbols
 
 - **a～z**: Letter keys (virtual key codes 65～90). Reference0 is lowercase.
-- **0～9**: Number row keys (48～57) and numeric keypad digits (96～105). Both keys have the same name.
-- **`-`**: The `-` to the right of the number row (189) and the numeric keypad `-` (109). They have the same name.
-- **`.`**: The `.` in the row below the letters (190) and the numeric keypad `.` (110). They have the same name.
-- **`/`**: The `/` in the row below the letters (191) and the numeric keypad `/` (111). They have the same name.
-- **`*`**: Numeric keypad `*` (106).
-- **`+`**: Numeric keypad `+` (107).
-- **`=`**: Numeric keypad `=` (146; numeric keypad on the NEC PC-9800 series layout).
+- **0～9**: Keys on the number row (48～57) and numbers on the numeric keypad (96～105). Both keys have the same name.
+- **`-`**: `-` to the right of the number row (189) and `-` on the numeric keypad (109). They have the same name.
+- **`.`**: `.` on the row below the letters (190) and `.` on the numeric keypad (110). They have the same name.
+- **`/`**: `/` on the row below the letters (191) and `/` on the numeric keypad (111). They have the same name.
+- **`*`**: `*` on the numeric keypad (106).
+- **`+`**: `+` on the numeric keypad (107).
+- **`=`**: `=` on the numeric keypad (146; numeric keypad on the NEC PC-9800 series layout).
 - **`:`**: The `:` key (186).
 - **`;`**: The `;` key (187).
 - **`,`**: The `,` key (188).
@@ -37,7 +37,7 @@ Symbol names are the characters shown on **keycaps on a Japanese-layout keyboard
 - **pause**: Pause (19)
 - **capslock**: Caps Lock (20)
 - **kana**: Kana (21)
-- **kanji**: Half-width/full-width (25)
+- **kanji**: Half-width/Full-width (25)
 - **escape**: Esc (27)
 - **space**: Space (32)
 - **pageup**: Page Up (33)
@@ -61,7 +61,7 @@ Symbol names are the characters shown on **keycaps on a Japanese-layout keyboard
 
 ## Names that distinguish left and right
 
-The following names are used to specify left and right keys separately. They do not appear in Reference0 of `OnKeyPress` (`OnKeyPress` receives `shift` `control` `alt` without distinguishing left and right). They are available only on Windows NT-based operating systems.
+The following names are used to specify left and right keys separately. They are not passed in Reference0 of `OnKeyPress` (`OnKeyPress` receives `shift` `control` `alt` without distinguishing left and right). They are available only on Windows NT-based operating systems.
 
 - **shift-left**: Left Shift (160)
 - **shift-right**: Right Shift (161)
@@ -74,6 +74,6 @@ The following names are used to specify left and right keys separately. They do 
 
 Keys such as the following have no names in the table. Reference0 contains the numeric virtual key code.
 
-- Windows keys (91, 92), Application key (Menu key; 93)
-- Convert (28), Non-convert (29), and the `\` (`_`) key on a Japanese layout (226)
+- Windows keys (91 and 92), Application key (Menu key; 93)
+- Convert (28) and Non-convert (29), the `\` (`_`) key on a Japanese layout (226)
 - Virtual key code indicating IME processing (229)

@@ -2,7 +2,9 @@
 
 **カテゴリ:** surface 指令
 
-移動至指定座標。[※請參閱下方說明](bang-moveasync.note.md)
+移動至指定座標。[※參見下文](bang-moveasync.note.md)
+
+以 `--event=`（`--async=` 意義相同）指定 ID 時，可透過 [OnMoveComplete](../../shiori-event/surface/OnMoveComplete.md) 接收移動結束（完成或中斷）時的位置、剩餘移動量及經過時間。\[2.9.45\]
 
 **対応:** SSP / CROW
 

@@ -2,7 +2,8 @@
 
 **カテゴリ:** ゲームパッドコマンド
 
-キーボードのキーを、仮想ゲームパッド（パッドインデックス4）のボタンか軸に割り当てる。割り当てたキーの押下・解放が、`OnGamepadButtonDown` / `OnGamepadButtonUp` / `OnGamepadAxisMove` として、このゴーストにだけ届く。仕組みの全体は[キーアサインについて](notes_gamepad_keyassign.md)。<br />
+キーボードのキーを、仮想ゲームパッド（パッドインデックス4）のボタンか軸に割り当てる。割り当てたキーの押下・解放が `OnGamepadButtonDown` / `OnGamepadButtonUp` / `OnGamepadAxisMove` として、このゴーストにだけ届く。仕組みの全体は[キーアサインについて](notes_gamepad_keyassign.md)。<br />
+対象になるのは、SSPで起動中のいずれかのゴーストが前面にある（フォーカスを持っている）ときに、ゴーストの窓へ届いたキー入力だけ。割り当てたキーは、そのゴーストへの `OnKeyPress` が届かなくなる。<br />
 同じキーをもう一度指定すると、割り当て先を置き換える（押下中なら、古い割り当て先を解放して、新しい割り当て先の押下にする）。<br />
 ゴースト（SHIORI）の起動ごとの状態で、保存されない。SHIORIのアンロードで消えるので、[OnInitialize](../../shiori-event/boot-close-change/OnInitialize.md) の応答（NOTIFY なので[ValueNotifyヘッダ](../../../spec/shiori3/response.md)）などで毎回登録する。NOTIFYでも実行できるタグ。認可されていないSSTP（外部から送られたスクリプト）では実行されない。<br />
 指定が正しくないとき（未知のキー名・割り当て先、割り当てできないキー、側の指定が合わない軸）は、何もせず、エラーログに警告を記録する。
@@ -13,7 +14,7 @@
   - 割り当てできないキーは[キーアサインについて](notes_gamepad_keyassign.md#割り当てできないキー)。
 - **割り当て先**: 次のいずれか。大文字小文字は区別しない。
   - [ボタン名](../../shiori-event/gamepad/caption_gamepad_button.md): `A` `B` `X` `Y` `LB` `RB` `LSB` `RSB` `Start` `Back` `DPadUp` `DPadDown` `DPadLeft` `DPadRight`。押している間が押下中。
-  - スティックの軸と側: `LeftStickX-` `LeftStickX+` `LeftStickY-` `LeftStickY+` `RightStickX-` `RightStickX+` `RightStickY-` `RightStickY+`。末尾の `+` / `-` は、そのキーを押したときに軸が動く向き（`-` 側と `+` 側のキーを別々に割り当てる）。側を省略するとエラー。
+  - スティックの軸と側: `LeftStickX-` `LeftStickX+` `LeftStickY-` `LeftStickY+` `RightStickX-` `RightStickX+` `RightStickY-` `RightStickY+`。末尾の `+` / `-` はそのキーを押したときに軸が動く向き（`-` 側と `+` 側のキーを別々に割り当てる）。側を省略するとエラー。
   - トリガーの軸: `LeftTrigger` `RightTrigger`（押している間が最大値。`+` は付けても付けなくてもよく、`-` はエラー）。
 
 **対応:** SSP 2.9.45

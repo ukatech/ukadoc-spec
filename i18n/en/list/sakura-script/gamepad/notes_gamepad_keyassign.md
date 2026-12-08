@@ -1,29 +1,29 @@
 # Key assignments
 
-This mechanism assigns keyboard keys to gamepad buttons and axes and delivers presses and releases as [gamepad events](../../shiori-event/gamepad/index.md).<br />
-[OnKeyPress](../../shiori-event/other/OnKeyPress.md) only reports the instant a key is pressed, does not report its release, and includes auto-repeat events while the key is held. With key assignments, presses (`OnGamepadButtonDown`) and releases (`OnGamepadButtonUp`) are always delivered in pairs, holding a key does not cause repeats, and simultaneous presses of multiple keys can be tracked as state. The same handlers used for physical gamepads can be used for real-time keyboard control.<br />
+This mechanism assigns keyboard keys to gamepad buttons and axes and reports presses and releases as [gamepad events](../../shiori-event/gamepad/index.md).<br />
+[OnKeyPress](../../shiori-event/other/OnKeyPress.md) only reports the instant a key is pressed, does not report its release, and includes auto-repeat while the key is held. With key assignments, presses (`OnGamepadButtonDown`) and releases (`OnGamepadButtonUp`) always arrive in pairs, holding a key does not repeat the event, and multiple simultaneous key presses can be tracked as state. This allows real-time keyboard controls to use the same handlers as a physical gamepad.<br />
 Introduced in \[2.9.45\].
 
 ## Virtual gamepad
 
-Assigned key operations are delivered as operations on a **virtual gamepad** with pad index `4` (physical devices use 0–3). The last Reference of each event identifies the input source as `keyboard` (physical devices use `xinput`).
+Assigned key operations arrive as operations on a **virtual gamepad** with pad index `4` (physical devices use 0–3). The final Reference of each event contains `keyboard` as the input source (physical devices use `xinput`).
 
 - `OnGamepadConnected` / `OnGamepadDisconnected`: Reference0 = `4`, Reference1 = `keyboard`
 - `OnGamepadButtonDown` / `OnGamepadButtonUp`: Reference0 = `4`, Reference1 = [button name](../../shiori-event/gamepad/caption_gamepad_button.md), Reference2 = `keyboard`
 - `OnGamepadAxisMove`: Reference0 = `4`, Reference1 = [axis name](../../shiori-event/gamepad/caption_gamepad_axis.md), Reference2 = raw value, Reference3 = normalized value, Reference4 = `keyboard`
 
-`OnGamepadConnected` occurs when the first key is assigned for that ghost. `OnGamepadDisconnected` occurs when the last assignment is removed (using [`\![gamepad,keyunassign]`](bang-gamepad-keyunassign.md) or [`\![gamepad,keyclear]`](bang-gamepad-keyclear.md)). Both occur shortly after the tag finishes executing, not during execution.
+`OnGamepadConnected` occurs when the first key is assigned by that ghost. `OnGamepadDisconnected` occurs when the last assignment is removed (using [`\![gamepad,keyunassign]`](bang-gamepad-keyunassign.md) or [`\![gamepad,keyclear]`](bang-gamepad-keyclear.md)). Both occur shortly after the tag is executed, not during its execution.
 
 ## Usage
 
-The ghost registers assignments. Key events are delivered **only to the ghost that registered the assignments**. Unregistered ghosts are unaffected (`OnKeyPress` is still delivered as before).<br />
-It is recommended to register assignments in the response to [OnInitialize](../../shiori-event/boot-close-change/OnInitialize.md), which occurs each time SHIORI is loaded, including on reload. Because `OnInitialize` is a NOTIFY, `Value` is not played, but tags such as `\![gamepad,keyassign]` can execute even in a NOTIFY, so they are executed when returned in the [ValueNotify header](../../../spec/shiori3/response.md). They can also be written in the response script for a normal event such as `OnBoot`, but `OnBoot` does not occur when SHIORI is reloaded, so use `OnInitialize` to register them again after a reload.
+The ghost registers the assignments. Key events are delivered **only to the ghost that registered the assignments**. Nothing changes for ghosts that have not registered assignments (`OnKeyPress` is still delivered as before).<br />
+It is best to register assignments in the response to [OnInitialize](../../shiori-event/boot-close-change/OnInitialize.md) (which occurs whenever SHIORI is loaded, including on reload). Since `OnInitialize` is a NOTIFY, `Value` is not played, but tags such as `\![gamepad,keyassign]` can be executed in a NOTIFY, so they are executed if returned in the [ValueNotify header](../../../spec/shiori3/response.md). They can also be written in the response script for a normal event such as `OnBoot`, but `OnBoot` does not occur when SHIORI is reloaded, so register them in `OnInitialize` if they must be registered again after a reload.
 
 ```sakurascript
 \![gamepad,keyassign,w,LeftStickY+]\![gamepad,keyassign,s,LeftStickY-]\![gamepad,keyassign,a,LeftStickX-]\![gamepad,keyassign,d,LeftStickX+]\![gamepad,keyassign,space,A]
 ```
 
-In YAYA, assigning to the variable `res_valuenotify` inside `OnInitialize` returns it as the ValueNotify header (for other SHIORI implementations, see their respective specifications).
+In YAYA, assigning the script to the variable `res_valuenotify` in `OnInitialize` returns it as the ValueNotify header (for other SHIORI implementations, see their respective specifications).
 
 ```
 OnInitialize
@@ -32,67 +32,67 @@ OnInitialize
 }
 ```
 
-- Assignments are per-run state for the ghost (SHIORI) and are not saved. They are all cleared when SHIORI is unloaded (when the ghost is closed or switched, or SHIORI is reloaded), so register them again on each start and reload.
-- Switching shells or balloons or using `\![reload,shell]` does not clear them.
-- `\![gamepad,...]` in scripts sent from external sources, such as unauthorized SSTP, is ignored.
-- `OnGamepadConnected` registered during ghost loading (such as in `OnInitialize`) is delivered after the ghost becomes available, following a short delay of up to about 5 seconds.
-- The ghost itself provides screens where users select keys, such as a settings screen. SSP does not change assignments.
+- Assignments are state associated with each ghost (SHIORI) session and are not saved. All assignments are cleared when SHIORI is unloaded (when the ghost closes or is switched, or when SHIORI is reloaded), so register them again on each startup and reload.
+- Switching shells or balloons, or using `\![reload,shell]`, does not clear them.
+- `\![gamepad,...]` in externally sent scripts (such as unauthorized SSTP) is ignored.
+- An `OnGamepadConnected` event caused by registration during ghost loading (such as in `OnInitialize`) is delivered after the ghost becomes available, with a short delay (up to about 5 seconds).
+- The ghost itself must provide any interface for users to choose keys, such as a settings screen. SSP does not change assignments.
 
 ## Delivery scope
 
-- The only input source is keyboard input while SSP is in the foreground. Keys pressed while using another application are not delivered; SSP does not continuously monitor the keyboard.
-- Each ghost that has assigned a key receives events according to its own assignments, **regardless of which ghost owns the window in which the key was pressed**. Delivery is not limited to the ghost whose window received the input. If multiple ghosts assign the same key, all of them receive it.
-- Physical gamepad events are delivered to all ghosts as before.
+- Input is limited to key input delivered to a ghost window while any ghost running in SSP is in the foreground (has focus). Keys pressed while using another application are not delivered (SSP does not continuously monitor the keyboard).
+- Each ghost that assigned a key receives events according to its own assignments, **regardless of which ghost owns the window where the key was pressed** (not just the ghost whose window received the input). If multiple ghosts have assigned the same key, all of them receive it.
+- Physical gamepad events are still delivered to all ghosts as before.
 
 ### Why focus is required
 
-Physical gamepad events are delivered even when SSP is not in the foreground. Keyboard key assignments work only when keyboard input is delivered to a foreground SSP ghost window, and do not work while another application is in use. This is intentional and cannot be changed through ghost or user settings.
+Physical gamepad events are delivered even when SSP is not in the foreground. Keyboard key assignments work only when key input reaches a foreground SSP ghost window; they do not work while another application is in use. This is intentional and cannot be changed by ghost or user settings.
 
 !!! note "Design rationale"
-    - Unlike a gamepad, the keyboard is an input device shared by all applications. If SSP could capture keys typed in other applications, it would be equivalent to a keylogger, allowing SSP ghosts to see passwords and messages as they are typed.
-    - Ghosts are third-party programs that can communicate over a network. In a system where a ghost's tags determine key assignments, allowing input without focus would let a ghost capture and transmit typed content simply by assigning every letter key. A ghost's declarations alone cannot make this safe.
-    - Even if the keys could be captured, they would also be delivered to the foreground application. Capturing `W` `A` `S` `D` in the background would still type those characters into the foreground application, making background control with character keys impractical.
-    - For this reason, SSP does not monitor the keyboard using OS hooks or continuous key-state reads; it uses only keyboard input delivered to SSP windows. If any ghost window has focus, ghosts that assigned a key receive it regardless of which ghost window it was pressed in.
+    - Unlike a gamepad, a keyboard is an input device shared by all applications. If SSP could capture keys typed in other applications, it would be equivalent to a keylogger, allowing SSP ghosts to see passwords and messages being entered.
+    - Ghosts are programs created by third parties and can communicate over a network. With a mechanism that lets ghost tags determine key assignments, allowing input without focus would let a ghost send entered text elsewhere simply by assigning all letter keys. A ghost's declarations alone cannot make this safe.
+    - Even if the keys could be captured, they would also reach the foreground application. Capturing `W` `A` `S` `D` in the background would also type those characters into the foreground application, making background control with character keys impractical.
+    - For these reasons, SSP does not monitor the keyboard (through OS hooks or continuous key-state polling) and uses only key input delivered to SSP windows. If any ghost window has focus, ghosts that assigned a key receive it regardless of which ghost window received the key press.
 
-    Use a physical gamepad for background control.
+    To control a ghost in the background, use a physical gamepad.
 
-## Presses and releases
+## Press and release
 
-- Auto-repeat does not generate repeated presses while a key is held.
-- When multiple keys are assigned to the same button, the button remains pressed while any one of them is held and is released when all are released. Axes are handled similarly when multiple keys are assigned to the same side.
-- If SSP cannot receive a key release while the key is held, it treats the key as released and generates `OnGamepadButtonUp` / `OnGamepadAxisMove` (return to zero). This occurs in the following cases:
+- Auto-repeat does not cause repeated press events while a key is held.
+- When multiple keys are assigned to the same button, the button remains pressed as long as any one of them is held and is released when all are released. Axes are handled similarly when multiple keys are assigned to the same side.
+- If a key release becomes undeliverable to SSP while the key is held, SSP treats it as a release and generates `OnGamepadButtonUp` / `OnGamepadAxisMove` (return to zero). This occurs in the following cases:
   - SSP becomes inactive (the user switches to another application).
-  - Focus moves to another SSP window that does not receive keyboard input, such as a settings screen, and the held key is released there.
-  - The assignment of a held key is removed.
+  - Focus moves to another SSP window (such as a settings screen that does not receive key input), and the held key is released there.
+  - The assignment for a held key is removed.
   - The ghost enters the cache (assignments remain).
-- However, when SHIORI is unloaded, the state is silently discarded without generating release events or `OnGamepadDisconnected`.
+- However, when SHIORI is unloaded, assignments are discarded without generating release events or `OnGamepadDisconnected`.
 
 ## Axes
 
-- For sticks, assign keys separately to the `-` and `+` sides. The value has three possible states: `-32767` / `0` / `32767` (normalized values `-1.0` / `0.0` / `1.0`); it does not change gradually. The value is `0` when keys on both sides are held simultaneously.
-- For triggers, the value is `255` (normalized value `1.0`) while held and `0` when released.
-- `OnGamepadAxisMove` occurs only when the value changes, including a return to zero. Diagonal input is not normalized (`W`+`D` has a length of 1.41 times), so the ghost must normalize it if needed.
+- For sticks, assign separate keys to the `-` and `+` sides. Values are limited to `-32767` / `0` / `32767` (normalized values `-1.0` / `0.0` / `1.0`) and do not change gradually. The value is `0` when keys for both sides are pressed simultaneously.
+- For triggers, the value is `255` (normalized value `1.0`) while the key is held and `0` when released.
+- `OnGamepadAxisMove` occurs only when the value changes (including a return to zero). Diagonal input is not normalized (`W`+`D` produces a length of 1.41 times the normal length), so the ghost must do this if needed.
 
-## Relationship with OnKeyPress
+## Relationship to OnKeyPress
 
-- **Keys assigned by a ghost no longer generate `OnKeyPress` for that ghost.** This prevents double responses; removing the assignment restores the original behavior.
-- Assigned keys take priority over other SSP key operations. Assigning `Enter` or arrow keys prevents them from operating balloon choices in that ghost (`Enter` or `Ctrl`+arrow). Assigning `Shift` prevents `Shift` from working in region selection mode.
-- While a key that overlaps the speed-up key (the `Talk.SpeedUpKey` setting, defaulting to `Ctrl`) is assigned, fast-forwarding that ghost's script does not work. Assigning `control` affects both left and right `Ctrl`; even if only `control-left` is assigned, fast-forwarding stops when the speed-up key is `Ctrl` without a left/right distinction.
+- **Keys assigned by a ghost no longer generate `OnKeyPress` for that ghost.** This prevents duplicate reactions; removing the assignment restores the original behavior.
+- Assigned keys take priority over other SSP key operations. If `Enter` or arrow keys are assigned, they no longer operate balloon choices (`Enter` or `Ctrl`+arrow) for that ghost. If `Shift` is assigned, `Shift` no longer works for region selection mode.
+- While a key that overlaps with the speed-up key (`Talk.SpeedUpKey` in settings; default is `Ctrl`) is assigned, fast-forwarding that ghost's script does not work. Assigning `control` affects both left and right `Ctrl`; even if only `control-left` is assigned, fast-forwarding stops if the speed-up key is set to `Ctrl` without distinguishing left from right.
 
 ## Keys that cannot be assigned
 
-The following keys cannot be assigned; tags specifying them are ignored, and `keyassign` records a warning in the error log.
+The following keys cannot be assigned (tags specifying them are ignored; `keyassign` records a warning in the error log).
 
 - `alt`, `alt-left`, `alt-right` (interfere with the system menu)
 - `f10`, `f11` (`f11` is used to toggle full-screen mode)
 - `printscreen`
-- Keys without names in the [key name list](../../shiori-event/other/caption_keyname.md), such as the Windows key and application key (menu key)
+- Windows key, application key (menu key), and other keys without names in the [key name list](../../shiori-event/other/caption_keyname.md)
 
 `escape` can be assigned, but in full-screen mode it is used to exit full-screen mode and is not delivered to the assignment.
 
 ## Notes
 
-- **While Japanese input (IME) is on, character key input does not generate gamepad events.** The IME receives character keys first and delivers them to the application only as virtual key code 229 (`VK_PROCESSKEY`), so assigned character keys such as `W` `A` `S` `D` do not work (the same applies to `OnKeyPress`). Ghosts that use character keys for game-like controls should instruct users to turn off the IME. Non-character keys such as function keys, arrow keys, `Space`, and `Shift` may still be delivered while the IME is on.
-- The number of simultaneous key presses that can be detected correctly depends on the keyboard; some models miss certain combinations.
-- If a Windows accessibility prompt, such as Sticky Keys (pressing `Shift` five times), appears during keyboard operation, the foreground window changes and held keys are treated as released.
-- When supporting both physical gamepads and the virtual gamepad, distinguish the input source using Reference0 (0–3 for physical devices, 4 for the virtual device) or the last Reference (`xinput` or `keyboard`).
+- **While Japanese input (IME) is on, character key input does not generate gamepad events.** The IME receives character keys first, and the application receives them only as virtual key code 229 (`VK_PROCESSKEY`), so assigned character keys such as `W` `A` `S` `D` do not work (`OnKeyPress` behaves the same way). Ghosts that use character keys for game-like controls should instruct users to turn off the IME while using those controls. Non-character keys such as function keys, arrow keys, `Space`, and `Shift` may still be delivered while the IME is on.
+- The number of simultaneous key presses that can be detected correctly depends on the keyboard (some models miss certain combinations).
+- If a Windows accessibility prompt such as Sticky Keys (pressing `Shift` 5 times) appears during key operations, the foreground window changes and held keys are treated as released.
+- When supporting both physical gamepads and keyboard input, the input source can be distinguished by Reference0 (0–3 for physical devices, 4 for virtual) or the final Reference (`xinput` or `keyboard`).
