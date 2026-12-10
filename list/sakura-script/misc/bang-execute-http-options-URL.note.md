@@ -26,7 +26,13 @@
   \[2.8.92\] rss-get/rss-postでは返す項目の更新日時の下限（その日の0時から）。省略時は下限なし。
 - **--header=SomeHeader: リクエストヘッダの中身 \[2.6.40\]**: 任意の名前のリクエストヘッダを設定する。名前と中身を区切るコロンは必須。<br />
   SSPが用意したヘッダ情報を上書きするため、指定に矛盾がないよう利用時に注意すること。
+- **--info \[2.9.47\]**: 取得ごとに、転送の情報(ステータスコード、リダイレクト、所要時間、受信サイズなど。cURLの`-w`の変数と同じ名前)を通知する。値はなく、HTTPは[OnExecuteHTTPInfo](../../shiori-event/other-communication/OnExecuteHTTPInfo.md)、RSSは[OnExecuteRSS_Info](../../shiori-event/other-communication/OnExecuteRSS_Info.md)、iCalは[OnExecuteICal_Info](../../shiori-event/other-communication/OnExecuteICal_Info.md)、WebSocketは[OnExecuteWebSocket_Info](../../shiori-event/other-communication/OnExecuteWebSocket_Info.md)で通知される。指定しなければ通知されない。<br />
+  成功と失敗のどちらでも通知され、SSLInfo系イベントの直後、CompleteやFailureの前に発生する。--async・--syncでOnから始まるIDを指定しても、イベント名は変わらない。
 - **--insecure \[2.7.34\]**: TLS証明書の検証をスキップする。
+- **--keep-error-body \[2.9.47\]**: エラー応答(4xxや5xxなど、ステータスが200・202・203以外の応答)の本文も、正常時と同じ経路で取り込む。--fileを指定していればそのファイルへ、--nofileを指定していればメモリへ(Reference3)入る。--sync・--asyncのどちらでも同じである。<br />
+  指定しなければ、エラー応答の本文は保存せずに読み捨てる。\[2.9.47\] より、--asyncでも保存しなくなった(それ以前の--asyncは、常にエラー応答の本文を保存していた)。エラー応答の本文を使っているゴーストは、このオプションを付けること。<br />
+  --fileと一緒に指定すると、エラー応答の本文が、そのファイルの以前の内容を置き換える。本文だけを見たいときは--nofileを使うとよい。<br />
+  転送(3xx)、認証(401)、本文のない応答(HEAD、204、304)の扱いは変わらない。[OnExecuteHTTPFailure](../../shiori-event/other-communication/OnExecuteHTTPFailure.md)のReference4(ステータス番号)とReference6(応答ヘッダ)は、指定の有無にかかわらず入る。WebSocketには適用されない。
 - **--limit=件数 \[2.8.90\]**: ical-get/ical-post・rss-get/rss-post \[2.8.92\] 限定。[※iCal絞り込みオプション](bang-execute-ical-post-URL.note.md)・[※RSS絞り込みオプション](bang-execute-rss-post-URL.note.md)を参照。<br />
   返すイベントの最大件数。省略時は200件、0を指定すると無制限。<br />
   --limitだけを書いた場合は、開始日を当日とする期間モードになる。--from・--to・--expand・--limitをどれも書かなかった場合は件数の上限も無い（全件返す）。<br />
@@ -69,4 +75,4 @@
 - **--to=yyyymmdd \[2.8.90\]**: ical-get/ical-post・rss-get/rss-post \[2.8.92\] 限定。[※iCal絞り込みオプション](bang-execute-ical-post-URL.note.md)・[※RSS絞り込みオプション](bang-execute-rss-post-URL.note.md)を参照。<br />
   返すイベントの期間の終了日（この日を含む）。<br />
   \[2.8.92\] rss-get/rss-postでは返す項目の更新日時の上限（その日の終わりまで）。省略時は上限なし。
-- **--m_websocketProtocol=Sec-Websocket-Protocol \[2.8.08\]**: WebSocket接続の際に使用する、Sec-Websocket-Protocolヘッダを指定する。指定しなければこのヘッダ自体が送られれない。
+- **--websocket-protocol=Sec-Websocket-Protocol \[2.8.08\]**: WebSocket接続の際に使用する、Sec-Websocket-Protocolヘッダを指定する。指定しなければこのヘッダ自体が送られない。
