@@ -6,11 +6,11 @@
 
 --async・--syncでOnから始まるIDを指定した場合でも、イベント名は置き換わらず常に本イベントで通知される。どのリクエストのものかはReference0で判別すること。
 
-\[2.9.47\] 最後に接続した相手のTLSの情報を通知する。リダイレクトでTLSでない接続に替わったときは通知されない。それ以前は、取得を終えて接続を閉じたあとに通知の準備をしていたため、https接続でも通知されなかった。
+\[2.9.47\] 最後に接続した相手のTLSの情報を通知する。リダイレクトでTLSでない接続に替わったときは通知されない。それ以前は、取得を終えて接続を閉じたあとに通知の準備をしていたため、https接続でも通知されなかった。証明書の検証に失敗した接続でも、相手の証明書の情報(Reference3以降。取れたもの)が通知される。このときのReference2は`sslverify`で、続けて[OnExecuteHTTPFailure](OnExecuteHTTPFailure.md)が通知される。
 
 - **Reference0**: async ID (無ければからっぽ)
 - **Reference1**: 取得URL
-- **Reference2**: httpレスポンスコード (エラーでも通知される)
+- **Reference2**: httpレスポンスコード (エラーでも通知される)。証明書の検証に失敗してTLSの接続が成立しなかったとき(\[2.9.47\])は、レスポンスが無いので`sslverify`が入る。理由は[OnExecuteHTTPInfo](OnExecuteHTTPInfo.md)の`errormsg`に入る(`--info`を付けたとき)
 - **Reference3**: 通信バージョン。使われた暗号スイートが使えるTLSの最低のバージョンで、"TLSv1.2"や"TLSv1.3"などが入る。交渉された実際のバージョンではない(交渉されたバージョンは[OnExecuteHTTPInfo](OnExecuteHTTPInfo.md)の`ssl_version`で分かる)。
 - **Reference4**: 暗号化方法<br />
   例：TLS_AES_256_GCM_SHA384、ECDHE-ECDSA-AES256-GCM-SHA384

@@ -40,7 +40,7 @@ Reference2以降は次の決まりに従う。
 - **time_appconnect**: 取得を始めてから、TLSハンドシェイクが終わるまでの時間。TLSでなければ含まれない。
 - **time_starttransfer**: 取得を始めてから、最終応答の最初の1バイトを受け取るまでの時間。
 - **time_total**: 取得を始めてから、終わるまでの時間。
-- **errormsg**: 失敗の補足(`connect() Failed.`など)。補足が無ければ含まれない。Failureイベントの`Reference4`のエラー名とは別のもので、文面は将来変わることがある。
+- **errormsg**: 失敗の補足(`connect() Failed.`など)。証明書の検証に失敗したときは、末尾に理由が付く(`TLS handshake failed. Retry limit reached. (certificate verify failed: self-signed certificate)`など。理由はOpenSSLの文言)。補足が無ければ含まれない。Failureイベントの`Reference4`のエラー名とは別のもので、文面は将来変わることがある。
 
 ## 時間の表記
 
