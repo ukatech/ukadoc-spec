@@ -26,6 +26,9 @@
   \[2.8.92\] rss-get/rss-postでは返す項目の更新日時の下限（その日の0時から）。省略時は下限なし。
 - **--header=SomeHeader: リクエストヘッダの中身 \[2.6.40\]**: 任意の名前のリクエストヘッダを設定する。名前と中身を区切るコロンは必須。<br />
   SSPが用意したヘッダ情報を上書きするため、指定に矛盾がないよう利用時に注意すること。
+- **--http3 \[2.9.47\]**: HTTP/3(QUIC)で接続する。値はなく、既定ではHTTP/3は使わない(HTTP/1.1か、サーバーが選べばHTTP/2になる)。互換のための明示指定であり、ゴーストの更新のような、あまり頻繁でない通信に向く。<br />
+  UDPが通らない・QUICの握手が成立しないなどでQUICの接続を張れなかったときは、リクエストを送る前に限り、TCP(HTTP/2かHTTP/1.1)で取得を続ける。そのサーバー(ホストとポート)には、以後SSPを終了するまでHTTP/3を試さない。リクエストを送ったあとの失敗では切り替えず、通常の再試行になる。<br />
+  SOCKSやプロキシの設定中、WebSocket、http(TLSなし)では無視され、HTTP/3は使われない。QUICのためUDPを使うので、ファイアウォールでUDPを遮断していると、最初の接続に数秒の待ちが入ってからTCPに切り替わる。
 - **--info \[2.9.47\]**: 取得ごとに、転送の情報(ステータスコード、リダイレクト、所要時間、受信サイズなど。cURLの`-w`の変数と同じ名前)を通知する。値はなく、HTTPは[OnExecuteHTTPInfo](../../shiori-event/other-communication/OnExecuteHTTPInfo.md)、RSSは[OnExecuteRSS_Info](../../shiori-event/other-communication/OnExecuteRSS_Info.md)、iCalは[OnExecuteICal_Info](../../shiori-event/other-communication/OnExecuteICal_Info.md)、WebSocketは[OnExecuteWebSocket_Info](../../shiori-event/other-communication/OnExecuteWebSocket_Info.md)で通知される。指定しなければ通知されない。<br />
   成功と失敗のどちらでも通知され、SSLInfo系イベントの直後、CompleteやFailureの前に発生する。--async・--syncでOnから始まるIDを指定しても、イベント名は変わらない。
 - **--insecure \[2.7.34\]**: TLS証明書の検証をスキップする。

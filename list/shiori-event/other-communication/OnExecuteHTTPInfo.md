@@ -24,7 +24,7 @@ Reference2以降は次の決まりに従う。
 名前はcURLの`-w`の変数に合わせてある。cURLに無い`ssl_version`、`content_encoding`、`redirect_url_N`は、近い名前を付けた独自のキーである。
 
 - **response_code**: 最終応答のステータスコード(10進)。応答が無ければ含まれない。
-- **http_version**: `1.1`または`2`。HTTP/2で通信したときだけ`2`になる。
+- **http_version**: `1.1`、`2`、`3`のいずれか。HTTP/2で通信したときは`2`、[--http3](../../sakura-script/misc/bang-execute-http-options-URL.note.md)で指定してHTTP/3で通信したときは`3`になる。
 - **url_effective**: 最後に取得しようとしたURL。リダイレクトを追ったときは転送先のURLになる。ユーザー名とパスワードは含まれない。`--param`で付けたパラメータも含まれない。
 - **num_redirects**: 追った転送の回数。0のときも含まれる。接続に失敗した転送先も数える。
 - **redirect_url_N**: N番目の転送先URL(絶対URL)。Nは1から`num_redirects`まで。ユーザー名とパスワードは含まれない。
