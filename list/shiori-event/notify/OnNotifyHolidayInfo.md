@@ -10,4 +10,6 @@ SSPの言語フォルダにある祝日表(holidays.txt、地域設定の国別�
 - **Reference1**: 日付。(2026,01,01のようにカンマ区切りで)
 - **Reference2**: 読み込んだ祝日表の国コード(ISO 3166。holidays-GB.txtならGB)。国別でない既定の表(holidays.txt)なら空。
 
+今日の祝日名と国コードは、プロパティシステムの[system.holiday.(キー)](../../propertysystem/property-system/system.holiday.md)でも読める。
+
 **対応:** SSP 2.9.11

@@ -7,4 +7,6 @@ OSがタブレット機の操作に最適化された状態に切り替えられ
 
 - **Reference0**: 0/1：1がタブレットモード(OSがタブレット機の操作に最適化された状態)、0がモードOFF
 
+現在の状態は、プロパティシステムの[system.tablet.mode](../../propertysystem/property-system/system.tablet.mode.md)でも読める。
+
 **対応:** SSP 2.5.02

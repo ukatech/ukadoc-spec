@@ -2,35 +2,37 @@
 
 **カテゴリ:** OS 狀態事件
 
-OS 端變更桌面桌布時觸發。*\[啟動時NOTIFY/其他GET\]*<br />
-除了使用者在個人化設定等處變更桌布之外，透過投影片播放或 Windows 聚焦自動更換桌布，以及切換佈景主題時也會觸發。<br />
-投影片播放和聚焦最短會每隔1分鐘自動切換一次，因此若由這兩者觸發，即使在啟動後也會以 NOTIFY（無法發話）通知。<br />
-這與透過影像檔 DnD 變更桌布時的[OnWallpaperChange](../file-drop/OnWallpaperChange.md)是不同事件；若 SSP 自行變更桌布（Reference1 為 self），則兩個事件都會觸發。若同時處理兩者，請注意避免重複處理。<br />
-在[視窗模式](OnWindowModeChange.md)中，對 ghost 而言，桌布就是容器的背景。OS 端變更桌布時，只有容器背景為「桌面」才會觸發；背景為白、灰、黑或影像時則不會觸發。相對地，容器背景切換時（容器選單、[`\![set,wallpaper]`](../../sakura-script/event/bang-set-wallpaper.md)、[`\![restore,wallpaper]`](../../sakura-script/event/bang-restore-wallpaper.md)），以及切換視窗模式使 ghost 所見的背景改變時，會觸發此事件。僅重新選取相同背景不會觸發。<br />
-若為 perghost（每個 ghost 使用一個容器），只有自己所在容器的背景變更時才會觸發。
+OS 端的桌面桌布變更時觸發。*\[啟動時為 NOTIFY／其他情況為 GET\]*<br />
+除了使用者透過個人化設定等方式變更桌布，投影片放映或 Windows 焦點自動更換桌布，以及切換佈景主題時也會觸發。<br />
+由於投影片放映和 Windows 焦點最短每分鐘自動切換一次，因此由這兩者觸發時，即使已啟動也會以 NOTIFY（無法發話）通知。<br />
+這是與透過拖放圖片檔案變更桌布時觸發的 [OnWallpaperChange](../file-drop/OnWallpaperChange.md) 不同的事件；SSP 自行變更桌布時（Reference1 為 self）兩者都會觸發。若對兩者都做出反應，請注意避免重複處理。<br />
+在[視窗模式](OnWindowModeChange.md)下，對 ghost 而言，桌布是容器的背景。只有容器背景為「桌面」時，OS 端的桌布變更才會觸發此事件；背景為白色、灰色、黑色或圖片時則不會。此時會在容器背景切換時（透過容器選單、[`\![set,wallpaper]`](../../sakura-script/event/bang-set-wallpaper.md)、[`\![restore,wallpaper]`](../../sakura-script/event/bang-restore-wallpaper.md)），以及因切換視窗模式而使 ghost 看到的背景改變時觸發。僅重新選取相同背景不會觸發。<br />
+在 perghost（每個 ghost 一個容器）模式下，只有所在容器的背景改變時才會觸發。
 
-- **Reference0**: init（啟動時通知）或 update（啟動後變更）
-- **Reference1**: 變更原因。<br />
+- **Reference0**: init（啟動時通知）或 update（啟動後的變更）
+- **Reference1**: 變更的起因。<br />
   user：使用者變更<br />
-  slideshow：投影片播放自動切換<br />
-  spotlight：Windows 聚焦自動更新<br />
-  theme：因切換佈景主題而變更<br />
-  self：由 SSP 自行變更（影像 DnD・從設定檔還原）<br />
-  unknown：確定已變更，但無法判別原因<br />
-  在視窗模式中，由容器選單或切換視窗模式造成的變更為 user；由 `\![set,wallpaper]`・`\![restore,wallpaper]` 造成的變更為 self。若啟動時通知（init）時容器背景不是「桌面」，則為 unknown。
-- **Reference2**: 目前桌布影像的完整路徑。若為單色背景或無法取得，則為空。<br />
-  依 Windows 的規格，路徑可能是 OS 建立的快取（TranscodedWallpaper 或聚焦快取），而非使用者選取的原始影像檔案。<br />
-  在視窗模式中，若容器背景為「桌面」，則為 OS 端的桌布；若為影像，則為該影像的完整路徑；若為白、灰、黑或未指定影像的純色，則為空。
-- **Reference3**: 前一張桌布影像的完整路徑。若 Reference0 為 init，則為空。
-- **Reference4**: 顯示樣式。為 center / tile / stretch / fit / fill / span 之一。<br />
-  在視窗模式中，若容器背景為影像，也可能是 stretch-x / stretch-y。若為白、灰、黑，則為 center。
-- **Reference5**: 桌面的背景色。即桌布空白處顯示的顏色。以半形逗號分隔的 R,G,B。<br />
-  在視窗模式中，若容器背景為影像，則為其底色（若有指定顏色則採用該色，否則依影像計算）；若為白、灰、黑，則為該顏色。
-- **Reference6～**: 依照以下格式，接續列出與螢幕數量相同筆數的各螢幕桌布資訊。\[`\1`\]代表位元組值1。<br />
-  螢幕編號\[`\1`\]桌布影像的完整路徑\[`\1`\]顯示樣式<br />
-  螢幕編號的順序對應[OnDisplayChangeEx](OnDisplayChangeEx.md)的 Reference1～順序（Reference1 為螢幕編號0）。<br />
-  OS 不會為各螢幕個別保存顯示樣式，因此目前所有值都相同（與 Reference4 相同）。<br />
-  無法處理各螢幕桌布的環境（Windows 7 以前）不會提供 Reference6 以後的資料。<br />
-  在視窗模式中，不論容器背景類型為何，都只會附上一筆資料，將容器視為一個螢幕（螢幕編號0）。
+  slideshow：投影片放映自動切換<br />
+  spotlight：Windows 焦點自動更新<br />
+  theme：隨佈景主題切換而變更<br />
+  self：SSP 自行變更（拖放圖片、從設定檔還原）<br />
+  unknown：確定已變更，但無法辨別起因<br />
+  在視窗模式下，由容器選單或切換視窗模式造成的變更為 user，由 `\![set,wallpaper]`、`\![restore,wallpaper]` 造成的變更為 self。啟動時通知（init）若容器背景不是「桌面」，則為 unknown。
+- **Reference2**: 目前桌布圖片的完整路徑。純色背景或無法取得時為空。<br />
+  依 Windows 的規格，有時會是 OS 建立的快取（TranscodedWallpaper 或 Windows 焦點快取）路徑，而非使用者選取的原始圖片檔案路徑。<br />
+  在視窗模式下，容器背景為「桌面」時是 OS 端的桌布，為圖片時是該圖片的完整路徑，為白色、灰色、黑色或未指定圖片而指定顏色時為空。
+- **Reference3**: 前一張桌布圖片的完整路徑。Reference0 為 init 時為空。
+- **Reference4**: 顯示樣式。為 center / tile / stretch / fit / fill / span 其中之一。<br />
+  在視窗模式下，容器背景為圖片時也可能是 stretch-x / stretch-y。為白色、灰色、黑色時為 center。
+- **Reference5**: 桌面背景色。即顯示在桌布留白處的顏色。以半形逗號分隔的 R,G,B。<br />
+  在視窗模式下，容器背景為圖片時是其底色（有指定顏色則為該顏色，否則為從圖片求得的顏色），為白色、灰色、黑色時則為該顏色。
+- **Reference6～**: 後續依照螢幕數量，以以下格式列出各螢幕的桌布資訊。\[`\1`\] 是位元組值 1。<br />
+  螢幕編號\[`\1`\]桌布圖片的完整路徑\[`\1`\]顯示樣式<br />
+  螢幕編號對應 [OnDisplayChangeEx](OnDisplayChangeEx.md) 的 Reference1～排列順序（Reference1 對應螢幕編號 0）。<br />
+  由於 OS 不會為每個螢幕分別保存顯示樣式，目前所有螢幕的值都相同（與 Reference4 相同）。<br />
+  在無法處理各螢幕桌布的環境（Windows 7 以前）中，不會附加 Reference6 之後的資料。<br />
+  在視窗模式下，不論容器背景的類型為何，都只會將容器視為一個畫面，附加一筆資料（螢幕編號 0）。
+
+目前的桌布也可從屬性系統的 [system.wallpaper.(キー)](../../propertysystem/property-system/system.wallpaper.md)（對應 Reference2、4、5 的值）及 [system.monitor.index(ID).wallpaper.(キー)](../../propertysystem/property-system/system.monitor.index-ID-.wallpaper.md)（各螢幕在 OS 端的桌布，對應 Reference6 之後的值）讀取。
 
 **対応:** SSP 2.8.86

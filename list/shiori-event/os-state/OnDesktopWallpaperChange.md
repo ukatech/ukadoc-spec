@@ -33,4 +33,6 @@ perghost(ゴースト1体につき1枚のコンテナ)の場合は、自分が�
   モニタごとの壁紙を扱えない環境(Windows 7以前)ではReference6以降は付かない。<br />
   ウインドウモードでは、コンテナの背景の種類によらず、コンテナを1枚の画面とした1件(モニタ番号0)だけが付く。
 
+現在の壁紙は、プロパティシステムの[system.wallpaper.(キー)](../../propertysystem/property-system/system.wallpaper.md)(Reference2・4・5に当たる値)と、[system.monitor.index(ID).wallpaper.(キー)](../../propertysystem/property-system/system.monitor.index-ID-.wallpaper.md)(モニタごとのOS側の壁紙。Reference6以降に当たる値)でも読める。
+
 **対応:** SSP 2.8.86

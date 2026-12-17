@@ -1,10 +1,12 @@
 # OnTabletMode
 
-**カテゴリ:** OS 状态事件
+**カテゴリ:** OS状态事件
 
-OS切换到针对平板设备操作进行优化的状态时发生。<br />
-启动后会通过NOTIFY（无法发言）通知，切换时会通过GET（可以发言）通知。
+OS切换到针对平板设备操作优化的状态时触发。<br />
+启动后立即以NOTIFY（无法说话）通知，切换时以GET（可以说话）通知。
 
-- **Reference0**: 0/1：1表示平板模式（OS针对平板设备操作进行优化的状态），0表示模式关闭
+- **Reference0**: 0/1：1为平板模式（OS针对平板设备操作优化的状态），0为模式关闭
+
+当前状态也可通过属性系统的[system.tablet.mode](../../propertysystem/property-system/system.tablet.mode.md)读取。
 
 **対応:** SSP 2.5.02
