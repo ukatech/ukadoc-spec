@@ -6,4 +6,6 @@
 
 - **Reference0**: 1 = ON / 0 = OFF
 
+現在の状態は、プロパティシステムの[system.monitor.power](../../propertysystem/property-system/system.monitor.power.md)でも読める。
+
 **対応:** SSP 2.4以降

@@ -12,4 +12,6 @@
 - **Reference4**: 常に1 (OnRecycleBinEmptyとの互換用のダミー)
 - **Reference5**: 常に空 (OnRecycleBinEmptyとの互換用のダミー)
 
+現在の件数とサイズは、プロパティシステムの[system.recyclebin.(キー)](../../propertysystem/property-system/system.recyclebin.md)でも読める。
+
 **対応:** SSP 2.6.04/Ref4は2.6.35

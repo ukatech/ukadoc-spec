@@ -2,10 +2,12 @@
 
 **カテゴリ:** OS 狀態事件
 
-螢幕保護程式結束時發生。
+螢幕保護程式結束時觸發。
 
 - **Reference0**: 螢幕保護程式名稱
 - **Reference1**: 螢幕保護程式執行檔的路徑
-- **Reference2**: 螢幕保護程式啟動前的等待時間（秒）
+- **Reference2**: 執行螢幕保護程式前的等待時間（秒）
+
+目前的狀態也可從屬性系統的 [system.screensaver.state](../../propertysystem/property-system/system.screensaver.state.md) 讀取。
 
 **対応:** SSP
