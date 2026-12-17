@@ -2,12 +2,12 @@
 
 **カテゴリ:** Other communication events
 
-Occurs while a ping is in progress with `\![execute,ping]`.
+Occurs while `\![execute,ping]` is executing pings.
 
-- **Reference0**: Exact string specified with --event
-- **Reference1**: Source address \[`\1`\] total number of transmissions \[`\1`\] number of successes \[`\1`\] number of failures \[`\1`\] are separated by byte value 1
-- **Reference2**: "OK" or error information \[`\1`\] responding address \[`\1`\] RTT (round-trip time in ms) \[`\1`\] are separated by byte value 1<br />
-  Starting with Reference2, information for each Ping sent is recorded. This is incomplete for Progress.<br />
-  For error information, see the Status header in the [ICMP_ECHO_REPLY Structure](http://msdn.microsoft.com/en-us/library/aa366053%28v=vs.85%29.aspx).
+- **Reference0**: The exact string specified by --event
+- **Reference1**: Source address \[`\1`\] Total number of transmissions \[`\1`\] Number of successes \[`\1`\] Number of failures; \[`\1`\] is byte value 1
+- **Reference2**: "OK" or error information \[`\1`\] Reply address \[`\1`\] RTT (round-trip time in ms); \[`\1`\] is byte value 1<br />
+  Reference2 and subsequent references contain information for each ping sent. In Progress events, this information is incomplete.<br />
+  For error information, see the [Status field of the ICMP_ECHO_REPLY Structure](https://learn.microsoft.com/ja-jp/windows/win32/api/ipexport/ns-ipexport-icmp_echo_reply).
 
 **対応:** SSP

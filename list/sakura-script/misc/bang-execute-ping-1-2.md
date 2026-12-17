@@ -14,7 +14,7 @@
 - --data=文字列……ICMP Echoのデータフィールドに埋め込む文字列(UTF-8に変換される)
 - --event=イベントまたは識別子……Onではじまる文字列を指定すると(後述のイベントの替わりに)そのイベントが起きる
 
-動作中・動作後のイベントに関する仕様は[OnPingProgress](../../shiori-event/other-communication/OnPingProgress.md)・[OnPingComplete](../../shiori-event/other-communication/OnPingProgress.md)を参照。
+動作中・動作後のイベントに関する仕様は[OnPingProgress](../../shiori-event/other-communication/OnPingProgress.md)・[OnPingComplete](../../shiori-event/other-communication/OnPingComplete.md)を参照。
 
 **対応:** SSP
 
