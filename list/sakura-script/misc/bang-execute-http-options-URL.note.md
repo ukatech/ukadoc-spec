@@ -33,6 +33,9 @@
 - **--info \[2.9.47\]**: 取得ごとに、転送の情報(ステータスコード、リダイレクト、所要時間、受信サイズなど。cURLの`-w`の変数と同じ名前)を通知する。値はなく、HTTPは[OnExecuteHTTPInfo](../../shiori-event/other-communication/OnExecuteHTTPInfo.md)、RSSは[OnExecuteRSS_Info](../../shiori-event/other-communication/OnExecuteRSS_Info.md)、iCalは[OnExecuteICal_Info](../../shiori-event/other-communication/OnExecuteICal_Info.md)、WebSocketは[OnExecuteWebSocket_Info](../../shiori-event/other-communication/OnExecuteWebSocket_Info.md)で通知される。指定しなければ通知されない。<br />
   成功と失敗のどちらでも通知され、SSLInfo系イベントの直後、CompleteやFailureの前に発生する。--async・--syncでOnから始まるIDを指定しても、イベント名は変わらない。
 - **--insecure \[2.7.34\]**: TLS証明書の検証をスキップする。
+- **--ipv4 \[2.9.51\]**: 名前解決で得たIPv4のアドレスだけで接続する(cURLの`-4`と同じ)。値はない。IPv4のアドレスが無いときは、IPv6へは切り替えず失敗する。SSPの設定(IPv4/IPv6の優先)より優先される。`--ipv6`と併記したときは、後に書いた方が効く。<br />
+  HTTP/3(`--http3`・`--http3-only`)の接続にも効く。プロキシを使う設定では、プロキシへの接続に効く(HTTPプロキシでは、接続先の名前はプロキシが解決する)。どちらで接続したかは、[OnExecuteHTTPInfo](../../shiori-event/other-communication/OnExecuteHTTPInfo.md)の`remote_ip`で分かる(`--info`を付けたとき)。
+- **--ipv6 \[2.9.51\]**: 名前解決で得たIPv6のアドレスだけで接続する(cURLの`-6`と同じ)。値はない。IPv6のアドレスが無いときは、IPv4へは切り替えず失敗する。ほかは`--ipv4`と同じ。
 - **--keep-error-body \[2.9.47\]**: エラー応答(4xxや5xxなど、ステータスが200・202・203以外の応答)の本文も、正常時と同じ経路で取り込む。--fileを指定していればそのファイルへ、--nofileを指定していればメモリへ(Reference3)入る。--sync・--asyncのどちらでも同じである。<br />
   指定しなければ、エラー応答の本文は保存せずに読み捨てる。\[2.9.47\] より、--asyncでも保存しなくなった(それ以前の--asyncは、常にエラー応答の本文を保存していた)。エラー応答の本文を使っているゴーストは、このオプションを付けること。<br />
   --fileと一緒に指定すると、エラー応答の本文が、そのファイルの以前の内容を置き換える。本文だけを見たいときは--nofileを使うとよい。<br />

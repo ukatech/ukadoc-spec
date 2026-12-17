@@ -38,4 +38,21 @@
 
 Reference10～13は、証明書をCT(Certificate Transparency)ログと突き合わせるためのもの。CTログには、最終的な証明書ではなく事前証明書(precertificate)だけが登録されていることが多い。このため、Reference11やReference12のフィンガープリントで探して見つからないときは、Reference10のシリアル番号とReference8の発行者で探すとよい。
 
+- **Reference14 (2.9.51～)**: Windowsで確かめた証明書の失効状態。チェーンの証明書(ルートを除く)について、WindowsがCRLやOCSPを取りにいって確かめた結果が入る。確かめていないとき(Windows 7以前、`--insecure`で初めて接続したときなど)はからっぽ。確かめた結果は証明書ごとに1時間覚えているので、セッションを再開した接続や、`--insecure`を付けた接続でも、その間に確かめた結果が入る。
+  - good: 失効していない
+  - revoked: 失効している
+  - distrusted: Windowsの「信頼されていない証明書」に入っているなど、明示的に信頼されていない
+  - unknown: オフラインやタイムアウトで、失効状態を確かめられなかった
+- **Reference15 (2.9.51～)**: OCSPステープリング(サーバーがTLSの握手で一緒に送ってくる、失効状態の証明)の中身。サーバーが送ってこなかったとき(送らないサーバーが多い)と、`--insecure`を付けたときはからっぽ。
+  - good: 失効していない
+  - revoked: 失効している
+  - unknown: 応答者(OCSPレスポンダー)がこの証明書を知らない
+  - invalid: 応答が使えない(署名を確かめられない、この証明書についての応答が無い、有効期間の外など)
+- **Reference16 (2.9.51～)**: Reference15がrevokedのときの失効日時 年,月,日,時,分,秒。ほかはからっぽ
+- **Reference17 (2.9.51～)**: Reference15がrevokedのときの失効の理由。keyCompromise(秘密鍵の漏洩)、superseded(置き換え)、cessationOfOperation(運用の終了)など、RFC 5280のCRLReasonの名前が入る。応答に理由が無いとき、ほかはからっぽ
+- **Reference18 (2.9.51～)**: OCSPステープリングの応答の作成日時(thisUpdate) 年,月,日,時,分,秒。Reference15がからっぽのときはからっぽ
+- **Reference19 (2.9.51～)**: OCSPステープリングの応答の有効期限(nextUpdate) 年,月,日,時,分,秒。応答に無いとき、Reference15がからっぽのときはからっぽ
+
+失効している証明書のサイトは、証明書の検証に失敗するので接続できない。このとき、Reference2は`sslverify`で、Reference14かReference15にrevokedが入る。Reference14とReference15がどちらもからっぽのときは、失効していないことではなく、確かめられなかったことを表す。
+
 **対応:** SSP
