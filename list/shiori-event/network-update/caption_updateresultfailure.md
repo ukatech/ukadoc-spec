@@ -10,6 +10,7 @@
 - **virusdetect**: ※SSPのみ。データ内にウイルスを検出した可能性がある。 \[2.5.15\]
 - **toomanyredirect**: ※SSPのみ。リダイレクトが発生しすぎたので処理を中止した。 \[2.5.15\]
 - **executing**: ※SSPのみ。すでに更新を実行中のため、二重起動を阻止した。 \[2.5.26\]
-- **parse**: ※SSPのみ。取得はできたが、内容の解析に失敗した。rss-get/rss-post・ical-get/ical-postで発生する。
-- **downloading**: ※SSPのみ。同じURLの取得がすでに進行中のため、二重取得を阻止した。execute-http/rss/icalで発生する。 \[2.8.90\]
-- **paramerror**: ※SSPのみ。更新実行タグの設定ミスにより更新を実行できなかった。 \[2.5.26\]
+- **parse**: ※SSPのみ。取得はできたが、内容の解析に失敗した。rss-get/rss-post・ical-get/ical-postで発生する。rdap-getでは、問い合わせ先を選ぶためのbootstrapを読めなかったときに発生する。 \[2.9.53\]
+- **downloading**: ※SSPのみ。同じURLの取得がすでに進行中のため、二重取得を阻止した。execute-http/rss/icalで発生する。 \[2.8.90\] whois-get/rdap-getでは、同じクエリの問い合わせがすでに進行中のときに発生する。 \[2.9.53\]
+- **paramerror**: ※SSPのみ。更新実行タグの設定ミスにより更新を実行できなかった。 \[2.5.26\] whois-get/rdap-getでは、クエリ・`--server=`の指定が正しくないときに発生する(問い合わせはしていない)。 \[2.9.53\]
+- **noserver**: ※SSPのみ。rdap-getで、IANAのbootstrapに、そのクエリを受けるRDAPサーバーが載っていない。 \[2.9.53\]
