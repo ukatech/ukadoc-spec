@@ -1,8 +1,10 @@
-# rateofuselist(名前).keroname
+# rateofuselist(名称).keroname
 
 **カテゴリ:** 属性系统
 
+**类型:** [使用率信息](type/rateofuse-info.md)
+
 该 ghost 的搭档侧名称。<br />
-\[SSP 2.9.35\] 括号内也可以填写 ghost 的 [UUID](general-property/uuid.md) 代替名称。如果有多个 ghost 的 UUID 相同，则采用有记录的那个。
+\[SSP 2.9.35\] 括号内也可以填写 ghost 的[UUID](general-property/uuid.md)代替名称。如果有多个 ghost 使用相同的 UUID，则选取有记录的 ghost。
 
 **対応:** SSP

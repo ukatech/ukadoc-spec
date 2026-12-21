@@ -1,9 +1,10 @@
-# descript.txt - 推荐balloon
+# descript.txt - 推荐 balloon
 
 ## 一覧
 
-- [balloon,balloon名称](balloon.md)
+- [balloon,balloon 名称](balloon.md)
 - [default.balloon.path,路径](default.balloon.path.md)
-- [recommended.balloon,balloon名称](recommended.balloon.md)
+- [recommended.balloon,balloon 名称](recommended.balloon.md)
 - [recommended.balloon.path,路径](recommended.balloon.path.md)
-- [标准与推荐的用法](caption_recommended.md)
+- [recommended.balloon.forceupdate,0/1](recommended.balloon.forceupdate.md)
+- [默认与推荐的区别](caption_recommended.md)

@@ -2,6 +2,15 @@
 
 **カテゴリ:** 属性系统
 
-获取最近使用列表中ID位置对应的ghost信息。
+**类型:** [Ghost 信息](type/ghost-info.md)
+
+从最近使用列表中 ID 对应位置的 ghost 获取信息。
 
 **対応:** SSP
+
+## 記述例
+
+```
+history.ghost.index(0).name
+history.ghost.index(1).name
+```

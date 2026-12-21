@@ -1,9 +1,9 @@
-# currentghost.seriko.tooltip.scope(ID).textlist(hit region name).text
+# currentghost.seriko.tooltip.scope(ID).textlist(当たり判定名).text
 
 **カテゴリ:** Property system
 
-The text displayed in the tooltip for the specified hit region name.<br />
-When SET to an empty string, the tooltip definition is treated as deleted, preventing the tooltip from being displayed.<br />
+The tooltip text displayed for the specified collision region name.<br />
+SET with an empty string removes the definition added through the property. If surfaces.txt has a definition with the same collision region name, its tooltip is displayed again; otherwise, no tooltip is displayed.<br />
 *\[SET supported\]*
 
 **対応:** SSP (2.3.83)

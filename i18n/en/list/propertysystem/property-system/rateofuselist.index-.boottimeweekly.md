@@ -1,7 +1,9 @@
-# rateofuselist.index(順位).boottimeweekly
+# rateofuselist.index(rank).boottimeweekly
 
 **カテゴリ:** Property system
 
-Number of times the ghost at that usage-rate rank was launched. (Weekly report; total for the 7 days up to and including today)
+**Type:** [Usage rate information](type/rateofuse-info.md)
+
+The number of times the ghost at the specified usage rank has been launched, aggregated over the past 7 days through today.
 
 **対応:** SSP 2.8.54

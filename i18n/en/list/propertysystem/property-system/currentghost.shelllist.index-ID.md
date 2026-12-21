@@ -1,7 +1,15 @@
-# currentghost.shelllist.index(ID).generic property name
+# currentghost.shelllist.index(ID).general property name
 
 **カテゴリ:** Property system
 
-Gets information from the shell at the specified ID position in the current ghost's list.
+**Type:** [Shell information](type/shell-info.md)
+
+Gets information from the shell at the ID position in the current ghost's list.
 
 **対応:** SSP / CROW
+
+## 記述例
+
+```
+currentghost.shelllist.index(0).name
+```

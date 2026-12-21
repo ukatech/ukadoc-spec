@@ -1,7 +1,16 @@
-# currentghost.balloon.汎用プロパティ名
+# currentghost.balloon.通用属性名
 
-**カテゴリ:** プロパティシステム
+**カテゴリ:** 属性系统
 
-获取当前 ghost 的 balloon 信息。
+**类型:** [Balloon 信息](type/balloon-info.md)
+
+从当前ghost的balloon获取信息。
 
 **対応:** SSP
+
+## 記述例
+
+```
+currentghost.balloon.name
+currentghost.balloon.craftmanw
+```

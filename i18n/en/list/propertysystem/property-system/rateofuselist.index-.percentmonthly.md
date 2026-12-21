@@ -1,7 +1,9 @@
-# rateofuselist.index(順位).percentmonthly
+# rateofuselist.index(rank).percentmonthly
 
 **カテゴリ:** Property system
 
-Share of total startup time for the ghost at that usage-rate rank. (Percent, decimal; monthly report; total for the 30 days up to and including today)
+**Type:** [Usage rate information](type/rateofuse-info.md)
+
+The running time share of the ghost at the specified usage rank, as a decimal percentage, aggregated over the past 30 days through today.
 
 **対応:** SSP 2.8.54

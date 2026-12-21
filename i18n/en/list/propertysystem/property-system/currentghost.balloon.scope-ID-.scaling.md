@@ -2,6 +2,7 @@
 
 **カテゴリ:** Property system
 
-Effective scale of the current balloon. This is the result of multiplying the user setting, tag setting, and SERIKO setting, so it may be a decimal value.
+The effective scale of the current balloon. It is the product of the user, tag, and SERIKO settings, so it may contain fractional values.<br />
+Returns the horizontal and vertical scale percentages, separated by a comma (example: 125,125).
 
 **対応:** SSP 2.7.89

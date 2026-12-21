@@ -1,8 +1,10 @@
-# rateofuselist(名前).percent
+# rateofuselist(名称).percent
 
 **カテゴリ:** 属性系统
 
-该 ghost 的启动时间占比。（百分比，小数）<br />
-\[SSP 2.9.35\] 括号内也可以填写 ghost 的 [UUID](general-property/uuid.md) 代替名称。如果有多个 ghost 的 UUID 相同，则采用有记录的那个。
+**类型:** [使用率信息](type/rateofuse-info.md)
+
+该 ghost 的运行时间占比。（百分比，小数）<br />
+\[SSP 2.9.35\] 括号内也可以填写 ghost 的[UUID](general-property/uuid.md)代替名称。如果有多个 ghost 使用相同的 UUID，则选取有记录的 ghost。
 
 **対応:** SSP

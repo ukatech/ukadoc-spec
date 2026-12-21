@@ -1,7 +1,9 @@
-# rateofuselist.index(順位).bootminuteweekly
+# rateofuselist.index(rank).bootminuteweekly
 
 **カテゴリ:** Property system
 
-Startup time of the ghost at that usage-rate rank. (In minutes; weekly report; total for the 7 days up to and including today)
+**Type:** [Usage rate information](type/rateofuse-info.md)
+
+The running time of the ghost at the specified usage rank, in minutes, aggregated over the past 7 days through today.
 
 **対応:** SSP 2.8.54

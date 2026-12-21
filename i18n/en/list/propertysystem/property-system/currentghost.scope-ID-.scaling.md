@@ -1,7 +1,8 @@
 # currentghost.scope(ID).scaling
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Effective scale factor for the current ghost's scope ID. Since this is the result of the user setting × tag setting × SERIKO setting, it may include decimal places.
+The effective scale of the specified scope ID of the current ghost. It is the product of the user, tag, and SERIKO settings, so it may contain fractional values.<br />
+Returns the horizontal and vertical scale percentages, separated by a comma (example: 125,125).
 
 **対応:** SSP 2.7.89

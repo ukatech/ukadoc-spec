@@ -1,7 +1,9 @@
-# rateofuselist.index(順位).keroname
+# rateofuselist.index(rank).keroname
 
 **カテゴリ:** Property system
 
-Name of the partner of the ghost at that usage-rate rank.
+**Type:** [Usage rate information](type/rateofuse-info.md)
+
+The name of the partner character of the ghost at the specified usage rank.
 
 **対応:** SSP

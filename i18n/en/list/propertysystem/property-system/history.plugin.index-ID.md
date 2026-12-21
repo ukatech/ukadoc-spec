@@ -1,7 +1,15 @@
-# history.plugin.index(ID).Generic property name
+# history.plugin.index(ID).general property name
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Retrieve information from the plugin at the specified ID position in the recently used list.
+**Type:** [Plugin information](type/plugin-info.md)
+
+Retrieves information about the plugin at the position specified by ID in the recently used list.
 
 **対応:** SSP
+
+## 記述例
+
+```
+history.plugin.index(0).name
+```

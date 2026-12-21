@@ -1,7 +1,15 @@
-# activeghostlist.current.generic property name
+# activeghostlist.current.general property name
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Gets information from the current ghost among the running ghosts.
+**Type:** [Ghost information](type/ghost-info.md)
+
+Gets information from the current ghost among the running ghosts. The available information is the same as for [currentghost](currentghost.md).
 
 **対応:** SSP
+
+## 記述例
+
+```
+activeghostlist.current.name
+```

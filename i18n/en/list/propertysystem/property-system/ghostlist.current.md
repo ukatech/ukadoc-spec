@@ -1,7 +1,16 @@
-# ghostlist.current.General Property Name
+# ghostlist.current.general property name
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Retrieve information from the ghost at the current position in the list.
+**Type:** [Ghost information](type/ghost-info.md)
+
+Retrieves information from the ghost at the current position in the list. The available information is the same as for [currentghost](currentghost.md).
 
 **対応:** SSP
+
+## 記述例
+
+```
+ghostlist.current.name
+ghostlist.current.index
+```

@@ -1,7 +1,15 @@
-# history.headline(Headline name/path).Generic property name
+# history.headline(headline name/path).general property name
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Retrieve information from a recently used headline by its name or path.
+**Type:** [Headline information](type/headline-info.md)
+
+Retrieves information using the name or path of a recently used headline.
 
 **対応:** SSP
+
+## 記述例
+
+```
+history.headline(ヘッドライン名).path
+```

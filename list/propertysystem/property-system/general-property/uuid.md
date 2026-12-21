@@ -2,6 +2,8 @@
 
 **カテゴリ:** プロパティシステム \> 汎用プロパティ名
 
+**型:** [ゴースト情報](../type/ghost-info.md) / [シェル情報](../type/shell-info.md) / [バルーン情報](../type/balloon-info.md) / [ヘッドライン情報](../type/headline-info.md) / [プラグイン情報](../type/plugin-info.md)
+
 対象の UUID。[metainfo-standard](https://ukatech.shillest.net/metainfo-standard/) の手順で、SSP が手元の情報だけから計算する。ネットワークアクセスはしない。
 
 1. `uuidvalue` を選ぶ。
@@ -27,3 +29,11 @@ metainfo フォルダは読みに行かないので、`jump_to.txt` による移
 プラグインにはdescript.txtの`id`(プラグイン自身が決めるGUID。これまでどおり、IDとして一致を見る)と、この`uuid`の両方がある。別のものであり、`id`は`uuid`に置き換わらない。
 
 **対応:** SSP 2.9.35
+
+## 使えるパス
+
+- **ゴースト情報**: `currentghost.uuid` / `ghostlist.current.uuid` / `ghostlist(Emily/Phase4.5).uuid` / `ghostlist.index(0).uuid` / `activeghostlist.current.uuid` / `activeghostlist(Emily/Phase4.5).uuid` / `activeghostlist.index(0).uuid` / `history.ghost(Emily/Phase4.5).uuid` / `history.ghost.index(0).uuid`
+- **シェル情報**: `currentghost.shelllist.current.uuid` / `currentghost.shelllist(master).uuid` / `currentghost.shelllist.index(0).uuid`
+- **バルーン情報**: `currentghost.balloon.uuid` / `balloonlist(バルーン名).uuid` / `balloonlist.index(0).uuid` / `history.balloon(バルーン名).uuid` / `history.balloon.index(0).uuid`
+- **ヘッドライン情報**: `headlinelist(ヘッドライン名).uuid` / `headlinelist.index(0).uuid` / `history.headline(ヘッドライン名).uuid` / `history.headline.index(0).uuid`
+- **プラグイン情報**: `pluginlist(プラグイン名).uuid` / `pluginlist.index(0).uuid` / `history.plugin(プラグイン名).uuid` / `history.plugin.index(0).uuid`

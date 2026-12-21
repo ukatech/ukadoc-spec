@@ -1,7 +1,15 @@
-# pluginlist(Plugin name/path/ID).Generic property name
+# pluginlist(plugin name/path/ID).general property name
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Retrieve information about a plugin by its name, path, or ID.
+**Type:** [Plugin information](type/plugin-info.md)
+
+Retrieves plugin information by name, path, or ID.
 
 **対応:** SSP
+
+## 記述例
+
+```
+pluginlist(プラグイン名).path
+```

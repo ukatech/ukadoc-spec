@@ -2,6 +2,16 @@
 
 **カテゴリ:** 属性系统
 
-获取当前ghost的信息。
+**类型:** [Ghost 信息](type/ghost-info.md)
+
+从当前ghost获取信息。
 
 **対応:** SSP
+
+## 記述例
+
+```
+currentghost.name
+currentghost.sakuraname
+currentghost.keroname
+```

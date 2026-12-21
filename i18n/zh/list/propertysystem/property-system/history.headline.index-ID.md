@@ -2,6 +2,14 @@
 
 **カテゴリ:** 属性系统
 
-获取最近使用列表中ID位置对应的新闻标题信息。
+**类型:** [Headline 信息](type/headline-info.md)
+
+从最近使用列表中 ID 对应位置的 headline 获取信息。
 
 **対応:** SSP
+
+## 記述例
+
+```
+history.headline.index(0).name
+```

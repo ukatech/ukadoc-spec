@@ -1,7 +1,9 @@
-# rateofuselist.index(順位).boottime
+# rateofuselist.index(rank).boottime
 
 **カテゴリ:** Property system
 
-Number of times the ghost at that usage-rate rank was launched.
+**Type:** [Usage rate information](type/rateofuse-info.md)
+
+The number of times the ghost at the specified usage rank has been launched.
 
 **対応:** SSP

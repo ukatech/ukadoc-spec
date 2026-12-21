@@ -1,7 +1,15 @@
-# balloonlist.index(ID).generic property name
+# balloonlist.index(ID).general property name
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Gets information from the balloon at the specified ID position in the list.
+**Type:** [Balloon information](type/balloon-info.md)
+
+Gets information from the balloon at the ID position in the list.
 
 **対応:** SSP
+
+## 記述例
+
+```
+balloonlist.index(0).name
+```

@@ -1,7 +1,16 @@
-# ghostlist.index(ID).General Property Name
+# ghostlist.index(ID).general property name
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Retrieve information from the ghost at position ID in the list.
+**Type:** [Ghost information](type/ghost-info.md)
+
+Retrieves information from the ghost at the position specified by ID in the list.
 
 **対応:** SSP / CROW
+
+## 記述例
+
+```
+ghostlist.index(0).name
+ghostlist.index(0).sakuraname
+```

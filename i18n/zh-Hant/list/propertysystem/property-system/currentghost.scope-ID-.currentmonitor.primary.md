@@ -1,7 +1,9 @@
 # currentghost.scope(ID).currentmonitor.primary
 
-**カテゴリ:** プロパティ系統
+**カテゴリ:** 屬性系統
 
-目前 ghost 的 scope ID 視窗所在螢幕是否為主要螢幕。若為主要螢幕則為 1，否則為 0。
+**型別:** [螢幕資訊](type/monitor-info.md)
+
+顯示目前 ghost 指定 scope ID 視窗的螢幕是否為主要螢幕。主要螢幕為 1，否則為 0。
 
 **対応:** SSP 2.8.16

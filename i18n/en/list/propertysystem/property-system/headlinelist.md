@@ -1,7 +1,15 @@
-# headlinelist(Headline name/path).Generic property name
+# headlinelist(headline name/path).general property name
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Retrieve information from a headline by its name or path.
+**Type:** [Headline information](type/headline-info.md)
+
+Retrieves information using the headline's name or path.
 
 **対応:** SSP
+
+## 記述例
+
+```
+headlinelist(ヘッドライン名).path
+```

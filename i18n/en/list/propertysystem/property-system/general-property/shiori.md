@@ -1,6 +1,8 @@
 # shiori.variable name
 
-**カテゴリ:** Property System \> General Property Names
+**カテゴリ:** Property system \> General property names
+
+**Type:** [Ghost information](../type/ghost-info.md)
 
 The target ghost's SHIORI.
 

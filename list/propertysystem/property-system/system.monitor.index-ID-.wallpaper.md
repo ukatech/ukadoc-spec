@@ -2,6 +2,8 @@
 
 **カテゴリ:** プロパティシステム
 
+**型:** [モニター情報](type/monitor-info.md)（`system.monitor.index(ID)`のみ）
+
 IDのモニターに設定されている、OS側のデスクトップ壁紙。(キー)に入る文字列は以下の通り。IDは[system.monitor.index(ID).rect](system.monitor.index-ID-.rect.md)などと同じモニター番号。
 
 - **path**: 壁紙画像のフルパス。単色背景の場合や取得できなかった場合は空。<br />

@@ -2,6 +2,15 @@
 
 **カテゴリ:** 属性系统
 
-从当前 ghost 的当前 shell 获取信息。
+**类型:** [Shell 信息](type/shell-info.md)
+
+从当前ghost的当前shell获取信息。
 
 **対応:** SSP / CROW
+
+## 記述例
+
+```
+currentghost.shelllist.current.name
+currentghost.shelllist.current.path
+```

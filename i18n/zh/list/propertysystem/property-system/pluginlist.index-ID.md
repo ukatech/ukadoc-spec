@@ -2,6 +2,14 @@
 
 **カテゴリ:** 属性系统
 
-获取列表中ID位置对应的plugin信息。
+**类型:** [Plugin 信息](type/plugin-info.md)
+
+从列表中 ID 所在位置的 plugin 获取信息。
 
 **対応:** SSP
+
+## 記述例
+
+```
+pluginlist.index(0).name
+```
