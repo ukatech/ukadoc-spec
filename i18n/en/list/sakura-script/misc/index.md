@@ -1,4 +1,4 @@
-# Uncategorized Commands
+# Uncategorized commands
 
 ## 一覧
 
@@ -39,7 +39,8 @@
 - [`\![execute,dropdefault,file,ファイルパス,ファイルパス...]\![execute,dropdefault,url,URL,種別]`](bang-execute-dropdefault-file-.-bang-execute-dropdefault-url-URL.md)
 - [`\![execute,ping,パラメータ1,パラメータ2,...]`](bang-execute-ping-1-2.md)
 - [`\![execute,nslookup,パラメータ1,パラメータ2,...]`](bang-execute-nslookup-1-2.md)
-- [`\![execute,network,connect,名前,オプション...]` `\![execute,network,disconnect,名前,オプション...]`](bang-execute-network-connect-disconnect.md)
+- [`\![execute,network,connect,名前,オプション...]`](bang-execute-network-connect.md)
+- [`\![execute,network,disconnect,名前,オプション...]`](bang-execute-network-disconnect.md)
 - [`\![execute,filewatch,パス,オプション...]`](bang-execute-filewatch.md)
 - [`\![cancel,filewatch,パス]`](bang-cancel-filewatch.md)
 - [`\![execute,createnar,出力先ファイル]`](bang-execute-createnar.md)

@@ -2,7 +2,7 @@
 
 **カテゴリ:** その他通信イベント
 
-[`\![execute,network,connect]`・`\![execute,network,disconnect]`](../../sakura-script/misc/bang-execute-network-connect-disconnect.md)が失敗したときに発生。ReferenceはCompleteと同じ。ただし次の点が異なる。
+[`\![execute,network,connect]`](../../sakura-script/misc/bang-execute-network-connect.md)・[`\![execute,network,disconnect]`](../../sakura-script/misc/bang-execute-network-disconnect.md)が失敗したときに発生。ReferenceはCompleteと同じ。ただし次の点が異なる。
 
 - **Reference3**: 失敗の理由。次のいずれか。
   - `notfound`……その名前の接続プロファイルがない。

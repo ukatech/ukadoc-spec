@@ -16,7 +16,7 @@
 - **ipaddress**: IPアドレス。バイト値1区切りで、IPv4・IPv6が並ぶ。接続していないときは空。ループバックとリンクローカルのアドレスは含まない。
 - **downlink**: 下り方向のリンク速度（Mbps）。書式は[system.network.(キー)](system.network.md)のdownlinkと同じ。不明は-1。
 - **uplink**: 上り方向のリンク速度（Mbps）。不明は-1。
-- **controllable**: 1なら、[`\![execute,network,connect]`・`\![execute,network,disconnect]`](../../sakura-script/misc/bang-execute-network-connect-disconnect.md)で接続・切断できる。それ以外は0。Windowsでは接続プロファイル（VPN・PPPoE・ダイヤルアップ）だけが1で、物理アダプタと、他社のVPNソフトのアダプタは0。
+- **controllable**: 1なら、[`\![execute,network,connect]`](../../sakura-script/misc/bang-execute-network-connect.md)・[`\![execute,network,disconnect]`](../../sakura-script/misc/bang-execute-network-disconnect.md)で接続・切断できる。それ以外は0。Windowsでは接続プロファイル（VPN・PPPoE・ダイヤルアップ）だけが1で、物理アダプタと、他社のVPNソフトのアダプタは0。
 - **default**: 1なら、外へ出る既定の経路を持つ。[system.network.(キー)](system.network.md)の`status`・`type`・`downlink`などが示す回線と同じ。なければすべて0。
 
 一覧に載らないもの: ループバック、OS内部の仮想アダプタ（Teredo・6to4・IP-HTTPSなどのトンネル、Wi-Fi Directの仮想アダプタ）。MACアドレスとSSIDは取れない（無線LANは、種類がwifiのアダプタとして載るだけで、接続先のネットワークは分からない。OSの位置情報の許可も要らない）。<br />

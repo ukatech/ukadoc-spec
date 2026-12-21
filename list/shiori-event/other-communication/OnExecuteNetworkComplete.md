@@ -2,7 +2,7 @@
 
 **カテゴリ:** その他通信イベント
 
-[`\![execute,network,connect]`・`\![execute,network,disconnect]`](../../sakura-script/misc/bang-execute-network-connect-disconnect.md)が成功したときに発生。つなぐ・切る前から、すでにその状態だったときも成功になる。
+[`\![execute,network,connect]`](../../sakura-script/misc/bang-execute-network-connect.md)・[`\![execute,network,disconnect]`](../../sakura-script/misc/bang-execute-network-disconnect.md)が成功したときに発生。つなぐ・切る前から、すでにその状態だったときも成功になる。
 
 - **Reference0**: --async・--eventオプションで指定した文字列。省略したときは空。
 - **Reference1**: 接続プロファイルの名前。コマンドで指定した文字列そのもの。
