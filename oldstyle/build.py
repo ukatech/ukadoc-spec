@@ -651,9 +651,11 @@ def render_unit(unit, parent, nav_list, depth, first_in_cat):
             continue
         cat.append(clean_tail(el))
     parent.append(cat)
+    # 子がすべて説明の節なら（プロパティシステムの「型」など）、先頭だけでなく全部を導入の見た目にそろえる
+    all_caption = all(c.kind == 'item' and not c.supplement and is_caption_unit(c, False) for c in unit.children)
     first = True
     for child in unit.children:
-        render_unit(child, cat, nav_list, depth + 1, first and child.kind == 'item')
+        render_unit(child, cat, nav_list, depth + 1, (first or all_caption) and child.kind == 'item')
         first = False
 
 
