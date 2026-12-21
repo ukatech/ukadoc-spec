@@ -24,6 +24,8 @@
 - [OnExecuteRDAPProgress](OnExecuteRDAPProgress.md)
 - [OnExecuteRDAP_SSLInfo](OnExecuteRDAP_SSLInfo.md)
 - [OnExecuteRDAP_Info](OnExecuteRDAP_Info.md)
+- [OnExecuteNetworkComplete](OnExecuteNetworkComplete.md)
+- [OnExecuteNetworkFailure](OnExecuteNetworkFailure.md)
 - [OnExecuteScheduleComplete](OnExecuteScheduleComplete.md)
 - [OnExecuteScheduleFailure](OnExecuteScheduleFailure.md)
 - [OnExecuteScheduleGetComplete](OnExecuteScheduleGetComplete.md)

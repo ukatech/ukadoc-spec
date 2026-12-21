@@ -19,4 +19,6 @@
 単位に注意。`downlink`はMbps（ビット）、`rx`・`tx`・`rx.rate`・`tx.rate`はバイトである。下りの使用率は`rx.rate * 8 / (downlink * 1000000)`で求められる。<br />
 SSP 2.9.51より前のSSPでは、これらのキーを読むと空文字列になる。
 
+アダプタごとの状態や、VPNなどの接続プロファイルは[system.network.adapter.(キー)](system.network.adapter.md)で読める。
+
 **対応:** SSP 2.8.17

@@ -27,6 +27,7 @@
 - [system.disk.count](system.disk.count.md)
 - [system.disk.index(ID).(鍵)](system.disk.index.md)
 - [system.network.(鍵)](system.network.md)
+- [system.network.adapter.(鍵)](system.network.adapter.md)
 - [system.theme.app.mode](system.theme.app.mode.md)
 - [system.theme.os.mode](system.theme.os.mode.md)
 - [system.tablet.mode](system.tablet.mode.md)

@@ -26,4 +26,6 @@
   variable : 従量課金<br />
   Windows 10/11で「従量制課金接続」を設定するとfixedになる。
 
+現在の値は[system.network.(キー)](../../propertysystem/property-system/system.network.md)でも読める。アダプタごとの状態の変化は[OnNetworkAdapterChange](OnNetworkAdapterChange.md)で通知される。
+
 **対応:** SSP

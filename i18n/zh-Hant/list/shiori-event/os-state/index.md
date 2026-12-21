@@ -4,6 +4,7 @@
 
 - [OnNetworkHeavy](OnNetworkHeavy.md)
 - [OnNetworkStatusChange](OnNetworkStatusChange.md)
+- [OnNetworkAdapterChange](OnNetworkAdapterChange.md)
 - [OnScreenSaverStart](OnScreenSaverStart.md)
 - [OnScreenSaverEnd](OnScreenSaverEnd.md)
 - [OnSessionLock](OnSessionLock.md)

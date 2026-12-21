@@ -1,9 +1,10 @@
-# OS状态事件
+# OS 状态事件
 
 ## 一覧
 
 - [OnNetworkHeavy](OnNetworkHeavy.md)
 - [OnNetworkStatusChange](OnNetworkStatusChange.md)
+- [OnNetworkAdapterChange](OnNetworkAdapterChange.md)
 - [OnScreenSaverStart](OnScreenSaverStart.md)
 - [OnScreenSaverEnd](OnScreenSaverEnd.md)
 - [OnSessionLock](OnSessionLock.md)
