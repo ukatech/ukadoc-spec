@@ -1,7 +1,8 @@
 # 类型
 
-通过属性获取信息的对象类型。这里按类型汇总了指定对象的写法和可用的属性名。<br />
-此外，媒体信息使用的属性名见[声音属性名](../sound-property/index.md)，日志信息使用的属性名见[developer.log.日志类型.index(ID).日志属性名](../developer.log.-.index-ID.md)。
+通过属性获取信息的对象种类。相关概念请参阅[图解说明](../introduction_propertysystem.md#型)。<br />
+各类型页面汇总了指定对象的写法和可用的属性名。<br />
+此外，用于媒体信息的属性名参见[声音属性名](../sound-property/index.md)，用于日志信息的属性名参见[developer.log.日志种类.index(ID).日志属性名](../developer.log.-.index-ID.md)。
 
 ## 一覧
 

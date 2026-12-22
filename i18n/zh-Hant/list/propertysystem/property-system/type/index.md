@@ -1,7 +1,8 @@
 # 型別
 
-使用屬性取得資訊的對象種類。各型別分別列出指定對象的寫法及可用的屬性名稱。<br />
-此外，用於媒體資訊的屬性名稱見[聲音屬性名稱](../sound-property/index.md)，用於日誌資訊的屬性名稱見 [developer.log.日誌種類.index(ID).日誌屬性名稱](../developer.log.-.index-ID.md)。
+透過屬性取得資訊的對象種類。相關概念請參閱[附圖說明](../introduction_propertysystem.md#型)。<br />
+各型別頁面整理了指定對象的寫法及可用的屬性名稱。<br />
+此外，媒體資訊使用的屬性名稱列於[音效屬性名稱](../sound-property/index.md)，日誌資訊使用的屬性名稱則列於 [developer.log.ログ種別.index(ID).ログプロパティ名](../developer.log.-.index-ID.md)。
 
 ## 一覧
 

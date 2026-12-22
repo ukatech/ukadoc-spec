@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 292" width="680" height="292" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>名前の途中で対象が変わると型も変わる。currentghostはゴースト情報、currentghost.balloonはバルーン情報になる</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="678" height="290" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <text x="24" y="32" fill="#222" font-size="16">最後に指しているものが何かで、型が決まる</text>
+  <rect x="20" y="50" width="124" height="32" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="82.0" y="71.0" fill="#1f3a66" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost</text>
+  <text x="82.0" y="98" fill="#1f3a66" font-size="13" text-anchor="middle" font-weight="bold">ゴースト情報</text>
+  <text x="152" y="73" fill="#222" font-size="20" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="160" y="50" width="90" height="32" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="205.0" y="71.0" fill="#7a1f1f" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">keroname</text>
+  <text x="260" y="71" fill="#333" font-size="13">相方側の名前</text>
+  <rect x="20" y="110" width="124" height="32" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="2"/>
+  <text x="82.0" y="131.0" fill="#222222" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost</text>
+  <text x="152" y="133" fill="#222" font-size="20" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="160" y="110" width="80" height="32" rx="6" fill="#fffdf0" stroke="#8a7a3a" stroke-width="2"/>
+  <text x="200.0" y="131.0" fill="#5c4f1c" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">balloon</text>
+  <text x="200.0" y="158" fill="#5c4f1c" font-size="13" text-anchor="middle" font-weight="bold">バルーン情報</text>
+  <text x="248" y="133" fill="#222" font-size="20" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="256" y="110" width="90" height="32" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="301.0" y="131.0" fill="#7a1f1f" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">craftmanw</text>
+  <text x="356" y="131" fill="#333" font-size="13">バルーンの作者名</text>
+  <rect x="20" y="170" width="124" height="32" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="2"/>
+  <text x="82.0" y="191.0" fill="#222222" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost</text>
+  <text x="152" y="193" fill="#222" font-size="20" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="160" y="170" width="158" height="32" rx="6" fill="#eef1f5" stroke="#6b7a8f" stroke-width="2"/>
+  <text x="239.0" y="191.0" fill="#333333" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">shelllist.current</text>
+  <text x="239.0" y="218" fill="#333333" font-size="13" text-anchor="middle" font-weight="bold">シェル情報</text>
+  <text x="326" y="193" fill="#222" font-size="20" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="334" y="170" width="90" height="32" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="379.0" y="191.0" fill="#7a1f1f" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">menu</text>
+  <text x="434" y="191" fill="#333" font-size="13">メニューの非表示状態</text>
+  <rect x="20" y="230" width="124" height="32" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="2"/>
+  <text x="82.0" y="251.0" fill="#222222" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost</text>
+  <text x="152" y="253" fill="#222" font-size="20" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="160" y="230" width="84" height="32" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="2"/>
+  <text x="202.0" y="251.0" fill="#222222" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">scope(0)</text>
+  <text x="252" y="253" fill="#222" font-size="20" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="260" y="230" width="130" height="32" rx="6" fill="#e3f1e0" stroke="#4b7f45" stroke-width="2"/>
+  <text x="325.0" y="251.0" fill="#264d22" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentmonitor</text>
+  <text x="325.0" y="278" fill="#264d22" font-size="13" text-anchor="middle" font-weight="bold">モニター情報</text>
+  <text x="398" y="253" fill="#222" font-size="20" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="406" y="230" width="90" height="32" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="451.0" y="251.0" fill="#7a1f1f" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">dpi</text>
+  <text x="506" y="251" fill="#333" font-size="13">モニターのDPI</text>
+</svg>

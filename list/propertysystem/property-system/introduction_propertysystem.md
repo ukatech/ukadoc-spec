@@ -101,8 +101,35 @@
 
 ### 型
 
-対象の種類をこのページでは「型」と呼ぶ。同じ型の対象なら、指定する書き方が違っても、後半には同じプロパティ名を使える。例えば`currentghost`も`ghostlist(Emily/Phase4.5)`もゴーストを指すので、どちらの後ろにも`name`や`keroname`を付けられる。<br />
-使えるプロパティ名の一覧は、型ごとのページにまとめてある。
+「型」は、対象の種類のことである。ゴースト、シェル、バルーン、モニターなどがあり、プロパティ名の後半に何を書けるかは、この種類で決まる。
+
+記入欄の決まった用紙を思い浮かべるとよい。ゴースト用の用紙には「相方側の名前」の欄があるが、バルーン用の用紙にはない。欄の名前がプロパティ名に、用紙の種類が型に当たる。用紙にない欄の値は取得できない。
+
+![ゴースト情報にはkeronameの欄があるが、バルーン情報にはない。モニター情報にはnameの欄もない](../../../assets/image/property-type-card.svg)
+
+図の欄は一部である。全部の欄は、下の表から型ごとのページを開くと分かる。
+
+#### 書き方が違っても、同じ種類なら同じ
+
+現在のゴーストを`currentghost`と書いても、名前で選んで`ghostlist(Emily/Phase4.5)`と書いても、指しているのはどちらもゴーストである。型が同じなので、後ろに付けられるプロパティ名も同じになる。
+
+![currentghost、ghostlist(Emily/Phase4.5)、activeghostlist.index(0)はどれもゴースト情報で、name、craftmanw、sakuraname、keronameを付けられる](../../../assets/image/property-type-same.svg)
+
+ただし、表示中のサーフェスのIDのように、起動中のゴーストでなければ取得できないものもある。[ゴースト情報](type/ghost-info.md)のページでは、この2つを分けて載せている。
+
+#### 途中で種類が変わることがある
+
+`currentghost`はゴーストだが、`currentghost.balloon`は「現在のゴーストが使っているバルーン」なので、型はバルーン情報になる。`currentghost`で始まっていても、型がゴースト情報とは限らない。左から読んで、最後に何を指しているかで見分ける。
+
+![currentghostはゴースト情報、currentghost.balloonはバルーン情報、currentghost.shelllist.currentはシェル情報、currentghost.scope(0).currentmonitorはモニター情報になる](../../../assets/image/property-type-change.svg)
+
+#### 型からプロパティ名を探す
+
+知りたいことが決まっていれば、次の順でプロパティ名を組み立てられる。
+
+![バルーン情報のページから、対象のcurrentghost.balloonと、プロパティ名のcraftmanwを選び、currentghost.balloon.craftmanwとつなぐ](../../../assets/image/property-type-find.svg)
+
+型は次の7つである。`system.year`や`baseware.version`のように、型を考えずに、そのまま書けばよいプロパティもある。
 
 | 型 | 対象を指定する書き方の例 | プロパティ名を付けた例 |
 |---|---|---|

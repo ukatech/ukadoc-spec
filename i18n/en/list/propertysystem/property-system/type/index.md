@@ -1,7 +1,8 @@
 # Type
 
-The type of target whose information is retrieved through properties. For each type, this section lists the syntax for specifying the target and the available property names.<br />
-For property names used for media information, see [Sound property names](../sound-property/index.md). For those used for log information, see [developer.log.log type.index(ID).log property name](../developer.log.-.index-ID.md).
+The kind of object whose information is retrieved through a property. For an explanation of the concept, see the [illustrated guide](../introduction_propertysystem.md#型).<br />
+Each type's page lists the syntax for specifying a target and the available property names.<br />
+Property names for media information are listed under [sound property names](../sound-property/index.md), and those for log information are listed under [developer.log.ログ種別.index(ID).ログプロパティ名](../developer.log.-.index-ID.md).
 
 ## 一覧
 

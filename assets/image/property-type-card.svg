@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 316" width="680" height="316" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>型は記入欄の決まった用紙のようなもの。ゴースト・バルーン・モニターでは、用意されている欄が違う</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="678" height="314" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <text x="340" y="32" fill="#222" font-size="16" text-anchor="middle">種類ごとに、用意されている欄（プロパティ名）が違う</text>
+  <rect x="20" y="50" width="206" height="166" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="2"/>
+  <rect x="20" y="50" width="206" height="34" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="123.0" y="73" fill="#1f3a66" font-size="16" text-anchor="middle" font-weight="bold">ゴースト情報</text>
+  <text x="32" y="110" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">name</text>
+  <text x="214" y="110" fill="#333" font-size="13" text-anchor="end">名前</text>
+  <text x="32" y="140" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">craftmanw</text>
+  <text x="214" y="140" fill="#333" font-size="13" text-anchor="end">作者名</text>
+  <line x1="28" y1="120" x2="218" y2="120" stroke="#d5dbe3" stroke-width="1"/>
+  <text x="32" y="170" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">sakuraname</text>
+  <text x="214" y="170" fill="#333" font-size="13" text-anchor="end">本体側の名前</text>
+  <line x1="28" y1="150" x2="218" y2="150" stroke="#d5dbe3" stroke-width="1"/>
+  <text x="32" y="200" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">keroname</text>
+  <text x="214" y="200" fill="#333" font-size="13" text-anchor="end">相方側の名前</text>
+  <line x1="28" y1="180" x2="218" y2="180" stroke="#d5dbe3" stroke-width="1"/>
+  <rect x="237" y="50" width="206" height="136" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="2"/>
+  <rect x="237" y="50" width="206" height="34" rx="6" fill="#fffdf0" stroke="#8a7a3a" stroke-width="2"/>
+  <text x="340.0" y="73" fill="#5c4f1c" font-size="16" text-anchor="middle" font-weight="bold">バルーン情報</text>
+  <text x="249" y="110" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">name</text>
+  <text x="431" y="110" fill="#333" font-size="13" text-anchor="end">名前</text>
+  <text x="249" y="140" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">craftmanw</text>
+  <text x="431" y="140" fill="#333" font-size="13" text-anchor="end">作者名</text>
+  <line x1="245" y1="120" x2="435" y2="120" stroke="#d5dbe3" stroke-width="1"/>
+  <text x="249" y="170" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">path</text>
+  <text x="431" y="170" fill="#333" font-size="13" text-anchor="end">パス</text>
+  <line x1="245" y1="150" x2="435" y2="150" stroke="#d5dbe3" stroke-width="1"/>
+  <rect x="454" y="50" width="206" height="136" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="2"/>
+  <rect x="454" y="50" width="206" height="34" rx="6" fill="#e3f1e0" stroke="#4b7f45" stroke-width="2"/>
+  <text x="557.0" y="73" fill="#264d22" font-size="16" text-anchor="middle" font-weight="bold">モニター情報</text>
+  <text x="466" y="110" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">work</text>
+  <text x="648" y="110" fill="#333" font-size="13" text-anchor="end">作業領域</text>
+  <text x="466" y="140" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">rect</text>
+  <text x="648" y="140" fill="#333" font-size="13" text-anchor="end">矩形座標</text>
+  <line x1="462" y1="120" x2="652" y2="120" stroke="#d5dbe3" stroke-width="1"/>
+  <text x="466" y="170" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">dpi</text>
+  <text x="648" y="170" fill="#333" font-size="13" text-anchor="end">DPI</text>
+  <line x1="462" y1="150" x2="652" y2="150" stroke="#d5dbe3" stroke-width="1"/>
+  <text x="24" y="248" fill="#264d22" font-size="16" font-weight="bold">○</text>
+  <text x="50" y="248" fill="#222" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.keroname</text>
+  <text x="330" y="248" fill="#333" font-size="14">ゴースト情報には keroname の欄がある</text>
+  <text x="24" y="274" fill="#b03a3a" font-size="16" font-weight="bold">×</text>
+  <text x="50" y="274" fill="#222" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.balloon.keroname</text>
+  <text x="330" y="274" fill="#333" font-size="14">バルーン情報には keroname の欄がない</text>
+  <text x="24" y="300" fill="#b03a3a" font-size="16" font-weight="bold">×</text>
+  <text x="50" y="300" fill="#222" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">system.monitor.index(0).name</text>
+  <text x="330" y="300" fill="#333" font-size="14">モニター情報には name の欄がない</text>
+</svg>

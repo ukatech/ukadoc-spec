@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 304" width="680" height="304" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>指定する書き方が違っても、指しているものがゴーストなら、同じプロパティ名を付けられる</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="678" height="302" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <text x="130" y="34" fill="#1f3a66" font-size="15" text-anchor="middle" font-weight="bold">指定する書き方</text>
+  <text x="365" y="34" fill="#333" font-size="15" text-anchor="middle" font-weight="bold">型</text>
+  <text x="570" y="34" fill="#7a1f1f" font-size="15" text-anchor="middle" font-weight="bold">付けられるプロパティ名</text>
+  <rect x="20" y="50" width="226" height="34" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="133.0" y="72.0" fill="#1f3a66" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost</text>
+  <text x="133" y="103" fill="#555" font-size="13" text-anchor="middle">現在のゴースト</text>
+  <line x1="250" y1="67" x2="298" y2="124" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="20" y="124" width="226" height="34" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="133.0" y="146.0" fill="#1f3a66" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">ghostlist(Emily/Phase4.5)</text>
+  <text x="133" y="177" fill="#555" font-size="13" text-anchor="middle">名前で選んだゴースト</text>
+  <line x1="250" y1="141" x2="298" y2="140" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="20" y="198" width="226" height="34" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="133.0" y="220.0" fill="#1f3a66" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">activeghostlist.index(0)</text>
+  <text x="133" y="251" fill="#555" font-size="13" text-anchor="middle">番号で選んだゴースト</text>
+  <line x1="250" y1="215" x2="298" y2="156" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="304" y="104" width="122" height="72" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="365.0" y="145.8" fill="#1f3a66" font-size="16" text-anchor="middle">ゴースト情報</text>
+  <line x1="430" y1="122" x2="474" y2="71" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="480" y="54" width="96" height="34" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="528.0" y="76.0" fill="#7a1f1f" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">name</text>
+  <text x="584" y="76" fill="#333" font-size="13">名前</text>
+  <line x1="430" y1="134" x2="474" y2="117" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="480" y="100" width="96" height="34" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="528.0" y="122.0" fill="#7a1f1f" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">craftmanw</text>
+  <text x="584" y="122" fill="#333" font-size="13">作者名</text>
+  <line x1="430" y1="146" x2="474" y2="163" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="480" y="146" width="96" height="34" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="528.0" y="168.0" fill="#7a1f1f" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">sakuraname</text>
+  <text x="584" y="168" fill="#333" font-size="13">本体側の名前</text>
+  <line x1="430" y1="158" x2="474" y2="209" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="480" y="192" width="96" height="34" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="528.0" y="214.0" fill="#7a1f1f" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">keroname</text>
+  <text x="584" y="214" fill="#333" font-size="13">相方側の名前</text>
+  <text x="340" y="286" fill="#333" font-size="15" text-anchor="middle">左のどれを選んでも、右のどれでも付けられる</text>
+</svg>
