@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" width="680" height="500" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>画面に見えているものと、それを読むプロパティ名の対応。本体側はscope(0)、相方側はscope(1)</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="678" height="498" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+
+  <!-- モニター -->
+  <rect x="20" y="48" width="640" height="390" rx="4" fill="#f4f6f9" stroke="#6b7a8f" stroke-width="2"/>
+  <rect x="20" y="408" width="640" height="30" rx="4" fill="#d5dbe3" stroke="#6b7a8f" stroke-width="2"/>
+  <text x="340" y="428" fill="#333" font-size="13" text-anchor="middle">タスクバー</text>
+  <text x="20" y="32" fill="#333" font-size="14">モニターの作業領域</text>
+  <text x="160" y="32" fill="#333" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.scope(0).currentmonitor.work</text>
+
+  <!-- 相方側 -->
+  <path d="M71.0 406Q80.0 313.0 110 313.0Q140.0 313.0 149.0 406z" fill="#eef1f5" stroke="#6b7a8f" stroke-width="2"/>
+  <circle cx="110" cy="289.0" r="30.0" fill="#eef1f5" stroke="#6b7a8f" stroke-width="2"/>
+  <text x="110" y="368" fill="#333333" font-size="14" text-anchor="middle">相方側</text>
+  <text x="110" y="390" fill="#333333" font-size="14" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">scope(1)</text>
+
+  <!-- 本体側 -->
+  <path d="M505.4 406Q518.0 275.8 560 275.8Q602.0 275.8 614.6 406z" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <circle cx="560" cy="242.2" r="42.0" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="560" y="336" fill="#1f3a66" font-size="15" text-anchor="middle">本体側</text>
+  <text x="560" y="360" fill="#1f3a66" font-size="15" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">scope(0)</text>
+
+  <!-- 本体側のバルーン -->
+  <path d="M50 72H430q10 0 10 10V122.0L500 200L440 140.0V180q0 10 -10 10H50q-10 0 -10 -10V82q0 -10 10 -10z" fill="#fffdf0" stroke="#8a7a3a" stroke-width="2"/>
+  <text x="56" y="98" fill="#5c4f1c" font-size="14" font-weight="bold">本体側のバルーン</text>
+  <text x="56" y="124" fill="#5c4f1c" font-size="14">ID</text>
+  <text x="96" y="124" fill="#5c4f1c" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.balloon.scope(0).num</text>
+  <text x="56" y="148" fill="#5c4f1c" font-size="14">位置</text>
+  <text x="96" y="148" fill="#5c4f1c" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.balloon.scope(0).rect</text>
+  <text x="56" y="172" fill="#5c4f1c" font-size="14">名前</text>
+  <text x="96" y="172" fill="#5c4f1c" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.balloon.name</text>
+
+  <!-- 引き出し線 -->
+  <text x="190" y="232" fill="#1f3a66" font-size="14">サーフェスID</text>
+  <text x="190" y="252" fill="#1f3a66" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.scope(0).surface.num</text>
+  <line x1="456" y1="248" x2="512" y2="248" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="190" y="292" fill="#1f3a66" font-size="14">キャラクターの名前</text>
+  <text x="190" y="312" fill="#1f3a66" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.scope(0).name</text>
+  <line x1="400" y1="308" x2="514" y2="308" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="190" y="352" fill="#1f3a66" font-size="14">基準点の座標</text>
+  <text x="190" y="372" fill="#1f3a66" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.scope(0).x</text>
+  <text x="190" y="392" fill="#1f3a66" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.scope(0).y</text>
+  <line x1="380" y1="382" x2="550" y2="403" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <circle cx="560" cy="406" r="6" fill="#b03a3a"/>
+  <text x="340" y="468" fill="#333" font-size="15" text-anchor="middle">scope(0) を scope(1) に変えると、相方側の値になる</text>
+</svg>

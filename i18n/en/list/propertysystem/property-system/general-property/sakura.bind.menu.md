@@ -6,7 +6,7 @@
 
 The item visibility state in the sakura scope's dressup menu for the shell used by the target ghost.<br />
 hidden when configured to hide items, auto for automatic enumeration mode, and none otherwise.<br />
-*\[SET supported\]*<br />
+*\[SET enabled\]*<br />
 The initial value is [sakura.menu](../../../../descript/shell/descript-txt/sakura.menu.md) in the shell's descript.txt.
 
 **対応:** SSP

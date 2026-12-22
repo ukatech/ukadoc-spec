@@ -71,5 +71,5 @@ ID 從 0 開始。項目數可透過 [ghostlist.count](../ghostlist.count.md)、
 | [sound](../currentghost.sound.md) | `currentghost.sound.index(0).name` | 管理中的媒體資訊 |
 | [ext.擴充屬性名稱](../activeghostlist-.ext.md) | `activeghostlist(Emily/Phase4.5).ext.拡張プロパティ名` | ghost 自行定義的擴充屬性 |
 
-*\[SET 有效\]*的屬性即使使用 `currentghost` 以外的寫法，只要指定的 ghost 正在執行就能寫入（`history.ghost` 除外）。<br />
+*\[SET有效\]*的屬性即使使用 `currentghost` 以外的寫法，只要指定的 ghost 正在執行就能寫入（`history.ghost` 除外）。<br />
 在 SSP 2.9.52 以前，即使使用 `ghostlist(Emily/Phase4.5)` 等寫法指定其他 ghost，仍會寫入執行腳本的 ghost。

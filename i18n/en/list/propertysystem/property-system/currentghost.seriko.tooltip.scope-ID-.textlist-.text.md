@@ -4,7 +4,7 @@
 
 The tooltip text displayed for the specified collision region name.<br />
 SET with an empty string removes the definition added through the property. If surfaces.txt has a definition with the same collision region name, its tooltip is displayed again; otherwise, no tooltip is displayed.<br />
-*\[SET supported\]*
+*\[SET enabled\]*
 
 **対応:** SSP (2.3.83)
 

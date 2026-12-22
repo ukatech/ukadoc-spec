@@ -1,7 +1,8 @@
 # currentghost.scope(ID).seriko.defaultsurface
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Default surface of the current ghost. Can also be set.
+Default surface of the current ghost.<br />
+*\[SET enabled\]*
 
 **対応:** SSP

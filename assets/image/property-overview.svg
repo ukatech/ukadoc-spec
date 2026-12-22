@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>ゴーストが、SSPの持っている情報をプロパティ名で読み書きする</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="268" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <rect x="20" y="50" width="170" height="190" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="105" y="80" fill="#1f3a66" font-size="17" text-anchor="middle" font-weight="bold">ゴースト</text>
+  <path d="M75.1 215Q82.0 143.7 105 143.7Q128.0 143.7 134.9 215z" fill="#ffffff" stroke="#6b7a8f" stroke-width="2"/>
+  <circle cx="105" cy="125.3" r="23.0" fill="#ffffff" stroke="#6b7a8f" stroke-width="2"/>
+  <rect x="400" y="50" width="220" height="190" rx="6" fill="#e3f1e0" stroke="#4b7f45" stroke-width="2"/>
+  <text x="510" y="80" fill="#264d22" font-size="17" text-anchor="middle" font-weight="bold">ベースウェア（SSP）</text>
+  <rect x="415" y="94" width="190" height="29" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1"/>
+  <text x="510.0" y="113.5" fill="#222222" font-size="14" text-anchor="middle">ゴースト・シェルの情報</text>
+  <rect x="415" y="129" width="190" height="29" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1"/>
+  <text x="510.0" y="148.5" fill="#222222" font-size="14" text-anchor="middle">バルーンの情報</text>
+  <rect x="415" y="164" width="190" height="29" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1"/>
+  <text x="510.0" y="183.5" fill="#222222" font-size="14" text-anchor="middle">表示位置・サーフェスID</text>
+  <rect x="415" y="199" width="190" height="29" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1"/>
+  <text x="510.0" y="218.5" fill="#222222" font-size="14" text-anchor="middle">OS・モニターの情報</text>
+  <text x="295" y="98" fill="#222" text-anchor="middle">値を読む</text>
+  <line x1="392" y1="112" x2="200" y2="112" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="295" y="170" fill="#222" text-anchor="middle">値を書き換える</text>
+  <text x="295" y="208" fill="#555" font-size="13" text-anchor="middle">（書き換えられるものだけ）</text>
+  <line x1="200" y1="184" x2="392" y2="184" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="320" y="32" fill="#222" font-size="16" text-anchor="middle">どの情報を読み書きするかを「プロパティ名」で指定する</text>
+</svg>

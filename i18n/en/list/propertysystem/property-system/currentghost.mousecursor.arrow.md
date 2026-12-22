@@ -1,7 +1,8 @@
 # currentghost.mousecursor.arrow
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Cursor filename (arrow) indicating an area of the ghost that cannot be interacted with.
+File name of the cursor indicating a non-interactive part of the ghost (arrow).<br />
+*\[SET enabled\]*
 
 **対応:** SSP \[2.6.11\]

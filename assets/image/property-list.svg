@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>ghostlist・activeghostlist・history.ghostの違いと、名前・番号による指定。同じゴーストでもリストによって番号が違う</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="678" height="398" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <rect x="20" y="18" width="200" height="292" rx="6" fill="#f7f9fc" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="120" y="44" fill="#1f3a66" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">ghostlist</text>
+  <text x="120" y="66" fill="#333" font-size="14" text-anchor="middle">インストール済み</text>
+  <text x="30" y="102" fill="#333" font-size="15" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">(0)</text>
+  <rect x="64" y="80" width="146" height="34" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1.5"/>
+  <text x="137.0" y="102.0" fill="#222222" font-size="14" text-anchor="middle">ゴーストA</text>
+  <text x="30" y="146" fill="#333" font-size="15" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">(1)</text>
+  <rect x="64" y="124" width="146" height="34" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="1.5"/>
+  <text x="137.0" y="146.0" fill="#7a1f1f" font-size="14" text-anchor="middle">Emily/Phase4.5</text>
+  <text x="30" y="190" fill="#333" font-size="15" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">(2)</text>
+  <rect x="64" y="168" width="146" height="34" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1.5"/>
+  <text x="137.0" y="190.0" fill="#222222" font-size="14" text-anchor="middle">ゴーストB</text>
+  <text x="30" y="234" fill="#333" font-size="15" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">(3)</text>
+  <rect x="64" y="212" width="146" height="34" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1.5"/>
+  <text x="137.0" y="234.0" fill="#222222" font-size="14" text-anchor="middle">ゴーストC</text>
+  <text x="120" y="290" fill="#333" font-size="13" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">ghostlist.count → 4</text>
+  <rect x="240" y="18" width="200" height="292" rx="6" fill="#f7f9fc" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="340" y="44" fill="#1f3a66" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">activeghostlist</text>
+  <text x="340" y="66" fill="#333" font-size="14" text-anchor="middle">起動中</text>
+  <text x="250" y="102" fill="#333" font-size="15" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">(0)</text>
+  <rect x="284" y="80" width="146" height="34" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="1.5"/>
+  <text x="357.0" y="102.0" fill="#7a1f1f" font-size="14" text-anchor="middle">Emily/Phase4.5</text>
+  <text x="250" y="146" fill="#333" font-size="15" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">(1)</text>
+  <rect x="284" y="124" width="146" height="34" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1.5"/>
+  <text x="357.0" y="146.0" fill="#222222" font-size="14" text-anchor="middle">ゴーストC</text>
+  <text x="340" y="290" fill="#333" font-size="13" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">activeghostlist.count → 2</text>
+  <rect x="460" y="18" width="200" height="292" rx="6" fill="#f7f9fc" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="560" y="44" fill="#1f3a66" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">history.ghost</text>
+  <text x="560" y="66" fill="#333" font-size="14" text-anchor="middle">最近使ったもの</text>
+  <text x="470" y="102" fill="#333" font-size="15" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">(0)</text>
+  <rect x="504" y="80" width="146" height="34" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1.5"/>
+  <text x="577.0" y="102.0" fill="#222222" font-size="14" text-anchor="middle">ゴーストC</text>
+  <text x="470" y="146" fill="#333" font-size="15" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">(1)</text>
+  <rect x="504" y="124" width="146" height="34" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1.5"/>
+  <text x="577.0" y="146.0" fill="#222222" font-size="14" text-anchor="middle">ゴーストA</text>
+  <text x="470" y="190" fill="#333" font-size="15" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">(2)</text>
+  <rect x="504" y="168" width="146" height="34" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="1.5"/>
+  <text x="577.0" y="190.0" fill="#7a1f1f" font-size="14" text-anchor="middle">Emily/Phase4.5</text>
+  <text x="560" y="290" fill="#333" font-size="13" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">history.ghost.count → 3</text>
+  <text x="24" y="338" fill="#333" font-size="14" font-weight="bold">名前で指定</text>
+  <text x="130" y="338" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">ghostlist(Emily/Phase4.5).name</text>
+  <text x="24" y="362" fill="#333" font-size="14" font-weight="bold">番号で指定</text>
+  <text x="130" y="362" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">ghostlist.index(1).name</text>
+  <text x="330" y="362" fill="#7a1f1f" font-size="14" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">activeghostlist.index(0).name</text>
+  <text x="24" y="386" fill="#333" font-size="14">どれも同じゴースト（赤い枠）を指す。番号は0から始まり、リストごとに違う。</text>
+</svg>

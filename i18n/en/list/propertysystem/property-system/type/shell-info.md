@@ -34,4 +34,4 @@ IDs start at 0.
 | [index](../general-property/index-item.md) | Position in the list |
 | [sakuraname](../general-property/sakuraname.md) | Main character name specified in the shell's descript.txt |
 | [keroname](../general-property/keroname.md) | Partner character name specified in the shell's descript.txt |
-| [menu](../general-property/menu.md) | Hidden state in the shell selection menu. *\[SET supported\]* |
+| [menu](../general-property/menu.md) | Hidden state in the shell selection menu. *\[SET enabled\]* |

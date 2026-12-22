@@ -2,29 +2,62 @@
 
 ## 概要
 
-プロパティシステムはベースウェアが起動中に保持している各種パラメータに、ゴースト側からアクセスして読み書きする仕組みである。
+プロパティシステムは、ベースウェアが起動中に保持している各種パラメータに、ゴースト側からアクセスして読み書きする仕組みである。ゴーストの名前、表示中のサーフェスのID、OSの情報などを、`currentghost.name`のような「プロパティ名」で指定する。
+
+![ゴーストが、ベースウェアの持っている情報を読み書きする。どの情報かはプロパティ名で指定する](../../../assets/image/property-overview.svg)
+
+プロパティ名の書き方は、プログラミング言語Delphiのプロパティ風になっている。Delphiで`Screen.Monitors[0].Width`のように`.`でつないで値を指定するのと同じように、`system.monitor.index(0).rect`と書く。Delphiを知らなくても、以下の説明だけで使える。
 
 - [参考:CROW テスト項目資料](http://crow.aqrs.jp/devtest.html)
 
-## プロパティ名の書き方
+## 使い方
 
-`currentghost.name`は、現在のゴーストの名前を表す。前半の`currentghost`が対象（現在のゴースト）、後半の`name`が取得する内容（名前）で、`.`でつないで書く。
+したいことに応じて、次の3つの方法を使い分ける。
 
-対象の種類をこのページでは「型」と呼ぶ。同じ型の対象なら、指定する書き方が違っても、後半には同じプロパティ名を使える。例えば`ghostlist(Emily/Phase4.5)`もゴーストを指すので、`ghostlist(Emily/Phase4.5).name`と書ける。
+| したいこと | 書き方 |
+|---|---|
+| 値をそのまま表示する | [%property\[プロパティ名\]](../../sakura-script/environment-variable/pct-property.md) |
+| 値をSHIORIで受け取り、判定や計算に使う | [`\![get,property,イベント名,プロパティ名]`](../../sakura-script/property-system-operation/bang-get-property.md) |
+| 値を書き換える | [`\![set,property,プロパティ名,値]`](../../sakura-script/property-system-operation/bang-set-property.md) |
 
-| 型 | 対象を指定する書き方の例 | プロパティ名を付けた例 |
-|---|---|---|
-| [ゴースト情報](type/ghost-info.md) | `currentghost` / `ghostlist(ゴースト名)` / `activeghostlist.index(ID)` | `currentghost.sakuraname` |
-| [シェル情報](type/shell-info.md) | `currentghost.shelllist.current` / `currentghost.shelllist(シェル名)` | `currentghost.shelllist.current.name` |
-| [バルーン情報](type/balloon-info.md) | `currentghost.balloon` / `balloonlist(バルーン名)` | `currentghost.balloon.name` |
-| [ヘッドライン情報](type/headline-info.md) | `headlinelist(ヘッドライン名)` | `headlinelist.index(0).name` |
-| [プラグイン情報](type/plugin-info.md) | `pluginlist(プラグイン名)` | `pluginlist.index(0).name` |
-| [モニター情報](type/monitor-info.md) | `system.monitor.index(ID)` / `currentghost.scope(ID).currentmonitor` | `system.monitor.index(0).work` |
-| [利用率情報](type/rateofuse-info.md) | `rateofuselist(名前)` / `rateofuselist.index(順位)` | `rateofuselist.index(0).name` |
+以下の例では、現在のゴーストを「Emily/Phase4.5」（本体側の名前はEmily、相方側の名前はTeddy）とする。
 
-`index(ID)`や`scope(ID)`のIDと`index(順位)`の順位は0から始まる番号である。`汎用プロパティ名`と書かれている部分には[汎用プロパティ名](general-property/index.md)の一覧にある名前を書く。
+### 値を表示する
 
-### よく使うプロパティ
+スクリプトの中に`%property[プロパティ名]`と書くと、その部分が値に置き換わる。
+
+```sakurascript
+\0私は%property[currentghost.sakuraname]です。\e
+```
+
+![%property\[currentghost.sakuraname\]と書いた部分がEmilyに置き換わり、「私はEmilyです。」と表示される](../../../assets/image/property-embed.svg)
+
+### 値をSHIORIで受け取る
+
+`\![get,property,イベント名,プロパティ名]`を実行すると、指定した名前のSHIORI Eventが発生し、そのReference0に値が入る。イベント名は自由に決めてよい。
+
+```sakurascript
+\![get,property,OnGetKeroName,currentghost.keroname]
+```
+
+![スクリプトの実行、値の取得、OnGetKeroNameイベントの発生、応答のスクリプトという順に進む](../../../assets/image/property-get.svg)
+
+この例では、`OnGetKeroName`のReference0が`Teddy`になる。SHIORI側に`OnGetKeroName`の処理を書いておき、受け取った値を使ったスクリプトを返す。<br />
+プロパティ名を`,`で区切って複数並べると、値はReference0、Reference1、…の順に入る。
+
+### 値を書き換える
+
+`\![set,property,プロパティ名,値]`で値を書き換える。書き換えられるのは、説明に*\[SET有効\]*とあるプロパティだけである。
+
+```sakurascript
+\![set,property,currentghost.shelllist(ULTIMATE FORM).menu,hidden]
+```
+
+![実行前はシェルのメニューにmasterとULTIMATE FORMが並び、実行後はULTIMATE FORMが表示されない](../../../assets/image/property-set.svg)
+
+この例では、シェル「ULTIMATE FORM」を、オーナードローメニューのシェル切り替えメニューから隠す。
+
+## よく使うプロパティ
 
 | 取得したいもの | プロパティ名 |
 |---|---|
@@ -38,31 +71,45 @@
 | インストールされているゴーストの数 | `ghostlist.count` |
 | ベースウェアのバージョン | `baseware.version` |
 
-## 記述例
+## プロパティ名の書き方
 
-プロパティシステムを利用するには、環境変数と通常のタグの二つの方法がある。<br />
-SAKURA Scriptおよび環境変数のプロパティシステムの項もそれぞれ参照のこと。
+### 対象と内容をつなぐ
 
-- **[%property\[プロパティ名\]](../../sakura-script/environment-variable/pct-property.md)**: 環境変数としてプロパティを参照し、値を埋め込む。<br />
-  単に値をそのまま表示したい場合に用いる。<br />
-  以下はベースウェアの名前とバージョンをその場に埋め込む（表示する）。
+前半に対象（どれの）、後半に取得する内容（何を）を書き、`.`でつなぐ。
 
-  ```
-  %property[baseware.name] ver,%property[baseware.version]
-  ```
+![currentghost.nameは現在のゴーストの名前、ghostlist(Emily/Phase4.5).nameはEmily/Phase4.5の名前を表す](../../../assets/image/property-name.svg)
 
-- **[`\![get,property,イベント名,プロパティ名]`](../../sakura-script/property-system-operation/bang-get-property.md)**: さくらスクリプトのタグによって任意名のSHIORI Eventを発生させ、そのReferenceを通じてプロパティを取得する。<br />
-  プロパティをもとにSHIORI側でアクションを起こしたい場合に用いる。<br />
-  以下はID「OnGetSakuraName」というSHIORI Eventを発生させ、そのreference0としてゴースト「Emily/Phase4.5」の相方側名（Teddy）を通知させる。
+`currentghost.汎用プロパティ名`のように書かれている項目の`汎用プロパティ名`は、そのまま書くのではなく、[汎用プロパティ名](general-property/index.md)の一覧にある名前に置き換える。
 
-  ```
-  \![get,property,OnGetSakuraName,ghostlist(Emily/Phase4.5).keroname]
-  ```
+### 長い名前は左から読む
 
-- **[`\![set,property,プロパティ名,値]`](../../sakura-script/property-system-operation/bang-set-property.md)**: さくらスクリプトのタグによってプロパティを書き替える。<br />
-  全てのプロパティに対して書き込みが許されているわけではないが、このページの項目で*\[SET有効\]*とあるものはこのようにして操作可能。<br />
-  以下はシェル「ULTIMATE FORM」を、オーナードローメニューのシェル切り替えメニューから隠す例。
+`.`が増えても読み方は同じで、左から順に対象を絞り込んでいく。
 
-  ```
-  \![set,property,currentghost.shelllist(ULTIMATE FORM).menu,hidden]
-  ```
+![currentghost.scope(0).surface.numは、現在のゴーストの、本体側の、サーフェスの、IDと読む](../../../assets/image/property-path.svg)
+
+`scope(ID)`のIDはキャラクターの番号で、0が本体側、1が相方側、2以降がそれ以外のキャラクターを指す。画面に表示されているものとは、次のように対応する。
+
+![画面上の本体側・バルーン・モニターと、それぞれの情報を読むプロパティ名の対応](../../../assets/image/property-screen.svg)
+
+### 一覧の中から選ぶ
+
+ゴーストやバルーンなどの一覧からは、名前か番号で1つを選ぶ。`ghostlist(名前)`のように括弧を直接続けると名前で、`ghostlist.index(番号)`と書くと番号で選べる。番号は0から始まる。
+
+![ghostlist、activeghostlist、history.ghostの3つの一覧。同じゴーストでも、一覧によって番号が違う](../../../assets/image/property-list.svg)
+
+図のゴーストの並びは一例である。件数は`ghostlist.count`のように`count`で取得する。
+
+### 型
+
+対象の種類をこのページでは「型」と呼ぶ。同じ型の対象なら、指定する書き方が違っても、後半には同じプロパティ名を使える。例えば`currentghost`も`ghostlist(Emily/Phase4.5)`もゴーストを指すので、どちらの後ろにも`name`や`keroname`を付けられる。<br />
+使えるプロパティ名の一覧は、型ごとのページにまとめてある。
+
+| 型 | 対象を指定する書き方の例 | プロパティ名を付けた例 |
+|---|---|---|
+| [ゴースト情報](type/ghost-info.md) | `currentghost` / `ghostlist(ゴースト名)` / `activeghostlist.index(ID)` | `currentghost.sakuraname` |
+| [シェル情報](type/shell-info.md) | `currentghost.shelllist.current` / `currentghost.shelllist(シェル名)` | `currentghost.shelllist.current.name` |
+| [バルーン情報](type/balloon-info.md) | `currentghost.balloon` / `balloonlist(バルーン名)` | `currentghost.balloon.name` |
+| [ヘッドライン情報](type/headline-info.md) | `headlinelist(ヘッドライン名)` | `headlinelist.index(0).name` |
+| [プラグイン情報](type/plugin-info.md) | `pluginlist(プラグイン名)` | `pluginlist.index(0).name` |
+| [モニター情報](type/monitor-info.md) | `system.monitor.index(ID)` / `currentghost.scope(ID).currentmonitor` | `system.monitor.index(0).work` |
+| [利用率情報](type/rateofuse-info.md) | `rateofuselist(名前)` / `rateofuselist.index(順位)` | `rateofuselist.index(0).name` |

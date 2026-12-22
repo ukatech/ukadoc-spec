@@ -6,7 +6,7 @@
 
 目標 shell 在 shell 切換選單中的項目隱藏狀態。<br />
 設為隱藏時為 hidden，否則為空<br />
-*\[SET 有效\]*初始值為 shell 端 descript.txt 的「menu」
+*\[SET有效\]*初始值為 shell 端 descript.txt 的「menu」
 
 **対応:** SSP
 

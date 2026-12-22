@@ -2,6 +2,7 @@
 
 **カテゴリ:** Property system
 
-Cursor file name for the arrow used over areas of the balloon that cannot be operated.
+File name of the cursor indicating a non-interactive part of the balloon (arrow).<br />
+*\[SET enabled\]*
 
 **対応:** SSP \[2.6.11\]

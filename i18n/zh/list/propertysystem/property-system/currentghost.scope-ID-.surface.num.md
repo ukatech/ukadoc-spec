@@ -2,6 +2,7 @@
 
 **カテゴリ:** 属性系统
 
-当前ghost的scope ID对应的surface ID。也可以设置，其行为与`\s[]`标签相同。
+当前 ghost 的 scope ID 对应的 surface ID。<br />
+*\[SET有效\]* 设置时的行为与 `\s[]` 标签相同。
 
 **対応:** SSP / CROW

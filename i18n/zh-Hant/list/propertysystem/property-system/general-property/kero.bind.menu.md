@@ -6,7 +6,7 @@
 
 目標 ghost 所使用的 shell 中，搭檔側 scope 的 dressup 選單之項目隱藏狀態。<br />
 設為隱藏時為 hidden，自動列舉模式為 auto，否則為 none<br />
-*\[SET 有效\]*<br />
+*\[SET有效\]*<br />
 初始值為 shell 端 descript.txt 的 [kero\*.menu](../../../../descript/shell/descript-txt/kero.menu.md)
 
 **対応:** SSP

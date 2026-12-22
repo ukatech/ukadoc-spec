@@ -34,4 +34,4 @@ ID 從 0 開始。
 | [index](../general-property/index-item.md) | 清單中的位置 |
 | [sakuraname](../general-property/sakuraname.md) | shell 的 descript.txt 中記載的本體側名稱 |
 | [keroname](../general-property/keroname.md) | shell 的 descript.txt 中記載的搭檔側名稱 |
-| [menu](../general-property/menu.md) | 在 shell 切換選單中的隱藏狀態。*\[SET 有效\]* |
+| [menu](../general-property/menu.md) | 在 shell 切換選單中的隱藏狀態。*\[SET有效\]* |

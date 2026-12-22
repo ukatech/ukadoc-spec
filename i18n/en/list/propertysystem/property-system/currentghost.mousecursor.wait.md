@@ -1,7 +1,8 @@
 # currentghost.mousecursor.wait
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Cursor filename (wristwatch) used when processing something and unable to respond.
+File name of the cursor (wristwatch) used when processing something and unable to respond.<br />
+*\[SET enabled\]*
 
 **対応:** SSP \[2.6.11\]

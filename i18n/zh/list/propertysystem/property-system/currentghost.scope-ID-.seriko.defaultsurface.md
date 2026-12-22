@@ -2,6 +2,7 @@
 
 **カテゴリ:** 属性系统
 
-当前ghost的默认surface。也可以设置。
+当前 ghost 的默认 surface。<br />
+*\[SET有效\]*
 
 **対応:** SSP

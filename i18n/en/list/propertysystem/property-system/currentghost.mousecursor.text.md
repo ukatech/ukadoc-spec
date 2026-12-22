@@ -1,7 +1,8 @@
 # currentghost.mousecursor.text
 
-**カテゴリ:** Property System
+**カテゴリ:** Property system
 
-Cursor filename for the input box
+File name of the cursor for input boxes.<br />
+*\[SET enabled\]*
 
 **対応:** SSP \[2.6.11\]

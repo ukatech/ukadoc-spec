@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 272" width="640" height="272" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>currentghost.scope(0).surface.num を左から順に読むと、対象が絞り込まれていく</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="270" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <rect x="40" y="22" width="164" height="40" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="122.0" y="48.1" fill="#1f3a66" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost</text>
+  <text x="218" y="50" fill="#222" font-size="24" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="232" y="22" width="118" height="40" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="291.0" y="48.1" fill="#1f3a66" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">scope(0)</text>
+  <text x="364" y="50" fill="#222" font-size="24" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="378" y="22" width="106" height="40" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="431.0" y="48.1" fill="#1f3a66" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">surface</text>
+  <text x="498" y="50" fill="#222" font-size="24" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="512" y="22" width="82" height="40" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="553.0" y="48.1" fill="#7a1f1f" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">num</text>
+  <line x1="60" y1="64" x2="60" y2="86" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="40" y="88" width="148" height="32" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="1.5"/>
+  <text x="114.0" y="109.0" fill="#1f3a66" font-size="14" text-anchor="middle">現在のゴーストの</text>
+  <line x1="252" y1="64" x2="252" y2="128" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="232" y="130" width="118" height="32" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="1.5"/>
+  <text x="291.0" y="151.0" fill="#1f3a66" font-size="14" text-anchor="middle">本体側の</text>
+  <line x1="398" y1="64" x2="398" y2="170" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="378" y="172" width="112" height="32" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="1.5"/>
+  <text x="434.0" y="193.0" fill="#1f3a66" font-size="14" text-anchor="middle">サーフェスの</text>
+  <line x1="553" y1="64" x2="553" y2="212" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="512" y="214" width="82" height="32" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="1.5"/>
+  <text x="553.0" y="235.0" fill="#7a1f1f" font-size="14" text-anchor="middle">ID</text>
+  <text x="40" y="236" fill="#333" font-size="14">左から右へ、順に</text>
+  <text x="40" y="256" fill="#333" font-size="14">絞り込んでいく</text>
+</svg>

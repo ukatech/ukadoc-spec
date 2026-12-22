@@ -6,7 +6,7 @@ The cursor file name for the specified hit region name (relative path: searched 
 The following values can be specified for mouse????list: mouseuplist, mousedownlist, mousehoverlist, mousewheellist<br />
 When SET to an empty string, the definition is treated as deleted, restoring the shell's default cursor.<br />
 The same cursor specifications as in the [cursor section of surfaces.txt](../../../descript/shell-surfaces/cursor-brace/introduction_cursorbrace.md) can be used.<br />
-*\[SET supported\]*
+*\[SET enabled\]*
 
 **対応:** SSP (2.3.83)
 

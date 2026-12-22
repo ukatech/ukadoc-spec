@@ -6,7 +6,7 @@
 mouse????list 可指定以下項目：mouseuplist・mousedownlist・mousehoverlist・mousewheellist<br />
 以空字串執行 SET 時，會視為刪除定義，並可恢復顯示 shell 的標準游標。<br />
 游標可使用與[surfaces.txt 的 cursor 區段](../../../descript/shell-surfaces/cursor-brace/introduction_cursorbrace.md)相同的指定方式。<br />
-*\[SET 有效\]*
+*\[SET有效\]*
 
 **対応:** SSP (2.3.83)
 

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>%property[プロパティ名]を書いた部分が、値に置き換わって表示される</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="218" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <text x="24" y="34" fill="#555" font-size="14">スクリプト</text>
+  <rect x="20" y="44" width="600" height="42" rx="6" fill="#eef1f5" stroke="#6b7a8f" stroke-width="2"/>
+  <text x="36" y="71" fill="#222" font-size="16" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">私は</text>
+  <rect x="70" y="50" width="352" height="30" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="1.5"/>
+  <text x="246" y="71" fill="#7a1f1f" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">%property[currentghost.sakuraname]</text>
+  <text x="430" y="71" fill="#222" font-size="16" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">です。</text>
+  <line x1="246" y1="88" x2="246" y2="132" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="260" y="116" fill="#333" font-size="14">その場で値に置き換わる</text>
+  <text x="24" y="128" fill="#555" font-size="14">表示</text>
+  <path d="M30 138H430q10 0 10 10V159.0L490 162L440 177.0V188q0 10 -10 10H30q-10 0 -10 -10V148q0 -10 10 -10z" fill="#fffdf0" stroke="#8a7a3a" stroke-width="2"/>
+  <text x="188" y="174" fill="#222" font-size="17">私は</text>
+  <rect x="224" y="153" width="60" height="30" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="1.5"/>
+  <text x="254" y="174" fill="#7a1f1f" font-size="17" text-anchor="middle">Emily</text>
+  <text x="290" y="174" fill="#222" font-size="17">です。</text>
+  <path d="M516.6 208Q522.0 152.2 540 152.2Q558.0 152.2 563.4 208z" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <circle cx="540" cy="137.8" r="18.0" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+</svg>

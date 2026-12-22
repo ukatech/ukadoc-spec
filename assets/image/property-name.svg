@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 322" width="640" height="322" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>プロパティ名は「どれの」を表す前半と「何を」を表す後半を、ドットでつないで書く</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="320" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <text x="150" y="34" fill="#1f3a66" font-size="16" text-anchor="middle" font-weight="bold">対象（どれの）</text>
+  <text x="363" y="34" fill="#7a1f1f" font-size="16" text-anchor="middle" font-weight="bold">プロパティ名（何を）</text>
+  <text x="542" y="34" fill="#333" font-size="16" text-anchor="middle" font-weight="bold">読める値</text>
+  <rect x="20" y="52" width="260" height="42" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="150.0" y="78.8" fill="#1f3a66" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost</text>
+  <text x="292" y="80" fill="#222" font-size="24" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="304" y="52" width="120" height="42" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="364.0" y="78.8" fill="#7a1f1f" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">name</text>
+  <line x1="434" y1="73" x2="464" y2="73" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="474" y="69" fill="#1f3a66" font-size="14">現在のゴーストの</text>
+  <text x="474" y="89" fill="#7a1f1f" font-size="14">名前</text>
+  <rect x="20" y="112" width="260" height="42" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="150.0" y="138.8" fill="#1f3a66" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost</text>
+  <text x="292" y="140" fill="#222" font-size="24" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="304" y="112" width="120" height="42" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="364.0" y="138.8" fill="#7a1f1f" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">keroname</text>
+  <line x1="434" y1="133" x2="464" y2="133" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="474" y="129" fill="#1f3a66" font-size="14">現在のゴーストの</text>
+  <text x="474" y="149" fill="#7a1f1f" font-size="14">相方側の名前</text>
+  <rect x="20" y="172" width="260" height="42" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="150.0" y="198.8" fill="#1f3a66" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">ghostlist(Emily/Phase4.5)</text>
+  <text x="292" y="200" fill="#222" font-size="24" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="304" y="172" width="120" height="42" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="364.0" y="198.8" fill="#7a1f1f" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">name</text>
+  <line x1="434" y1="193" x2="464" y2="193" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="474" y="189" fill="#1f3a66" font-size="14">Emily/Phase4.5の</text>
+  <text x="474" y="209" fill="#7a1f1f" font-size="14">名前</text>
+  <rect x="20" y="232" width="260" height="42" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="150.0" y="258.8" fill="#1f3a66" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">currentghost.balloon</text>
+  <text x="292" y="260" fill="#222" font-size="24" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">.</text>
+  <rect x="304" y="232" width="120" height="42" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="364.0" y="258.8" fill="#7a1f1f" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">name</text>
+  <line x1="434" y1="253" x2="464" y2="253" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="474" y="249" fill="#1f3a66" font-size="14">現在のバルーンの</text>
+  <text x="474" y="269" fill="#7a1f1f" font-size="14">名前</text>
+  <text x="320" y="306" fill="#333" font-size="14" text-anchor="middle">前半と後半は、別々に差し替えられる</text>
+</svg>
