@@ -7,7 +7,7 @@
 優先順位はSHIORIリソース＞シェル側のdescript.txt(これ)＞ゴースト側のdescript.txt。<br />
 同じdescript.txtに[sakura.defaultleft](sakura.defaultleft.md)も書かれている場合は、こちら(defaultx)が優先される。
 
-ゴースト側のdescript.txtにも書ける。シェル側に書かれていればシェル側が優先され、書かれていなければゴースト側の値が使われる。
+[ゴースト側のdescript.txtにも書ける](caption_override.md)。両方に書いたときは、シェル側が優先される。
 
 **既定値:** 値なし(本体側はプライマリモニタの作業領域の右下に置かれる)
 

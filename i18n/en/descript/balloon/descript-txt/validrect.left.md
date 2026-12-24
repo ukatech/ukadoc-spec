@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-Left position of the text drawing area.
+The left position of the text drawing area.
 
-**既定値:** unknown
+**既定値:** 0 (15 for vertical text if none of the 4 validrect entries are specified)
 
 **対応:** Materia / SSP / CROW

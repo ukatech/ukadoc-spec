@@ -6,6 +6,6 @@
 横書き（[vertical](vertical.md)が0）のときのみ使用される。<br />
 未指定の場合はvalidrect.rightまで書けるものとして扱う。
 
-**既定値:** validrect.right
+**既定値:** [validrect.right](validrect.right.md)
 
 **対応:** Materia / SSP / CROW

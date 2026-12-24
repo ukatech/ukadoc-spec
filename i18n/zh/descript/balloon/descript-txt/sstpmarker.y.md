@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-SSTP 标记的 Y 坐标。
+SSTP标记的Y坐标。
 
-**既定値:** 不明
+**既定値:** -15（竖排时为20）
 
 **対応:** Materia / SSP / CROW

@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-The Y coordinate of the counter number, measured from the bottom. Same as [number.y](number.y.md); this is an alias for explicitly specifying that, in vertical writing, the bottom edge is the reference point.
+Y-coordinate of the counter number, relative to the bottom edge. This is the same as [number.y](number.y.md), with an alternative name for explicitly indicating that the bottom edge is the reference in vertical writing.
 
-**既定値:** Unknown
+**既定値:** -30
 
 **対応:** SSP 2.8.83

@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-The shell will no longer appear in the ghost's shell selection menu.
+Hides the shell from the ghost's shell selection menu.
 
-**既定値:** No value
+**既定値:** None (the shell is displayed in the shell selection menu)
 
 **対応:** SSP

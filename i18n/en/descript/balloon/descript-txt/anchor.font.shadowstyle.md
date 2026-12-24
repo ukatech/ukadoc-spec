@@ -1,9 +1,9 @@
-# anchor.font.shadowstyle,Style specification
+# anchor.font.shadowstyle,style
 
 **カテゴリ:** descript.txt
 
-Anchor shadow display style. offset displays the shadow at the lower right; outline adds an outline.
+Anchor shadow display style. offset places the shadow at the bottom right; outline displays an outline.
 
-**既定値:** font.shadowstyle
+**既定値:** The value of [font.shadowstyle](font.shadowstyle.md)
 
 **対応:** SSP 2.5.27

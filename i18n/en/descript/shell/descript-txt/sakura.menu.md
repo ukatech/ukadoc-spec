@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-Display of the shell's baseware-side dressup menu.<br />
+Controls display of the shell's dressup menu for the main character.<br />
 auto displays it automatically; hidden hides it.
 
-**既定値:** No operation (manual setting)
+**既定値:** None (display follows the [sakura.menuitem\*](sakura.menuitem-star.md) and [sakura.menuitemex\*](sakura.menuitemex-star.md) settings)
 
 **対応:** SSP

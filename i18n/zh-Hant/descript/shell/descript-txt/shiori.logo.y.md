@@ -1,12 +1,12 @@
-# shiori.logo.y,Y 座標
+# shiori.logo.y,Y座標
 
 **カテゴリ:** descript.txt
 
-顯示用作 AI 圖表背景的影像檔案的 Y 座標。<br />
-另請參閱 shiori.logo.align。
+顯示用於AI圖表背景的圖片檔案的Y座標。<br />
+另請參閱shiori.logo.align。
 
-也可寫在 ghost 側的 descript.txt。若 shell 側有指定，則優先使用 shell 側的值；否則使用 ghost 側的值。
+[也可以寫在ghost的descript.txt中](caption_override.md)。兩邊都寫入時，以shell側為優先。
 
 **既定値:** 0
 
-**対応:** Materia 廢止規格 / SSP
+**対応:** Materia廢止規格 / SSP

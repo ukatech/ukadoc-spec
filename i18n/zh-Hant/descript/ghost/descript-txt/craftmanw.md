@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-該 ghost 的作者名稱。
+該ghost的作者名稱。
 
-**既定値:** 不可省略／SSP 中無值
+**既定値:** 不可省略（SSP中省略時使用[craftman](craftman.md)的值）
 
 **対応:** Materia / SSP / CROW

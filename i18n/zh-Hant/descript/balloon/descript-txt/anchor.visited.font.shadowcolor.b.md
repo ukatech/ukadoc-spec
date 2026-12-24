@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-已造訪錨點的陰影藍色(0～255)
+已訪問錨點的陰影顏色的藍色分量(0～255)
 
-**既定値:** font.shadowcolor
+**既定値:** [font.shadowcolor.b](font.shadowcolor.b.md)的值
 
 **対応:** SSP

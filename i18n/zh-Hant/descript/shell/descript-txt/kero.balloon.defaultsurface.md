@@ -4,8 +4,8 @@
 
 搭檔側 balloon 的預設 surface 編號。
 
-也可寫在 ghost 的 descript.txt 中。若 shell 端有設定，則優先使用 shell 端的設定；否則使用 ghost 端的值。
+[也可寫在 ghost 側的 descript.txt 中](caption_override.md)。兩邊皆有設定時，以 shell 側為優先。
 
-**既定値:** 0
+**既定値:** [balloon.defaultsurface](balloon.defaultsurface.md) 的值，若也未設定則為 0
 
 **対応:** SSP

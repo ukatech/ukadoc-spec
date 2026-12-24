@@ -3,10 +3,10 @@
 ## 概要
 
 shell 的基本配置文件。<br />
-除了 shell 名称和作者信息外，还在此设置 balloon 的显示位置、owner draw 菜单（右键菜单）的图像，以及 dressup 在 owner draw 菜单中的显示方式等。
+除了 shell 名称和作者信息，还在此设置 balloon 的显示位置、owner draw 菜单（右键菜单）的图像，以及 dressup 在 owner draw 菜单中的显示方式等。
 
 !!! note "也可写入 ghost 的 descript.txt 的项目"
-    本页中标注为“也可写入 ghost 侧的 descript.txt”的项目，也可以用相同格式写入 [ghost 的 `descript.txt`](../../ghost/descript-txt/index.md)。写在 ghost 侧的项目将成为所有 shell 共用的默认值；如果 shell 的 `descript.txt` 中有相同项目，则优先使用 shell 侧的值（覆盖默认值）。
+    本页中标注为“也可写入 ghost 的 descript.txt”的项目，也可以相同格式写入 [ghost 的 `descript.txt`](../../ghost/descript-txt/index.md)。写在 ghost 侧的项目将成为所有 shell 的共同默认值；如果 shell 的 `descript.txt` 中有相同项目，则以 shell 侧为准（覆盖默认值）。详细机制和例外情况参见 [shell 覆盖](caption_override.md)。
 
 ## 記述例 与基本写法
 
@@ -57,9 +57,9 @@ kero.menuitem3,2
 
 type、name 为必填项。
 
-在 SSP 中，为 shell 设置 homeurl 后，也可以从资源管理器等进行 network update。
+在 SSP 中，为 shell 设置 homeurl 后，也可从资源管理器等处进行 network update。
 
-关于 dressup 设置的各个项目，请参阅后文各节。<br />
-其基本机制是：需要为 [surfaces.txt](../../shell-surfaces/index.md) 中定义的、时机为 bind 的 animationID 指定 dressup 名称和 dressup 类别名（sakura(kero).bindgroup\*.name,～），并指定其在 owner draw 菜单中的排列位置（sakura(kero).menuitem\*,～）。
+dressup 设置的各项目参见后文相应章节。<br />
+其基本机制是：为 [surfaces.txt](../../shell-surfaces/index.md) 中定义的 timing 为 bind 的 animationID 指定 dressup 名称和 dressup 类别名称（sakura(kero).bindgroup\*.name,～），并指定其在 owner draw 菜单中的位置（sakura(kero).menuitem\*,～）。
 
-另外，以 \\ 或 % 开头的字符串会被视为 Sakura Script 或环境变量的标签，因安全风险而被丢弃。若要将它们作为普通字符使用，需要分别转义为 \\\\ 或 \\% 等。
+以 \\ 或 % 开头的字符串会被视为 Sakura Script 或环境变量的标签，出于安全风险考虑会被丢弃。如果只是想将它们作为普通字符使用，需要写成 \\\\ 或 \\% 等形式进行转义。

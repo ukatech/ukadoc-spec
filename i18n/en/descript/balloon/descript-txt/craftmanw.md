@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-Author name of the balloon.
+The author of the balloon.
 
-**既定値:** No value
+**既定値:** The value of [craftman](craftman.md)
 
 **対応:** Materia / SSP / CROW

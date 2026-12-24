@@ -2,14 +2,14 @@
 
 **カテゴリ:** descript.txt
 
-用作 AI 圖表背景的影像檔案名稱。<br />
-顯示多個圖表時，會讀取副檔名前加上數字的檔案。<br />
-例如：指定 aigraph.png 時，讀取 aigraph0.png、aigraph1.png…<br />
-影像大小為 288x288px 時會填滿圖表繪製區域。<br />
-深色模式時，會使用檔名後方再加上 \_dark 的檔案。以上述例子來說即為 aigraph0_dark.png。若不存在，則固定顯示淺色模式。
+用於AI圖表背景的圖片檔案名稱。<br />
+顯示多個圖表時，會讀取在副檔名前加上數字的檔案。<br />
+例如：指定aigraph.png時，會讀取aigraph0.png、aigraph1.png…<br />
+圖片大小為288x288px時，會填滿圖表繪製區域。<br />
+深色模式時會使用名稱後面加上\_dark的檔案。以上述範例而言，就是aigraph0_dark.png。若沒有該檔案，則固定以淺色模式顯示。
 
-也可寫在 ghost 側的 descript.txt。若 shell 側有指定，則優先使用 shell 側的值；否則使用 ghost 側的值。
+[也可以寫在ghost的descript.txt中](caption_override.md)。兩邊都寫入時，以shell側為優先。
 
-**既定値:** ai.png（ai0.png、ai1.png…/ai0_dark.png、ai1_dark.png…），若不存在則使用 baseware 標準背景
+**既定値:** ai.png（數字與\_dark的加法同上）。若沒有，則使用baseware標準圖片
 
-**対応:** Materia 廢止規格 / SSP 多個指定自 2.4.26 起支援，深色模式自 2.8.56 起支援
+**対応:** Materia廢止規格 / SSP 多個圖表指定自2.4.26起 深色模式自2.8.56起

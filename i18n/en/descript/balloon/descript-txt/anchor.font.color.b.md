@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-Blue component (0–255) of the anchor font color
+Blue component of the anchor font color (0～255).
 
-**既定値:** 0
+**既定値:** The value of [font.color.b](font.color.b.md)
 
 **対応:** Materia / SSP / CROW

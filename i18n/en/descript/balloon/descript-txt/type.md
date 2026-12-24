@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-File set type. For a balloon, use balloon.
+The type of the file set. For a balloon, this is balloon.
 
-**既定値:** required | balloon( on SSP)
+**既定値:** Required
 
 **対応:** Materia / SSP / CROW

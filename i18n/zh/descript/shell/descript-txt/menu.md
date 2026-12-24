@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-该shell将不再显示在ghost的shell切换菜单中。
+不在 ghost 的 shell 切换菜单中显示该 shell。
 
-**既定値:** 无值
+**既定値:** 无（在 shell 切换菜单中显示）
 
 **対応:** SSP

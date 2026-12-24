@@ -6,7 +6,7 @@
 ゴースト側指定より優先度が高く、シェル側個別指定（[sakura.seriko.alignmenttodesktop](sakura.seriko.alignmenttodesktop.md)など）より優先度が低い。<br />
 ※ゴースト側全体指定＜ゴースト側スコープ個別指定＜これ＜シェル側スコープ個別指定
 
-ゴースト側のdescript.txtにも書ける。シェル側に書かれていればシェル側が優先され、書かれていなければゴースト側の値が使われる。
+[ゴースト側のdescript.txtにも書ける](caption_override.md)。両方に書いたときは、シェル側が優先される。
 
 **既定値:** bottom
 

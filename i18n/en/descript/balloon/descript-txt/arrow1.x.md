@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-X coordinate of the lower scroll-marker arrow.
+X coordinate of the scroll marker's down arrow.
 
-**既定値:** Unknown
+**既定値:** -20 (15 for vertical text)
 
 **対応:** Materia / SSP / CROW

@@ -25,7 +25,7 @@
 - [shiori.version,バージョン](shiori.version.md)
 - [shiori.cache,数値](shiori.cache.md)
 - [shiori.encoding,文字コード](shiori.encoding.md)
-- [shiori.forceencoding,文字コード](shiori.forceencoding.md)
+- [shiori.forceencoding,0/1](shiori.forceencoding.md)
 - [shiori.escape_unknown,0/1](shiori.escape_unknown.md)
 - [icon,ファイル名](icon.md)
 - [icon.minimize,ファイル名](icon.minimize.md)

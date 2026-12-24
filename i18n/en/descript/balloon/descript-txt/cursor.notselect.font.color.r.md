@@ -1,10 +1,10 @@
-# cursor.notselect.font.color.r,numeric value
+# cursor.notselect.font.color.r,number
 
 **カテゴリ:** descript.txt
 
-Font color red for unselected choices (0–255)<br />
-Used when no raster operation command is available.
+Red component of the font color of an unselected choice (0–255).<br />
+Used when there is no raster operation command.
 
-**既定値:** 0
+**既定値:** The value of [font.color.r](font.color.r.md)
 
 **対応:** SSP

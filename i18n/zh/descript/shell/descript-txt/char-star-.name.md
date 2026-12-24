@@ -4,8 +4,8 @@
 
 `\p[*]`的名称。
 
-也可写在 ghost 侧的 descript.txt 中。如果 shell 侧有设置，则优先使用 shell 侧的值；否则使用 ghost 侧的值。但当 ghost 侧的[name.allowoverride](../../ghost/descript-txt/name.allowoverride.md)为0时，不使用 shell 侧的设置。
+[也可以写在 ghost 侧的 descript.txt 中](caption_override.md)。两侧都指定时，shell 侧优先。但如果 ghost 侧的[name.allowoverride](../../ghost/descript-txt/name.allowoverride.md)为0，则不使用 shell 侧的指定。
 
-**既定値:** 可省略。　※用于设置窗口标题
+**既定値:** 无（名称为空，窗口标题形如`-(2)`，括号中为 scope 编号）
 
 **対応:** SSP 2.6.66

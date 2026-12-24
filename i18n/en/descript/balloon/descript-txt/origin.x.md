@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-The X coordinate of the text start position.<br />
-In vertical writing ([vertical](vertical.md) is 1), this indicates the *right edge* of the first column.<br />
-This is usually left unspecified, allowing validrect to define it.
+X-coordinate of the text starting position.<br />
+In vertical writing ([vertical](vertical.md) is 1), it indicates the *right edge* of the first column.<br />
+This is usually left unspecified, relying on the validrect definition instead.
 
-**既定値:** Horizontal writing=validrect.left Vertical writing=validrect.right
+**既定値:** 14 (-14 in vertical writing). If that position is outside the [validrect](validrect.left.md) area, it is moved to the edge of the area. If only origin.y is specified in horizontal writing, [validrect.left](validrect.left.md)
 
 **対応:** Materia / SSP / CROW

@@ -1,9 +1,9 @@
-# anchor.notselect.pen.color.b,Numeric
+# anchor.notselect.pen.color.b,numeric value
 
 **カテゴリ:** descript.txt
 
-Color of the rectangular border and underline of an unselected anchor, blue (0–255)
+Blue component of the rectangle border and underline color for unselected anchors (0～255).
 
-**既定値:** anchor.notselect.font.color.b
+**既定値:** The value of [anchor.pen.color.b](anchor.pen.color.b.md), or the value of [anchor.notselect.font.color.b](anchor.notselect.font.color.b.md) if unavailable.
 
 **対応:** SSP

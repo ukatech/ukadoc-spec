@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-The shell's author name.
+The name of the shell's author.
 
-**既定値:** No value
+**既定値:** The value of [craftman](craftman.md)
 
 **対応:** Materia / SSP / CROW

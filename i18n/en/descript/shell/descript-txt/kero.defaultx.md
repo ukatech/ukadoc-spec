@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-The X coordinate of the default position of kero (`\1`). See also [sakura.defaultx](sakura.defaultx.md). \[2.9.13\]
+The X coordinate of the partner's (`\1`) default position. Same as [sakura.defaultx](sakura.defaultx.md). \[2.9.13\]
 
-This can also be specified in the ghost's descript.txt. If specified in the shell, the shell's value takes precedence; otherwise, the ghost's value is used.
+[This can also be written in the ghost's descript.txt](caption_override.md). If specified in both, the shell's value takes precedence.
 
-**既定値:** No value (placed to the left of sakura)
+**既定値:** No value (placed immediately to the left of the main character)
 
 **対応:** SSP

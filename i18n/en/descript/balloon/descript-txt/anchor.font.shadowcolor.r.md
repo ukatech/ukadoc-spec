@@ -1,9 +1,9 @@
-# anchor.font.shadowcolor.r,Numeric
+# anchor.font.shadowcolor.r,numeric value
 
 **カテゴリ:** descript.txt
 
-Anchor shadow color, red (0–255)
+Red component of the anchor shadow color (0～255).
 
-**既定値:** font.shadowcolor
+**既定値:** The value of [font.shadowcolor.r](font.shadowcolor.r.md)
 
 **対応:** SSP

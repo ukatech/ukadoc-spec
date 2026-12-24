@@ -1,9 +1,9 @@
-# anchor.pen.color.r,Numeric
+# anchor.pen.color.r,number
 
 **カテゴリ:** descript.txt
 
-Color of the rectangular border and underline of a selected anchor, red (0–255)
+Red component of the selected anchor's rectangular border and underline color (0–255).
 
-**既定値:** anchor.font.color.r
+**既定値:** The value of [anchor.font.color.r](anchor.font.color.r.md), or [cursor.pen.color.r](cursor.pen.color.r.md) if that is not set.
 
 **対応:** SSP

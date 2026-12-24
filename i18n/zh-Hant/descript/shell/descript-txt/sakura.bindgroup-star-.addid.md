@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-設定 dressup 同時執行。動畫 ID 為 \* 的 dressup 啟用（顯示）時，也會同時啟用以 addid 指定的 dressup。可用逗號分隔指定多個項目。<br />
-同時執行中的 dressup，會在原始 dressup 停用時一併停用。若同一個 dressup 被多個 dressup 以 addid 指定為同時執行，則須等所有原始 dressup 都停用後，該 dressup 才會停用。（本體端）
+dressup 的同時執行設定。動畫 ID 為 \* 的 dressup 啟用（顯示）時，也會同時啟用以 addid 指定的 dressup。可用逗號分隔指定多個。<br />
+同時執行中的 dressup 會在原本的 dressup 停用時停用。如果多個 dressup 的 addid 都指定同時執行同一個 dressup，則必須等到所有原本的 dressup 都停用，該同時執行的 dressup 才會停用。（本體側）
 
-**既定値:** 無作用
+**既定値:** 無（沒有同時啟用的 dressup）
 
 **対応:** SSP

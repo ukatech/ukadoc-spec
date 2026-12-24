@@ -1,10 +1,10 @@
-# kero.seriko.defaultsurface,value
+# kero.seriko.defaultsurface,Number
 
 **カテゴリ:** descript.txt
 
-The default surface number for the kero-side ghost.
+The default surface number for the ghost's companion.
 
-This can also be specified in the ghost's descript.txt. If specified in the shell, the shell's value takes precedence; otherwise, the ghost's value is used.
+[This can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's value takes precedence.
 
 **既定値:** 10
 

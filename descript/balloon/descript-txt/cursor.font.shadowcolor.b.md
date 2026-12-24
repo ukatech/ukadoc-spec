@@ -5,6 +5,6 @@
 選択肢マーカーの影色青(0～255)<br />
 ラスタオペレーションコマンドが無い場合使用。
 
-**既定値:** font.shadowcolor
+**既定値:** [font.shadowcolor.b](font.shadowcolor.b.md)の値
 
 **対応:** SSP

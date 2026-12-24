@@ -1,10 +1,10 @@
-# cursor.font.color.b,numeric
+# cursor.font.color.b,number
 
 **カテゴリ:** descript.txt
 
-Blue component (0–255) of the choice marker font color<br />
-Used when no raster operation command is specified.
+Blue component of the choice marker font color (0–255).<br />
+Used when there is no raster operation command.
 
-**既定値:** 0
+**既定値:** The value of [font.color.b](font.color.b.md)
 
 **対応:** Materia / SSP / CROW

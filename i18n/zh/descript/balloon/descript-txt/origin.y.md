@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-文本起始位置的 Y 坐标。<br />
-竖排（[vertical](vertical.md)为1）时表示字符移动的起始位置。<br />
-通常不指定，而是交由 validrect 的定义处理。
+文本起始位置的Y坐标。<br />
+竖排（[vertical](vertical.md)为1）时为文字排列的起始位置。<br />
+通常不指定，而是交由validrect定义。
 
-**既定値:** validrect.top
+**既定値:** 14。如果该位置在[validrect](validrect.top.md)范围之外，则移至范围边缘。横排时仅指定origin.x的情况下，使用[validrect.top](validrect.top.md)
 
 **対応:** Materia / SSP / CROW

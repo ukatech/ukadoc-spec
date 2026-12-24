@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-第 \* 位角色（`\p[*]`）預設位置的 X 座標。與 [sakura.defaultleft](sakura.defaultleft.md) 相同。
+第 \* 個角色（`\p[*]`）預設位置的 X 座標。與 [sakura.defaultleft](sakura.defaultleft.md) 相同。
 
-也可以寫在 ghost 端的 descript.txt 中。若 shell 端有設定則以 shell 端為優先，否則使用 ghost 端的值。
+[也可以寫在 ghost 端的 descript.txt 中](caption_override.md)。兩者皆有設定時，優先使用 shell 端的設定。
 
-**既定値:** 無值（置於前一位角色的左側）
+**既定値:** 無值（放置於前一個角色的左側）
 
 **対応:** SSP

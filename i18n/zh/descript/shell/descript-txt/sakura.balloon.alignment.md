@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-本体侧对话气泡的[※位置信息](note-1.md#バルーンの位置情報)。
+本体侧对话框的[※位置信息](note-1.md#バルーンの位置情報)。
 
-也可以写在 ghost 的 descript.txt 中。如果 shell 侧有设置，则优先使用 shell 侧的值；否则使用 ghost 侧的值。
+[也可以写在 ghost 侧的 descript.txt 中](caption_override.md)。两边都写入时，shell 侧优先。
 
-**既定値:** 无值
+**既定値:** none
 
 **対応:** Materia / SSP / CROW

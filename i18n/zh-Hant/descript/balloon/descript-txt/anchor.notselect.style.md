@@ -8,6 +8,6 @@ underline 顯示底線。<br />
 square+underline 顯示矩形和底線。<br />
 none 不顯示矩形或底線。
 
-**既定値:** 未知
+**既定値:** none
 
 **対応:** SSP

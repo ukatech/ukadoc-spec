@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-指定 1 或 true 時，對於具有透明度的影像（含 alpha 通道的 PNG）以及有 .pna 的影像，參照其 alpha 通道作為透明度。若 alpha 通道和 .pna 均不存在，則採用以影像左上角顏色為鍵色的傳統行為。<br />
-指定 full 時，除了上述行為，也將所有沒有 alpha 通道的影像視為不透明（不以左上角的鍵色處理透明度）。
+指定 1 或 true 時，對具有透明度的圖片（附帶 Alpha 通道的 PNG）以及具有 .pna 的圖片，參照 Alpha 通道作為透明度使用。若 Alpha 通道與 .pna 皆不存在，則採用以圖片左上角顏色為鍵色的既有行為。<br />
+指定 full 時，除上述行為外，也將所有沒有 Alpha 通道的圖片視為不透明（不使用左上角的鍵色作為透明色）。
 
-也可寫在 ghost 側的 descript.txt。若 shell 側有指定，則優先使用 shell 側的值；否則使用 ghost 側的值。
+[也可寫在 ghost 側的 descript.txt](caption_override.md)。兩邊皆有設定時，以 shell 側為優先。
 
 **既定値:** 0
 

@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-Display style of the choice marker shadow. offset places it at the lower right; outline adds an outline.<br />
-Used when no raster operation command is specified.
+The choice marker shadow style. offset places the shadow at the bottom right; outline draws an outline.<br />
+Used when there is no raster operation command.
 
-**既定値:** font.shadowstyle
+**既定値:** The value of [font.shadowstyle](font.shadowstyle.md)
 
 **対応:** SSP 2.5.27

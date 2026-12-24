@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-The X coordinate of the counter number. Same as [number.xr](number.xr.md); this is an alias for specifying the position from the left.<br />
-In horizontal writing ([vertical](vertical.md) is 0), this indicates the right edge of the number (that is, the edge toward which the number extends). In vertical writing, it indicates the position of the column containing the number; [number.yb](number.yb.md) determines the edge toward which the number extends.
+X-coordinate of the counter number. This is the same as [number.xr](number.xr.md), with an alternative name for specifying it relative to the left edge.<br />
+In horizontal writing ([vertical](vertical.md) is 0), it indicates the right edge of the number, toward which the number extends. In vertical writing, it indicates the position of the column containing the number, while [number.yb](number.yb.md) determines the edge toward which the number extends.
 
-**既定値:** Unknown
+**既定値:** -30 (30 in vertical writing)
 
 **対応:** SSP 2.8.83

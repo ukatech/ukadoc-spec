@@ -1,9 +1,9 @@
-# cursor.pen.color.b,numeric value
+# cursor.pen.color.b,number
 
 **カテゴリ:** descript.txt
 
-Color blue for the rectangular border and underline of the choice marker (0–255)
+Blue component of the rectangular border and underline color for choice markers (0–255).
 
-**既定値:** cursor.font.color.b
+**既定値:** Value of [cursor.font.color.b](cursor.font.color.b.md), or the value of [cursor.brush.color.b](cursor.brush.color.b.md) if that is also absent
 
 **対応:** Materia / SSP / CROW

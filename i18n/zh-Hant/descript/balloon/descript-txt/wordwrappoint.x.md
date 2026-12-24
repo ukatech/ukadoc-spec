@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-自動換行時的 X 座標。<br />
-僅用於橫書（[vertical](vertical.md)為0）時。<br />
-未指定時，會視為可以寫到 validrect.right。
+自動換行的X座標。<br />
+僅在橫排（[vertical](vertical.md)為0）時使用。<br />
+未指定時，視為可寫入至validrect.right。
 
-**既定値:** validrect.right
+**既定値:** [validrect.right](validrect.right.md)
 
 **対応:** Materia / SSP / CROW

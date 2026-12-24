@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-Display the dressup menu for the shell's third character and beyond.<br />
-Set to auto to display automatically, or hidden to hide it.
+Controls the display of the shell's dressup menu for the third and subsequent characters.<br />
+auto displays it automatically; hidden hides it.
 
-**既定値:** No action (manual setting)
+**既定値:** None (displayed according to the [char\*.menuitem\*](char-star-.menuitem-star.md) and [char\*.menuitemex\*](char-star-.menuitemex-star.md) settings)
 
 **対応:** SSP

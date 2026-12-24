@@ -2,7 +2,7 @@
 
 **カテゴリ:** descript.txt
 
-設為 0 時不接受未指定 ghost 的 SSTP。預設值為 1。
+設為 0 時不接受未指定 ghost 的 SSTP。
 
 **既定値:** 1
 

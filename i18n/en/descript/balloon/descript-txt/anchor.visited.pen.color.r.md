@@ -1,9 +1,9 @@
-# anchor.visited.pen.color.r,numeric
+# anchor.visited.pen.color.r,number
 
 **カテゴリ:** descript.txt
 
-Red color of the rectangular frame and underline of the visited anchor's choice marker (0–255)
+Red component of the visited anchor's choice marker border and underline color (0–255).
 
-**既定値:** anchor.visited.font.color.r
+**既定値:** The value of [anchor.visited.font.color.r](anchor.visited.font.color.r.md).
 
 **対応:** SSP

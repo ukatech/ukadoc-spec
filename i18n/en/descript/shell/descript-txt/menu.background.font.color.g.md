@@ -1,10 +1,10 @@
-# menu.background.font.color.g,value
+# menu.background.font.color.g,Number
 
 **カテゴリ:** descript.txt
 
-The green component of the background text color (0–255).
+Green component of the background text color (0–255).
 
-This can also be specified in the ghost's descript.txt. If specified in the shell, the shell's value takes precedence; otherwise, the ghost's value is used.
+[This can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's value takes precedence.
 
 **既定値:** The menu text color configured in the OS
 

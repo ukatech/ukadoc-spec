@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-X coordinate at which automatic line wrapping occurs.<br />
-Used only for horizontal writing ([vertical](vertical.md) is 0).<br />
-If unspecified, text is treated as writable up to validrect.right.
+The X coordinate at which text automatically wraps.<br />
+Used only for horizontal text ([vertical](vertical.md) is 0).<br />
+If omitted, text is allowed up to validrect.right.
 
-**既定値:** validrect.right
+**既定値:** [validrect.right](validrect.right.md)
 
 **対応:** Materia / SSP / CROW

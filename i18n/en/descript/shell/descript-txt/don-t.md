@@ -6,7 +6,7 @@ Set to 1 to stop sending OnMouseMove.
 
 `disable.onmousemove` can also be used as an alias (SSP only).
 
-This can also be specified in the ghost's descript.txt. If specified in the shell, the shell value takes precedence; otherwise, the ghost value is used.
+[It can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's setting takes precedence.
 
 **既定値:** 0
 

@@ -1,9 +1,9 @@
-# cursor.pen.color.g,numeric value
+# cursor.pen.color.g,number
 
 **カテゴリ:** descript.txt
 
-Color green for the rectangular border and underline of the choice marker (0–255)
+Green component of the rectangular border and underline color for choice markers (0–255).
 
-**既定値:** cursor.font.color.g
+**既定値:** Value of [cursor.font.color.g](cursor.font.color.g.md), or the value of [cursor.brush.color.g](cursor.brush.color.g.md) if that is also absent
 
 **対応:** Materia / SSP / CROW

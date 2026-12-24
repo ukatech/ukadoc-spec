@@ -1,9 +1,9 @@
-# craftmanw,Author name
+# craftmanw,author name
 
 **カテゴリ:** descript.txt
 
-Author name of the ghost.
+The name of the ghost's author.
 
-**既定値:** Required/No value in SSP
+**既定値:** Required (in SSP, the value of [craftman](craftman.md) if omitted)
 
 **対応:** Materia / SSP / CROW

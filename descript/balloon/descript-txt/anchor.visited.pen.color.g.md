@@ -4,6 +4,6 @@
 
 訪問済みアンカーの選択肢マーカの矩形枠および下線の色緑(0～255)
 
-**既定値:** anchor.visited.font.color.g
+**既定値:** [anchor.visited.font.color.g](anchor.visited.font.color.g.md)の値
 
 **対応:** SSP

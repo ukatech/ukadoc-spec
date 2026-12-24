@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-禁止用户移动搭档侧的 balloon。设为1（或true）时禁止。
+禁止用户移动搭档侧的气泡。设为 1（或 true）时禁止。
 
-也可写在 ghost 的 descript.txt 中。如果 shell 侧有设置，则优先使用 shell 侧的值；否则使用 ghost 侧的值。
+[也可写入 ghost 的 descript.txt](caption_override.md)。两处都写入时，以 shell 侧为准。
 
-**既定値:** [balloon.dontmove](balloon.dontmove.md)的设置
+**既定値:** 0（但如果 [balloon.dontmove](balloon.dontmove.md) 为 true，则无论此项为何值都禁止移动）
 
 **対応:** SSP 2.4.96

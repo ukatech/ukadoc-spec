@@ -1,9 +1,9 @@
-# cursor.brush.color.g,numeric
+# cursor.brush.color.g,number
 
 **カテゴリ:** descript.txt
 
-Green component (0–255) of the color inside the choice marker rectangle
+Green component of the color inside the choice marker rectangle (0–255).
 
-**既定値:** 0
+**既定値:** 127
 
 **対応:** Materia / SSP / CROW

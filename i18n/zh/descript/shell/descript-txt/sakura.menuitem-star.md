@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-在dressup菜单的\*位置显示动画ID对应的dressup。\*是从0开始的连续编号。（本体侧）<br />
-如果指定「-」而非ID，则在该位置显示分隔线。
+在 dressup 菜单中 \* 指定的位置显示该动画 ID 对应的 dressup。\* 是从 0 开始的连续编号。（主体侧）<br />
+指定「-」代替 ID 时，在该位置显示分隔线。
 
-**既定値:** 无操作
+**既定値:** 无（在 SSP 中，如果此项和 [sakura.menuitemex\*](sakura.menuitemex-star.md) 均未指定，则显示所有 dressup）
 
 **対応:** Materia / SSP

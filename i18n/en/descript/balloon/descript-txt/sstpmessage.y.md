@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-Y coordinate where the SSTP message display starts.
+The Y coordinate of the starting position for displaying SSTP messages.
 
-**既定値:** unknown
+**既定値:** -15 (40 for vertical text)
 
 **対応:** Materia / SSP / CROW

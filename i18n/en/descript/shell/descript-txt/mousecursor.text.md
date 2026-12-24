@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-The cursor (I-BEAM) used for the ghost's input boxes.
+Cursor used for the ghost's input box (I-BEAM).
 
-This can also be specified in the ghost's descript.txt. If specified in the shell, the shell's value takes precedence; otherwise, the ghost's value is used.
+[Can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's value takes precedence.
 
-**既定値:** The cursor configured in the OS (I-beam) (system:text)
+**既定値:** OS-configured cursor (I-beam) (system:text)
 
 **対応:** SSP 2.5.41

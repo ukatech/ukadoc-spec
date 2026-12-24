@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-强制开启搭档侧 balloon 缩放比例与 ghost 的联动（仅true有效）。
+强制开启搭档侧 balloon 缩放比例与 ghost 的联动（仅 true 有效）。
 
-也可写在 ghost 的 descript.txt 中。如果 shell 侧有设置，则优先使用 shell 侧的值；否则使用 ghost 侧的值。
+[也可写入 ghost 的 descript.txt](caption_override.md)。两处都写入时，以 shell 侧为准。
 
-**既定値:** [balloon.syncscale](balloon.syncscale.md)的设置
+**既定値:** false（但如果 [balloon.syncscale](balloon.syncscale.md) 为 true，则无论此项为何值都会联动）
 
 **対応:** SSP 2.7 RC1

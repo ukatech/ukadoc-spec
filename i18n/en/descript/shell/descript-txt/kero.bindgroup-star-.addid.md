@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-Configures dressups to run concurrently. When the dressup for animation ID \* becomes active (visible), the dressup specified by addid also becomes active. Multiple values can be specified, separated by commas.<br />
-A concurrently activated dressup becomes inactive when the dressup that activated it becomes inactive. If the same dressup is specified for concurrent activation by multiple dressups, it remains active until all of those dressups become inactive. (Partner side)
+Sets dressup items to activate together. When the dressup item with animation ID \* is enabled (displayed), the dressup items specified by addid are also enabled. Multiple items can be specified, separated by commas.<br />
+Dressup items activated together are disabled when the original dressup item is disabled. If the same dressup item is specified as an addid for multiple dressup items, it remains enabled until all the original dressup items are disabled. (Partner side)
 
-**既定値:** No action
+**既定値:** None (no dressup items are enabled together)
 
 **対応:** SSP

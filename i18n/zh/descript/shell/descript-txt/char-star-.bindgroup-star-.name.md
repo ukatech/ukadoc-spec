@@ -2,11 +2,11 @@
 
 **カテゴリ:** descript.txt
 
-为动画 ID 为 \* 的部件定义类别名和部件名。（第 3 人及之后）<br />
-动画 ID 是 surfaces.txt 中动画定义“animation\*.interval,bind”的 \* 所对应的数字。<br />
-要在 owner draw 菜单的 dressup 中显示，必须设置此项。<br />
-使用 Sakura Script 的[`\![bind,类别名,部件名,数值]`](../../../list/sakura-script/surface/bang-bind.md)进行操作时也必须设置此项。（仅 SSP）
+为动画ID为\*的部件定义类别名和部件名。（第3个及之后的角色）<br />
+动画ID是在surfaces.txt的动画定义“animation\*.interval,bind”中与\*对应的数字。<br />
+要在 owner draw 菜单中显示 dressup，必须指定此项。<br />
+通过 Sakura Script 的[`\![bind,カテゴリ名,パーツ名,数値]`](../../../list/sakura-script/surface/bang-bind.md)操作时也必须指定此项。（仅SSP）
 
-**既定値:** 无行为
+**既定値:** 无（没有名称的 dressup 无法使用）
 
 **対応:** SSP

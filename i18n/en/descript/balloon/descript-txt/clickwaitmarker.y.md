@@ -4,6 +4,6 @@
 
 Y coordinate of the click-wait marker.
 
-**既定値:** Same as arrow1
+**既定値:** The value of [arrow1.y](arrow1.y.md).
 
 **対応:** SSP 2.5.54

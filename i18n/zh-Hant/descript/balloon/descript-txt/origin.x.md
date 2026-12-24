@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-文字起始位置的 X 座標。<br />
-直書（[vertical](vertical.md)為1）時指第一欄的*右端*。<br />
-通常不指定，而是交由validrect的定義處理。
+文字起始位置的X座標。<br />
+直排（[vertical](vertical.md)為1）時指向第1欄的*右端*。<br />
+通常不指定，而交由validrect的定義決定。
 
-**既定値:** 橫書=validrect.left 直書=validrect.right
+**既定値:** 14（直排時為-14）。若該位置在[validrect](validrect.left.md)範圍之外，則移至範圍邊緣。橫排時若只寫了origin.y，則為[validrect.left](validrect.left.md)
 
 **対応:** Materia / SSP / CROW

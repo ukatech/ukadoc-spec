@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-未选中选项的矩形框及下划线颜色红色(0～255)
+未选中选项的矩形边框和下划线颜色的红色分量（0～255）
 
-**既定値:** cursor.notselect.font.color.r
+**既定値:** [font.color.r](font.color.r.md)的值
 
 **対応:** SSP

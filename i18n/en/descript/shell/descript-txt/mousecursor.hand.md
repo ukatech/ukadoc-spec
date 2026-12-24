@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-The cursor (open hand) indicating a grabbable part of the ghost. It is normally used automatically over a Bust hitbox.
+Cursor indicating a grabbable part of the ghost (an open hand). Normally used automatically over a Bust hitbox.
 
-This can also be specified in the ghost's descript.txt. If specified in the shell, the shell's value takes precedence; otherwise, the ghost's value is used.
+[Can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's value takes precedence.
 
 **既定値:** Hand-shaped cursor (system:hand)
 

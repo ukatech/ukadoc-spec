@@ -1,9 +1,9 @@
-# type,类型
+# type,种类
 
 **カテゴリ:** descript.txt
 
-文件集的类型。对于 shell，类型为 shell。
+文件集的种类。shell的值为shell。
 
-**既定値:** 不可省略/对于 SSP，位于 shell 文件夹中的文件会自动识别为 shell
+**既定値:** 不可省略（在SSP中，如果文件位于shell文件夹内，即使省略也视为shell）
 
 **対応:** Materia / SSP / CROW

@@ -3,10 +3,10 @@
 **カテゴリ:** descript.txt
 
 搭檔側 balloon 位置的 Y 座標。<br />
-關於在後方附加表示方向的單一字元（l / r / c / b）的寫法，請參閱 [sakura.balloon.offsetx](sakura.balloon.offsetx.md)。
+有關在後方加上表示方向的單一字元（l / r / c / b）的寫法，請參閱 [sakura.balloon.offsetx](sakura.balloon.offsetx.md)。
 
-也可寫在 ghost 側的 descript.txt 中。若 shell 側有設定，則優先使用 shell 側的值；否則使用 ghost 側的值。
+[也可寫在 ghost 側的 descript.txt 中](caption_override.md)。兩邊皆有設定時，以 shell 側為優先。
 
-**既定値:** 無值
+**既定値:** 0
 
 **対応:** Materia / SSP / CROW

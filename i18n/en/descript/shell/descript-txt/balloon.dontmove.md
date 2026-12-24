@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-Turns off the standard balloon position adjustment setting.
+Turns off the default balloon position adjustment setting.
 
-This can also be written in the ghost's descript.txt. If specified in the shell, the shell setting takes precedence; otherwise, the ghost's value is used.
+[Can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell takes precedence.
 
-**既定値:** false
+**既定値:** false (movement is not prohibited)
 
 **対応:** SSP

@@ -1,9 +1,9 @@
-# anchor.visited.font.shadowcolor.g,numeric
+# anchor.visited.font.shadowcolor.g,number
 
 **カテゴリ:** descript.txt
 
-Green shadow color of visited anchors (0–255)
+Green component of the visited anchor's shadow color (0–255).
 
-**既定値:** font.shadowcolor
+**既定値:** The value of [font.shadowcolor.g](font.shadowcolor.g.md).
 
 **対応:** SSP

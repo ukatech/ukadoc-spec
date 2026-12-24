@@ -4,7 +4,7 @@
 
 边框颜色的红色分量（0～255）
 
-也可以写在 ghost 的 descript.txt 中。如果 shell 中有此设置，则优先使用 shell 的值；否则使用 ghost 的值。
+[也可以写在 ghost 侧的 descript.txt 中](caption_override.md)。两侧都填写时，shell 侧的设置优先。
 
 **既定値:** 0
 

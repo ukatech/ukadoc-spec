@@ -2,11 +2,11 @@
 
 **カテゴリ:** descript.txt
 
-设为1时禁用 dressup。
+设为 1 时禁用 dressup。
 
-也可使用别名`disable.bind`（仅限 SSP）。
+也可以使用别名 `disable.bind`（仅限 SSP）。
 
-也可写在 ghost 侧的 descript.txt 中。如果 shell 侧有设置，则优先使用 shell 侧的值；否则使用 ghost 侧的值。
+[也可以写在 ghost 的 descript.txt 中](caption_override.md)。两处都指定时，shell 侧优先。
 
 **既定値:** 0
 

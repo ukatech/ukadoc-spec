@@ -1,10 +1,10 @@
-# char\*.menuitemex\*、菜单名、ID
+# char\*.menuitemex\*,菜单名,ID
 
 **カテゴリ:** descript.txt
 
-在dressup菜单中\*所对应的位置，将该动画ID的dressup显示在名为“菜单名”的层级下。\*是从0开始的连续编号。（第三个及之后的角色）<br />
-指定“-”代替ID时，会在该位置显示分隔线。
+在 dressup 菜单的\*位置，将该动画ID对应的 dressup 显示在“菜单名”指定的层级下。\*是从0开始的序号。（第3个及之后的角色）<br />
+如果用“-”代替ID，则在该位置显示分隔线。
 
-**既定値:** 不执行任何操作
+**既定値:** 无（在SSP中，如果此项和[char\*.menuitem\*](char-star-.menuitem-star.md)均未指定，则显示所有 dressup）
 
 **対応:** SSP

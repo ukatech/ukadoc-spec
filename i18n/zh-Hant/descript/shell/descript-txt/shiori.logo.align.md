@@ -2,11 +2,11 @@
 
 **カテゴリ:** descript.txt
 
-指定由 shiori.logo.x,y 設定的座標基準點。通常為左上角。<br />
-可指定左上角(lefttop)、左下角(leftbottom)、右上角(righttop)、右下角(rightbottom)。
+指定shiori.logo.x,y所指定座標的基準點。通常為左上角。<br />
+可指定左上(lefttop)、左下(leftbottom)、右上(righttop)、右下(rightbottom)。
 
-也可寫在 ghost 側的 descript.txt。若 shell 側有指定，則優先使用 shell 側的值；否則使用 ghost 側的值。
+[也可以寫在ghost的descript.txt中](caption_override.md)。兩邊都寫入時，以shell側為優先。
 
-**既定値:** lefttop（以左上角為基準）
+**既定値:** lefttop(以左上角為基準)
 
-**対応:** Materia 廢止規格 / SSP
+**対応:** Materia廢止規格 / SSP

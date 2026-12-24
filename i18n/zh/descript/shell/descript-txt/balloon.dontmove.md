@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-关闭 balloon 位置调整的默认设置。
+关闭balloon位置调整的默认设置。
 
-也可以写在 ghost 侧的 descript.txt 中。如果 shell 侧有此设置，则优先使用 shell 侧的值，否则使用 ghost 侧的值。
+[也可写在ghost侧的descript.txt中](caption_override.md)。两侧均有指定时，优先使用shell侧的值。
 
-**既定値:** false
+**既定値:** false（不禁止移动）
 
 **対応:** SSP

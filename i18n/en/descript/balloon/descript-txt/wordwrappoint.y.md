@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-Y coordinate at which automatic line wrapping occurs.<br />
-Used only for vertical writing ([vertical](vertical.md) is 1); ignored for horizontal writing.<br />
-If unspecified, text is treated as writable up to validrect.bottom.
+The Y coordinate at which text automatically wraps.<br />
+Used only for vertical text ([vertical](vertical.md) is 1) and ignored for horizontal text.<br />
+If omitted, text is allowed up to validrect.bottom.
 
-**既定値:** validrect.bottom
+**既定値:** [validrect.bottom](validrect.bottom.md)
 
 **対応:** SSP 2.8.80

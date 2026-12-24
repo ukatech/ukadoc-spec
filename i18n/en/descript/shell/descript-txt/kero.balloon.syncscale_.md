@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-Forces synchronization of the kero balloon's scale with the ghost's scale on (only true is valid).
+Forces synchronization of the partner's balloon scale with the ghost (only true is effective).
 
-This can also be specified in the ghost's descript.txt. If specified in the shell, the shell's value takes precedence; otherwise, the ghost's value is used.
+[This can also be written in the ghost's descript.txt](caption_override.md). If specified in both, the shell's value takes precedence.
 
-**既定値:** The [balloon.syncscale](balloon.syncscale.md) setting
+**既定値:** false (however, if [balloon.syncscale](balloon.syncscale.md) is true, synchronization is enabled regardless of this item's value)
 
 **対応:** SSP 2.7 RC1

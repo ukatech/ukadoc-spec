@@ -1,10 +1,10 @@
-# cursor.font.shadowcolor.r,numeric
+# cursor.font.shadowcolor.r,number
 
 **カテゴリ:** descript.txt
 
-Red component (0–255) of the choice marker shadow color<br />
-Used when no raster operation command is specified.
+Red component of the choice marker shadow color (0–255).<br />
+Used when there is no raster operation command.
 
-**既定値:** font.shadowcolor
+**既定値:** The value of [font.shadowcolor.r](font.shadowcolor.r.md)
 
 **対応:** SSP

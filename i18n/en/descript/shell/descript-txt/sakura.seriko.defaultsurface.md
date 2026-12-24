@@ -4,7 +4,7 @@
 
 The default surface number for the ghost's main character.
 
-This can also be specified in the ghost's descript.txt. The shell's setting takes precedence if present; otherwise, the ghost's value is used.
+[This can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's setting takes precedence.
 
 **既定値:** 0
 

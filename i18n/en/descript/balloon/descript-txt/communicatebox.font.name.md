@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-Font used in the input box.<br />
-A font file placed in the balloon folder can also be specified as the font name (SSP only).<br />
-Multiple font names can be specified, separated by commas. They are selected from those installed automatically in the order listed, which determines priority (SSP only).
+The font used in the input box.<br />
+A font file placed in the balloon folder can also be specified by name (SSP only).<br />
+Multiple font names can be specified, separated by commas; an installed font is automatically selected in the order listed, which is the priority order (SSP only).
 
-**既定値:** ＭＳ ゴシック
+**既定値:** The value of [font.name](font.name.md)
 
 **対応:** SSP

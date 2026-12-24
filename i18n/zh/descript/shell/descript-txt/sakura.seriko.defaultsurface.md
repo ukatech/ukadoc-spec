@@ -4,7 +4,7 @@
 
 主体侧 ghost 的默认 surface 编号。
 
-也可写在 ghost 侧的 descript.txt 中。如果 shell 侧已指定，则优先使用 shell 侧的值；否则使用 ghost 侧的值。
+[也可以写在 ghost 侧的 descript.txt 中](caption_override.md)。两侧均有指定时，shell 侧优先。
 
 **既定値:** 0
 

@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-该balloon的作者名。
+该 balloon 的作者名。
 
-**既定値:** 无值
+**既定値:** [craftman](craftman.md)的值
 
 **対応:** Materia / SSP / CROW

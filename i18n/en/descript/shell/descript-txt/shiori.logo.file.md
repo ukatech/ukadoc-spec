@@ -1,15 +1,15 @@
-# shiori.logo.file,filename
+# shiori.logo.file,File name
 
 **カテゴリ:** descript.txt
 
-The filename of the image used as the AI graph background.<br />
-When displaying multiple graphs, files with numbers appended before the extension are loaded.<br />
-Example: if aigraph.png is specified, aigraph0.png, aigraph1.png, etc. are loaded.<br />
+The name of the image file used as the AI graph background.<br />
+When multiple graphs are displayed, files with numbers appended before the extension are loaded.<br />
+Example: If aigraph.png is specified, aigraph0.png, aigraph1.png, and so on are loaded.<br />
 An image size of 288x288px fills the graph drawing area.<br />
-In dark mode, filenames with \_dark appended are used instead. In the example above, this would be aigraph0_dark.png. If absent, the light-mode image is always displayed.
+In dark mode, a file with \_dark appended to its name is used instead. In the example above, this would be aigraph0_dark.png. If it does not exist, the light-mode image is always displayed.
 
-This can also be specified in the ghost's descript.txt. The shell's setting takes precedence if present; otherwise, the ghost's value is used.
+[Can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's setting takes precedence.
 
-**既定値:** ai.png (ai0.png, ai1.png…/ai0_dark.png, ai1_dark.png…), or the baseware's default background if absent
+**既定値:** ai.png (numbers and \_dark are appended as described above). If absent, the baseware's default image is used.
 
 **対応:** Materia deprecated / SSP multiple files since 2.4.26, dark mode since 2.8.56

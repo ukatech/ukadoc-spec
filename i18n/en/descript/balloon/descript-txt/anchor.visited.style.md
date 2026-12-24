@@ -1,13 +1,13 @@
-# anchor.visited.style,Shape
+# anchor.visited.style,shape
 
 **カテゴリ:** descript.txt
 
-The shape of visited anchors.<br />
-Display a rectangle with square.<br />
-Display an underline with underline.<br />
-Display a rectangle and an underline with square+underline.<br />
-Display neither a rectangle nor an underline with none.
+Shape of visited anchors.<br />
+square displays a rectangle.<br />
+underline displays an underline.<br />
+square+underline displays a rectangle and an underline.<br />
+none displays neither a rectangle nor an underline.
 
-**既定値:** Unknown
+**既定値:** none
 
 **対応:** SSP

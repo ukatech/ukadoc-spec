@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-Y coordinate of the input area's starting point.
+The Y coordinate of the input area's starting point.
 
-**既定値:** Unknown
+**既定値:** 21
 
 **対応:** Materia / SSP / CROW

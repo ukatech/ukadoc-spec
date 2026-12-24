@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-檔案組合的種類。若為 balloon，則設定為 balloon。
+檔案組的種類。balloon的值為balloon。
 
-**既定値:** 不可省略 | balloon( on SSP)
+**既定値:** 不可省略
 
 **対応:** Materia / SSP / CROW

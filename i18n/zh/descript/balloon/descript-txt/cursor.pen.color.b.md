@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-选项标记的矩形框及下划线颜色蓝色(0～255)
+选项标记的矩形边框和下划线颜色的蓝色分量（0～255）
 
-**既定値:** cursor.font.color.b
+**既定値:** [cursor.font.color.b](cursor.font.color.b.md)的值，若未指定则使用[cursor.brush.color.b](cursor.brush.color.b.md)的值
 
 **対応:** Materia / SSP / CROW

@@ -4,8 +4,8 @@
 
 侧边栏显示图像的文件名。
 
-也可以写在 ghost 的 descript.txt 中。如果 shell 中有此设置，则优先使用 shell 的值；否则使用 ghost 的值。
+[也可写在 ghost 的 descript.txt 中](caption_override.md)。两处均有指定时，shell 侧优先。
 
-**既定値:** baseware 默认图像
+**既定値:** menu_sidebar.png（如果不存在，则不显示侧边栏图像）
 
 **対応:** Materia / SSP / CROW

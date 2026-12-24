@@ -1,9 +1,9 @@
-# cursor.brush.color.r,numeric
+# cursor.brush.color.r,number
 
 **カテゴリ:** descript.txt
 
-Red component (0–255) of the color inside the choice marker rectangle
+Red component of the color inside the choice marker rectangle (0–255).
 
-**既定値:** 0
+**既定値:** 127
 
 **対応:** Materia / SSP / CROW

@@ -4,8 +4,8 @@
 
 前景文字顏色的紅色分量（0～255）
 
-也可以寫在 ghost 的 descript.txt 中。若 shell 中有設定，則優先使用 shell 的值；否則使用 ghost 的值。
+[也可以寫在 ghost 側的 descript.txt 中](caption_override.md)。兩邊都寫入時，shell 側優先。
 
-**既定値:** OS 設定的反白文字顏色
+**既定値:** OS 設定的選取項目（反白）文字顏色
 
 **対応:** Materia / SSP / CROW

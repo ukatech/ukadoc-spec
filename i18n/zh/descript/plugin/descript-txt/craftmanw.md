@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-该plugin的作者名。
+该 plugin 的作者名。
 
-**既定値:** 无值
+**既定値:** [craftman](craftman.md) 的值
 
 **対応:** Materia / SSP / CROW

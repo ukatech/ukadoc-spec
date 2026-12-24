@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-The Y coordinate of the online indicator.
+Y-coordinate of the online indicator.
 
-**既定値:** Unknown
+**既定値:** -15 (20 in vertical writing)
 
 **対応:** Materia / SSP / CROW

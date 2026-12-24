@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-Top position of the text drawing area.
+The top position of the text drawing area.
 
-**既定値:** unknown
+**既定値:** 0
 
 **対応:** Materia / SSP / CROW

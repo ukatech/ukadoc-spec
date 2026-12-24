@@ -1,8 +1,8 @@
-# sstp.allowcommunicate,Numeric value
+# sstp.allowcommunicate,number
 
 **カテゴリ:** descript.txt
 
-Set to 0 to reject COMMUNICATE. The default is 1.
+Set to 0 to reject COMMUNICATE.
 
 **既定値:** 1
 

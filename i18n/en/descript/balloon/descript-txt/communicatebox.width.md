@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-Width of the input area.
+The width of the input area.
 
-**既定値:** Unknown
+**既定値:** 360
 
 **対応:** Materia / SSP / CROW

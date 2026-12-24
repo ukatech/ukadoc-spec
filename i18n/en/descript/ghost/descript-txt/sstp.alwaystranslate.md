@@ -1,8 +1,8 @@
-# sstp.alwaystranslate,Numeric value
+# sstp.alwaystranslate,number
 
 **カテゴリ:** descript.txt
 
-Set to 1 to always run MAKOTO translation and SHIORI OnTranslate, regardless of the SSTP options. The default is 0.
+Set to 1 to always perform MAKOTO translation and SHIORI OnTranslate, regardless of SSTP options.
 
 **既定値:** 0
 

@@ -1,11 +1,11 @@
-# shiori.logo.align,position
+# shiori.logo.align,Position
 
 **カテゴリ:** descript.txt
 
-Specifies the reference point for the coordinates specified by shiori.logo.x,y. Normally the top left.<br />
-The available values are top left (lefttop), bottom left (leftbottom), top right (righttop), and bottom right (rightbottom).
+Specifies the reference point for the coordinates specified by shiori.logo.x,y. Normally the top left. <br />
+Can be set to top left (lefttop), bottom left (leftbottom), top right (righttop), or bottom right (rightbottom).
 
-This can also be specified in the ghost's descript.txt. The shell's setting takes precedence if present; otherwise, the ghost's value is used.
+[Can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's setting takes precedence.
 
 **既定値:** lefttop (top-left reference point)
 

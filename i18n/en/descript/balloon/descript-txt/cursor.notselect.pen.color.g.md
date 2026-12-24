@@ -1,9 +1,9 @@
-# cursor.notselect.pen.color.g,numeric value
+# cursor.notselect.pen.color.g,number
 
 **カテゴリ:** descript.txt
 
-Color green for the rectangular border and underline of unselected choices (0–255)
+Green component of the rectangular border and underline color for unselected choices (0–255).
 
-**既定値:** cursor.notselect.font.color.g
+**既定値:** Value of [font.color.g](font.color.g.md)
 
 **対応:** SSP

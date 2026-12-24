@@ -10,6 +10,6 @@
 - **Reference2**: サーフェスが切り替わったウインドウID(Sakura=0)
 - **Reference3**: 新サーフェスID
 - **Reference4**: 旧サーフェスID
-- **Reference5**: 新しいサーフェスの大きさ(座標：左,上,右,下)
+- **Reference5**: 新しいサーフェスの大きさ(幅,高さ)
 
 **対応:** SSP / Ninix

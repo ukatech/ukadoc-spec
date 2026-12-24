@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-Shell的搭档侧dressup菜单的显示设置。<br />
-auto表示自动显示，hidden表示隐藏。
+shell 的搭档侧 dressup 菜单显示设置。<br />
+auto 为自动显示，hidden 为隐藏。
 
-**既定値:** 不执行任何操作（手动设置）
+**既定値:** 无（根据 [kero.menuitem\*](kero.menuitem-star.md) 和 [kero.menuitemex\*](kero.menuitemex-star.md) 的设置显示）
 
 **対応:** SSP

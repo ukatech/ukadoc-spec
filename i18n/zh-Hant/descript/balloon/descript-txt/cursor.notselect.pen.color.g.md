@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-未選取選項的矩形框與底線綠色(0～255)
+未選取選項的矩形框與底線顏色的綠色分量（0～255）
 
-**既定値:** cursor.notselect.font.color.g
+**既定値:** [font.color.g](font.color.g.md)的值
 
 **対応:** SSP

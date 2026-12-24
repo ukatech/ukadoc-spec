@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-Font used for SSTP messages. The default is MS Gothic.<br />
-You can also specify a font file placed in the balloon folder as the font name (SSP only).<br />
-Multiple font names can be specified as a comma-separated list. The fonts are selected from those installed on the system in the order written, from highest to lowest priority (SSP only).
+The font used for SSTP messages.<br />
+A font file placed in the balloon folder can also be specified by font name (SSP only).<br />
+Multiple font names can be specified, separated by commas. An installed font is automatically selected in the order listed, which is the priority order (SSP only).
 
-**既定値:** MS Gothic
+**既定値:** The value of [font.name](font.name.md)
 
 **対応:** Materia / SSP / CROW

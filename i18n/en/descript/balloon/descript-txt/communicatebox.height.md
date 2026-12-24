@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-Height of the input area.
+The height of the input area.
 
-**既定値:** Unknown
+**既定値:** 20
 
 **対応:** Materia / SSP / CROW

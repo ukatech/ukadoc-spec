@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-搭档侧 balloon 的[※位置信息](note-1.md#バルーンの位置情報)。
+搭档侧气泡的[※位置信息](note-1.md#バルーンの位置情報)。
 
-也可写入 ghost 侧的 descript.txt。如果 shell 侧有此项，则优先使用 shell 侧的值；否则使用 ghost 侧的值。
+[也可写入 ghost 的 descript.txt](caption_override.md)。两处都写入时，以 shell 侧为准。
 
-**既定値:** 无值
+**既定値:** none
 
 **対応:** Materia / SSP / CROW

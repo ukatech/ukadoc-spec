@@ -2,7 +2,7 @@
 
 **カテゴリ:** descript.txt
 
-设为 0 时不接收 COMMUNICATE。默认值为 1。
+设为 0 时不接收 COMMUNICATE。
 
 **既定値:** 1
 

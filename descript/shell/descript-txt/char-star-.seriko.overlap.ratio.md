@@ -6,8 +6,8 @@
 全体指定（[seriko.overlap.ratio](seriko.overlap.ratio.md)）より優先度が高い。<br />
 ※ゴースト側全体指定＜ゴースト側スコープ個別指定＜シェル側全体指定＜これ
 
-ゴースト側のdescript.txtにも書ける。
+[ゴースト側のdescript.txtにも書ける](caption_override.md)。
 
-**既定値:** 値なし（全体指定、無ければ80）
+**既定値:** [seriko.overlap.ratio](seriko.overlap.ratio.md)の値、それもなければ80
 
 **対応:** SSP 2.9.45

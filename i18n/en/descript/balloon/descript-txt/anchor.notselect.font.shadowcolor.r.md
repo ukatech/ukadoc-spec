@@ -1,9 +1,9 @@
-# anchor.notselect.font.shadowcolor.r,Numeric
+# anchor.notselect.font.shadowcolor.r,numeric value
 
 **カテゴリ:** descript.txt
 
-Shadow color of an unselected anchor, red (0–255)
+Red component of the shadow color for unselected anchors (0～255).
 
-**既定値:** font.shadowcolor
+**既定値:** The value of [anchor.font.shadowcolor.r](anchor.font.shadowcolor.r.md), or the value of [font.shadowcolor.r](font.shadowcolor.r.md) if unavailable.
 
 **対応:** SSP

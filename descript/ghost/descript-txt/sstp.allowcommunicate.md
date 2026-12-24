@@ -2,7 +2,7 @@
 
 **カテゴリ:** descript.txt
 
-0でCOMMUNICATEを受けない。デフォルトは1。
+0でCOMMUNICATEを受けない。
 
 **既定値:** 1
 

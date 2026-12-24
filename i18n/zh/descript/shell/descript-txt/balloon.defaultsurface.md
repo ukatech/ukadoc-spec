@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-balloon 的默认 surface 编号。所有角色共用。<br />
-通过[sakura.balloon.defaultsurface](sakura.balloon.defaultsurface.md)、[kero.balloon.defaultsurface](kero.balloon.defaultsurface.md)、[char\*.balloon.defaultsurface](char-star-.balloon.defaultsurface.md)为各角色指定时，优先使用各角色的设置（无论是在 ghost 侧还是 shell 侧指定）。
+balloon的默认surface编号。所有角色共用。<br />
+通过[sakura.balloon.defaultsurface](sakura.balloon.defaultsurface.md)、[kero.balloon.defaultsurface](kero.balloon.defaultsurface.md)、[char\*.balloon.defaultsurface](char-star-.balloon.defaultsurface.md)为各角色指定时，优先使用这些值。在ghost侧为各角色指定的值也优先于shell侧的此项。
 
-也可以写在 ghost 侧的 descript.txt 中。如果 shell 侧有此设置，则优先使用 shell 侧的值，否则使用 ghost 侧的值。
+[也可写在ghost侧的descript.txt中](caption_override.md)。两侧均有指定时，优先使用shell侧的值。
 
 **既定値:** 0
 

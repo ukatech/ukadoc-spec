@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-Y coordinate of the upper scroll-marker arrow.
+Y coordinate of the scroll marker's up arrow.
 
-**既定値:** Unknown
+**既定値:** 15 (-20 for vertical text)
 
 **対応:** Materia / SSP / CROW

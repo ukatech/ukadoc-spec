@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-Right position of the text drawing area.
+The right position of the text drawing area. 0 represents the right edge of the image.
 
-**既定値:** unknown
+**既定値:** 0 (the right edge of the image)
 
 **対応:** Materia / SSP / CROW

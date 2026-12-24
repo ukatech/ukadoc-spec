@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-安装时打开的Headline说明文本文件名。
+安装时打开的 headline 说明文本文件名。
 
-**既定値:** readme.txt
+**既定値:** readme.txt（SSP 中省略此项或指定的文件不存在时，按顺序查找 readme.md、readme.rtf、readme.txt 等名称）
 
 **対応:** SSP

@@ -4,6 +4,6 @@
 
 ファイルセットの種別。バルーンの場合はballoon。
 
-**既定値:** 省略不可 | balloon( on SSP)
+**既定値:** 省略不可
 
 **対応:** Materia / SSP / CROW

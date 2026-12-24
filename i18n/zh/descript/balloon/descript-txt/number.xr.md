@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-计数器数值的 X 坐标。从右侧起点。与[number.x](number.x.md)相同。
+计数器数值的X坐标。从右侧起算。与[number.x](number.x.md)相同。
 
-**既定値:** 不明
+**既定値:** -30（竖排时为30）
 
 **対応:** Materia / SSP / CROW

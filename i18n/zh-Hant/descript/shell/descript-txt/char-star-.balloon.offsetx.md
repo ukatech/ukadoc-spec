@@ -2,11 +2,11 @@
 
 **カテゴリ:** descript.txt
 
-`\p[*]` 的 balloon 位置 X 座標。`char0` 的指定方式與 `sakura` 相同，`char1` 則與 `kero` 相同。<br />
-座標的意義及在後方附加表示方向的單一字元（l / r / c / b）的寫法，皆與 [sakura.balloon.offsetx](sakura.balloon.offsetx.md) 相同。
+`\p[*]` 的 balloon 位置 X 座標。`char0` 與 `sakura`、`char1` 與 `kero` 的設定相同。<br />
+座標的意義及在後面加上表示方向的單一字元（l / r / c / b）的寫法，與 [sakura.balloon.offsetx](sakura.balloon.offsetx.md) 相同。
 
-也可以寫在 ghost 端的 descript.txt 中。若 shell 端有設定則以 shell 端為優先，否則使用 ghost 端的值。
+[也可以寫在 ghost 端的 descript.txt 中](caption_override.md)。兩者皆有設定時，優先使用 shell 端的設定。
 
-**既定値:** 無值
+**既定値:** [kero.balloon.offsetx](kero.balloon.offsetx.md) 的值，若未設定則為 0
 
 **対応:** SSP

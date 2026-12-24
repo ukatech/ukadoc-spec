@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-设置同时执行的dressup。动画ID\*对应的dressup启用（显示）时，也同时启用作为addid指定的dressup。可以用逗号分隔指定多个。<br />
-同时执行的dressup会在其来源dressup禁用时一并禁用。如果多个dressup将同一个dressup指定为addid并同时执行，那么在所有来源dressup都禁用之前，同时执行的dressup也不会禁用。（本体侧）
+dressup 同时启用设置。动画ID为\*的 dressup 启用（显示）时，同时启用以 addid 指定的 dressup。可用逗号分隔指定多个。<br />
+同时启用的 dressup 会在原 dressup 停用时停用。如果同一个 dressup 被多个 dressup 的 addid 指定为同时启用，则直到所有原 dressup 均停用后，该 dressup 才会停用。（本体侧）
 
-**既定値:** 无操作
+**既定値:** 无（没有同时启用的 dressup）
 
 **対応:** SSP

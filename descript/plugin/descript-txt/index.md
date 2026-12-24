@@ -16,3 +16,5 @@
 - [readme.charset,文字コード](readme.charset.md)
 - [secondchangeinterval,秒数](secondchangeinterval.md)
 - [otherghosttalk,オプション](otherghosttalk.md)
+- [othersurfacechange,数値](othersurfacechange.md)
+- [disableAllNotifyCall,数値](disableAllNotifyCall.md)

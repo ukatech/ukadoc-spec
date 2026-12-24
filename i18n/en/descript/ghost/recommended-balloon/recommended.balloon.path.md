@@ -1,9 +1,9 @@
-# recommended.balloon.path,Path
+# recommended.balloon.path,path
 
-**カテゴリ:** descript.txt - Recommended Balloon
+**カテゴリ:** descript.txt - Recommended balloon
 
-The relative path of the recommended balloon. A strong warning appears when trying to switch to anything else.
+The relative path to the recommended balloon. Attempting to switch to another balloon displays a strong warning.
 
-**既定値:** Not specified
+**既定値:** None (no warning when switching)
 
 **対応:** SSP 2.4

@@ -6,7 +6,7 @@
 
 也可使用別名 `disable.bind`（僅限 SSP）。
 
-也可以寫在 ghost 側的 descript.txt 中。若 shell 側有設定，則優先使用 shell 側的值；否則使用 ghost 側的值。
+[也可寫在 ghost 的 descript.txt 中](caption_override.md)。兩邊都寫入時，以 shell 端為優先。
 
 **既定値:** 0
 

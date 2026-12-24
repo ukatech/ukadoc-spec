@@ -1,9 +1,9 @@
-# anchor.visited.brush.color.r,Numeric
+# anchor.visited.brush.color.r,number
 
 **カテゴリ:** descript.txt
 
-Color inside the choice marker rectangle of a visited anchor, red (0–255)
+Red component of the fill color of the visited anchor's choice marker rectangle (0–255).
 
-**既定値:** 0
+**既定値:** The value of [font.color.r](font.color.r.md).
 
 **対応:** SSP

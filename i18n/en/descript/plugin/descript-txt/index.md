@@ -16,3 +16,5 @@
 - [readme.charset,Character encoding](readme.charset.md)
 - [secondchangeinterval,Seconds](secondchangeinterval.md)
 - [otherghosttalk,Option](otherghosttalk.md)
+- [othersurfacechange,Number](othersurfacechange.md)
+- [disableAllNotifyCall,Number](disableAllNotifyCall.md)

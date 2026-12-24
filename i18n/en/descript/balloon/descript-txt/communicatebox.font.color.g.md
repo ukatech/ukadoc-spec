@@ -1,9 +1,9 @@
-# communicatebox.font.color.g,numeric
+# communicatebox.font.color.g,number
 
 **カテゴリ:** descript.txt
 
-Green font color of the input box (0–255)
+Green component of the input box font color (0–255).
 
-**既定値:** 0
+**既定値:** The value of [font.color.g](font.color.g.md).
 
 **対応:** SSP 2.5.36

@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-The default surface number for the ghost at `\p[*]`.
+The default ghost surface number for `\p[*]`.
 
-This can also be specified in the ghost's descript.txt. If specified in the shell, the shell value takes precedence; otherwise, the ghost value is used.
+[This can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's value takes precedence.
 
-**既定値:** 10
+**既定値:** 10 (`char0` uses the same setting as `sakura`, which is 0)
 
 **対応:** SSP

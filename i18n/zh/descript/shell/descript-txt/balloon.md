@@ -1,20 +1,20 @@
-# balloon,balloon 名称
+# balloon,balloon名
 
 **カテゴリ:** descript.txt
 
-此 shell 的标准 balloon 名称。切换到此 shell 时，它是可选用的 balloon 之一。<br />
-切换目标 balloon 按以下顺序决定，靠前的项目优先。
+此shell的默认balloon名。它是切换到此shell时使用的balloon候选项。<br />
+切换后的balloon按以下顺序决定，越靠上优先级越高。
 
-1. 如果用户在使用此 shell 期间切换过 balloon，则使用该 balloon
-2. ghost 侧的 [recommended.balloon](../../ghost/recommended-balloon/recommended.balloon.md)（推荐 balloon）
-3. 此 shell 的标准 balloon（本项）
-4. ghost 侧的 [balloon](../../ghost/recommended-balloon/balloon.md)（标准 balloon）
+1. 使用此shell期间，若用户有切换balloon的历史记录，则使用该balloon
+2. ghost侧的[recommended.balloon](../../ghost/recommended-balloon/recommended.balloon.md)（推荐balloon）
+3. 此shell的默认balloon（此项）
+4. ghost侧的[balloon](../../ghost/recommended-balloon/balloon.md)（默认balloon）
 
-如果均未指定，切换 shell 时 balloon 不会改变。<br />
-如果第 2～4 项决定的 balloon 与当前使用的 balloon 不同，则切换到该 balloon。<br />
-第 1 项的历史记录按 shell 分别保存。除通过菜单等切换外，通过 `\![change,balloon,...]` 切换也会记录在历史中。仅因遵循标准或推荐设置而自动切换不会产生历史记录，重新加载 balloon 或重置设置也不会增加历史记录（重置设置会清除历史记录）。<br />
-如果填写了多个，则使用第一个找到的 balloon（[default.balloon.path](default.balloon.path.md) 的指定优先）。
+如果均未指定，切换shell时balloon不会改变。<br />
+如果根据2～4确定的balloon与当前使用的balloon不同，则切换到该balloon。<br />
+1中的历史记录按shell分别保存。除了通过菜单等方式切换外，使用`\![change,balloon,...]`切换也会记入历史。仅根据默认或推荐设置自动切换不会记入历史，重新加载balloon或重置设置也不会增加历史记录（重置设置会清除历史记录）。<br />
+指定多个时，使用最先找到的balloon（优先使用[default.balloon.path](default.balloon.path.md)指定的路径）。
 
-**既定値:** ghost 的 descript 设置
+**既定値:** 无（按上述顺序，使用下一候选项，即ghost侧的默认balloon）
 
 **対応:** SSP

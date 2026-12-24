@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-SSTP 標記的 X 座標。
+SSTP標記的X座標。
 
-**既定値:** 不明
+**既定値:** 20（直排時為15）
 
 **対応:** Materia / SSP / CROW

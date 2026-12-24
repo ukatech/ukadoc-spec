@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-The X coordinate of the online indicator.
+X-coordinate of the online indicator.
 
-**既定値:** Unknown
+**既定値:** 20 (15 in vertical writing)
 
 **対応:** Materia / SSP / CROW

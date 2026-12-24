@@ -1,8 +1,8 @@
-# sstp.allowunspecifiedsend,Numeric value
+# sstp.allowunspecifiedsend,number
 
 **カテゴリ:** descript.txt
 
-Set to 0 to reject SSTP that does not specify a ghost. The default is 1.
+Set to 0 to reject SSTP requests that do not specify a ghost.
 
 **既定値:** 1
 

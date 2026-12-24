@@ -1,9 +1,9 @@
-# cursor.notselect.font.shadowcolor.r,numeric value
+# cursor.notselect.font.shadowcolor.r,number
 
 **カテゴリ:** descript.txt
 
-Shadow color red for unselected choices (0–255)
+Red component of the shadow color for unselected choices (0–255).
 
-**既定値:** font.shadowcolor
+**既定値:** Value of [font.shadowcolor.r](font.shadowcolor.r.md)
 
 **対応:** SSP

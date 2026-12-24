@@ -4,6 +4,6 @@
 
 そのバルーンの作者名。
 
-**既定値:** 値なし
+**既定値:** [craftman](craftman.md)の値
 
 **対応:** Materia / SSP / CROW

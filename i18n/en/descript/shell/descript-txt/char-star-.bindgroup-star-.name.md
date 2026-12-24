@@ -2,11 +2,11 @@
 
 **カテゴリ:** descript.txt
 
-Defines a category name and part name for the part with animation ID \*. (Third character and later)<br />
-The animation ID is the number represented by \* in the animation definition "animation\*.interval,bind" in surfaces.txt.<br />
-Required for displaying the item in the dressup menu of an owner-draw menu.<br />
-Also required to control it with Sakura Script [`\![bind,category name,part name,numeric value]`](../../../list/sakura-script/surface/bang-bind.md). (SSP only)
+Defines the category name and part name for the part with animation ID \*. (Third and subsequent characters)<br />
+The animation ID is the number corresponding to \* in "animation\*.interval,bind" in an animation definition in surfaces.txt.<br />
+This is required to display the dressup in the owner draw menu.<br />
+It is also required to control the dressup using Sakura Script's [`\![bind,カテゴリ名,パーツ名,数値]`](../../../list/sakura-script/surface/bang-bind.md). (SSP only)
 
-**既定値:** No behavior
+**既定値:** None (unnamed dressups cannot be used)
 
 **対応:** SSP

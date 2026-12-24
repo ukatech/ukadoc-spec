@@ -2,11 +2,11 @@
 
 **カテゴリ:** descript.txt
 
-Forcibly enables synchronization of the balloon's scale with the ghost's scale (only true is valid).<br />
-Do not overuse this setting, as it restricts user control.
+Forces synchronization of the balloon scaling factor with the ghost's scaling factor on (only true is effective).<br />
+Do not overuse this, as it interferes with user control.
 
-This can also be written in the ghost's descript.txt. If specified in the shell, the shell setting takes precedence; otherwise, the ghost's value is used.
+[Can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell takes precedence.
 
-**既定値:** false
+**既定値:** false (follows the user's settings)
 
 **対応:** SSP 2.7 RC1

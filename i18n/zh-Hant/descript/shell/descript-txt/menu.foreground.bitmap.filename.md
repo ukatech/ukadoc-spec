@@ -4,8 +4,8 @@
 
 前景顯示圖片的檔案名稱。
 
-也可以寫在 ghost 的 descript.txt 中。若 shell 中有設定，則優先使用 shell 的值；否則使用 ghost 的值。
+[也可以寫在 ghost 側的 descript.txt 中](caption_override.md)。兩邊都寫入時，shell 側優先。
 
-**既定値:** baseware 的預設圖片
+**既定値:** menu_foreground.png（若不存在，則使用 [baseware 標準選單](note-1.md#標準のメニューに置き換わる条件)）
 
 **対応:** Materia / SSP / CROW

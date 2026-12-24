@@ -1,9 +1,9 @@
-# number.font.color.g,numeric value
+# number.font.color.g,number
 
 **カテゴリ:** descript.txt
 
-Green component of the counter number's font color (0–255)
+Green component of the counter number's font color (0–255).
 
-**既定値:** 0
+**既定値:** Value of [font.color.g](font.color.g.md)
 
 **対応:** Materia / SSP / CROW

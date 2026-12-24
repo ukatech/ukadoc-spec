@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt - Recommended balloon
 
-The name of the recommended balloon. A strongly worded warning appears if the user attempts to switch to another balloon.<br />
-\[SSP 2.9.35\] The balloon's [UUID](../../../list/propertysystem/property-system/general-property/uuid.md) can also be specified instead of its name. The warning shown when switching balloons is also determined by the specified UUID.
+The name of the recommended balloon. Attempting to switch to another balloon displays a strong warning.<br />
+\[SSP 2.9.35\] The balloon's [UUID](../../../list/propertysystem/property-system/general-property/uuid.md) can be specified instead of its name. The UUID is also used to determine whether to warn when switching balloons.
 
-**既定値:** Not specified
+**既定値:** None (no warning when switching)
 
 **対応:** SSP 2.4

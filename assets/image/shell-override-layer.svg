@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372" width="680" height="372" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>既定値、ゴーストのdescript.txt、シェルのdescript.txtの順に重ね、項目ごとにいちばん上にある値が使われる</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="678" height="370" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <text x="24" y="32" fill="#222" font-size="16" text-anchor="start">項目ごとに、いちばん上に書かれている値が使われる</text>
+  <text x="220" y="64" fill="#222" font-size="12" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">seriko.dpi</text>
+  <text x="348" y="64" fill="#222" font-size="12" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">…balloon.offsetx</text>
+  <text x="476" y="64" fill="#222" font-size="12" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">…balloon.offsety</text>
+  <text x="604" y="64" fill="#222" font-size="12" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">…defaultsurface</text>
+  <text x="20" y="97" fill="#7a1f1f" font-size="15" text-anchor="start" font-weight="bold">シェル</text>
+  <text x="20" y="114" fill="#555" font-size="12" text-anchor="start">shell/summer/</text>
+  <rect x="164" y="78" width="112" height="40" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="3"/>
+  <text x="220" y="104" fill="#7a1f1f" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">120</text>
+  <rect x="292" y="78" width="112" height="40" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="3"/>
+  <text x="348" y="104" fill="#7a1f1f" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">-10</text>
+  <rect x="420" y="78" width="112" height="40" rx="6" fill="#ffffff" stroke="#c8c8c8" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="476" y="103" fill="#888" font-size="12" text-anchor="middle">書いていない</text>
+  <rect x="548" y="78" width="112" height="40" rx="6" fill="#ffffff" stroke="#c8c8c8" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="604" y="103" fill="#888" font-size="12" text-anchor="middle">書いていない</text>
+  <text x="20" y="155" fill="#1f3a66" font-size="15" text-anchor="start" font-weight="bold">ゴースト</text>
+  <text x="20" y="172" fill="#555" font-size="12" text-anchor="start">ghost/master/</text>
+  <rect x="164" y="136" width="112" height="40" rx="6" fill="#ffffff" stroke="#c8c8c8" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="220" y="161" fill="#888" font-size="12" text-anchor="middle">書いていない</text>
+  <rect x="292" y="136" width="112" height="40" rx="6" fill="#ffffff" stroke="#3a5f9a" stroke-width="1"/>
+  <text x="348" y="162" fill="#888" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">20</text>
+  <rect x="420" y="136" width="112" height="40" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="3"/>
+  <text x="476" y="162" fill="#1f3a66" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">80</text>
+  <rect x="548" y="136" width="112" height="40" rx="6" fill="#ffffff" stroke="#c8c8c8" stroke-width="1" stroke-dasharray="5 4"/>
+  <text x="604" y="161" fill="#888" font-size="12" text-anchor="middle">書いていない</text>
+  <text x="20" y="213" fill="#333333" font-size="15" text-anchor="start" font-weight="bold">既定値</text>
+  <text x="20" y="230" fill="#555" font-size="12" text-anchor="start">書かれていないとき</text>
+  <rect x="164" y="194" width="112" height="40" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1"/>
+  <text x="220" y="220" fill="#888" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">96</text>
+  <rect x="292" y="194" width="112" height="40" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1"/>
+  <text x="348" y="220" fill="#888" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">0</text>
+  <rect x="420" y="194" width="112" height="40" rx="6" fill="#ffffff" stroke="#6b7a8f" stroke-width="1"/>
+  <text x="476" y="220" fill="#888" font-size="16" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">0</text>
+  <rect x="548" y="194" width="112" height="40" rx="6" fill="#eef1f5" stroke="#6b7a8f" stroke-width="3"/>
+  <text x="604" y="220" fill="#333333" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">10</text>
+  <line x1="220" y1="238" x2="220" y2="262" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="348" y1="238" x2="348" y2="262" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="476" y1="238" x2="476" y2="262" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="604" y1="238" x2="604" y2="262" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="20" y="290" fill="#222" font-size="15" text-anchor="start" font-weight="bold">使われる値</text>
+  <rect x="164" y="266" width="112" height="40" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="220" y="292" fill="#7a1f1f" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">120</text>
+  <text x="220" y="326" fill="#7a1f1f" font-size="13" text-anchor="middle">シェルの値</text>
+  <rect x="292" y="266" width="112" height="40" rx="6" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2"/>
+  <text x="348" y="292" fill="#7a1f1f" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">-10</text>
+  <text x="348" y="326" fill="#7a1f1f" font-size="13" text-anchor="middle">シェルの値</text>
+  <rect x="420" y="266" width="112" height="40" rx="6" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="476" y="292" fill="#1f3a66" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">80</text>
+  <text x="476" y="326" fill="#1f3a66" font-size="13" text-anchor="middle">ゴーストの値</text>
+  <rect x="548" y="266" width="112" height="40" rx="6" fill="#eef1f5" stroke="#6b7a8f" stroke-width="2"/>
+  <text x="604" y="292" fill="#333333" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">10</text>
+  <text x="604" y="326" fill="#333333" font-size="13" text-anchor="middle">既定値</text>
+  <text x="24" y="354" fill="#555" font-size="12" text-anchor="start">…balloon は sakura.balloon、…defaultsurface は kero.seriko.defaultsurface の略</text>
+</svg>

@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-X coordinate where the SSTP message display ends. Measured from the left. (If a negative value is specified, measured from the right.)<br />
-Used only for horizontal writing ([vertical](vertical.md) is 0). For vertical writing, use [sstpmessage.yb](sstpmessage.yb.md).
+The X coordinate of the end position for displaying SSTP messages, measured from the left. (A negative value is measured from the right.)<br />
+Used only for horizontal text ([vertical](vertical.md) is 0). Use [sstpmessage.yb](sstpmessage.yb.md) for vertical text.
 
-**既定値:** unknown
+**既定値:** -1 (one pixel before the right edge of the image)
 
 **対応:** SSP

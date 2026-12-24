@@ -6,6 +6,6 @@
 「フォント定義」には、font.ではじまる各定義をそのまま定義できる。定義方法も同じ。<br />
 例：disable.font.color
 
-**既定値:** disable.font.colorのみバルーンの画像色とミックスした色、ほかはfont.定義群と同じ。
+**既定値:** disable.font.colorは（バルーンの画像の主な色×2＋[font.color](font.color.r.md)）÷3。ほかは、font.で始まる同じ名前の項目の値
 
 **対応:** SSP 2.5.51

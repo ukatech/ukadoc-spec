@@ -2,7 +2,7 @@
 
 **カテゴリ:** descript.txt
 
-1でSSTPオプションにかかわらず常時MAKOTOトランスレート+SHIORI OnTranslateを実行。デフォルトは0。
+1でSSTPオプションにかかわらず常時MAKOTOトランスレート+SHIORI OnTranslateを実行。
 
 **既定値:** 0
 

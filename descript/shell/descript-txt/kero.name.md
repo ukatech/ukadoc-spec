@@ -4,8 +4,8 @@
 
 相方側のゴーストの名前。
 
-ゴースト側のdescript.txtにも書ける。シェル側に書かれていればシェル側が優先され、書かれていなければゴースト側の値が使われる。ただし、ゴースト側の[name.allowoverride](../../ghost/descript-txt/name.allowoverride.md)が0のときは、シェル側の指定は使われない。
+[ゴースト側のdescript.txtにも書ける](caption_override.md)。両方に書いたときは、シェル側が優先される。ただし、ゴースト側の[name.allowoverride](../../ghost/descript-txt/name.allowoverride.md)が0のときは、シェル側の指定は使われない。
 
-**既定値:** 省略不可/SSPの場合省略した場合はsakura.name　※ウインドウのタイトル設定に使用される
+**既定値:** 省略不可（SSPでは、省略すると名前は空になり、ウインドウのタイトルは`-(1)`になる）
 
 **対応:** Materia / SSP / CROW

@@ -4,8 +4,8 @@
 
 選択不可文字色緑(0～255)
 
-ゴースト側のdescript.txtにも書ける。シェル側に書かれていればシェル側が優先され、書かれていなければゴースト側の値が使われる。
+[ゴースト側のdescript.txtにも書ける](caption_override.md)。両方に書いたときは、シェル側が優先される。
 
-**既定値:** (background画像の0,0の色 + menu.background.font.color \* 2 ) / 3
+**既定値:** （背景の色×2＋[menu.background.font.color.g](menu.background.font.color.g.md)）÷3。背景の色は、[menu.background.color](menu.background.color.md)で塗る色と同じ
 
 **対応:** Materia / SSP / CROW

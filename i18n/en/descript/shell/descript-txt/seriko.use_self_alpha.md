@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-If 1 or true is specified, images with transparency (PNG with an alpha channel) and images with a .pna use the alpha channel for opacity. If neither an alpha channel nor a .pna exists, the conventional behavior is used, with the color at the top left of the image as the key color.<br />
-If full is specified, in addition to the above, all images without an alpha channel are treated as opaque (the top-left key color is not made transparent).
+If set to 1 or true, uses the alpha channel for transparency in images with transparency (PNGs with an alpha channel) and images with a .pna. If neither an alpha channel nor a .pna exists, the traditional behavior is used, with the color at the top-left corner of the image as the key color.<br />
+If set to full, in addition to the above, all images without an alpha channel are treated as opaque (the top-left key color is not made transparent).
 
-This can also be specified in the ghost's descript.txt. The shell's setting takes precedence if present; otherwise, the ghost's value is used.
+[This can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's setting takes precedence.
 
 **既定値:** 0
 

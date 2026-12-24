@@ -1,13 +1,13 @@
-# descript.txt（Balloon 的）
+# descript.txt（balloon的）
 
 ## 概要
 
-氣球的基本設定檔。<br />
-除了氣球名稱和作者資訊，也可設定零件的顯示位置及文字顯示相關項目。
+balloon的基本設定檔。<br />
+除了balloon名稱和作者資訊外，也設定元件的顯示位置及文字顯示等事項。
 
-descript.txt是氣球整體的標準設定，並以此設定為基礎，再透過各氣球表面的個別設定檔[balloon(s/k)\*s.txt](../balloonsoption/index.md)進行調整。
+descript.txt是整個balloon的標準設定，在此設定之上，再透過各balloon surface的個別設定檔[balloon(s/k)\*s.txt](../balloonsoption/index.md)進行調整。
 
-## 記述例與基本寫法
+## 記述例 與基本寫法
 
 ```
 charset,Shift_JIS
@@ -73,8 +73,34 @@ communicatebox.width,385
 communicatebox.height,20
 ```
 
-即使與 ghost 或 shell 的 descript.txt 相比，這個檔案也有許多項目在規格上或實際使用上都必須設定。
+與ghost或shell的descript.txt相比，其特點是在規格上或實際上必須設定的項目非常多。在SSP中，省略的項目會使用下列預設值，但不一定適合balloon圖片，因此建議不要省略位置項目。
 
-在 SSP 中，只要也為氣球設定 homeurl，就能從檔案總管等位置執行網路更新。
+在SSP中，為balloon設定homeurl後，也可以從檔案總管等處進行network update。
 
-另外，以 \\ 或 % 開頭的字串會被視為 Sakura Script 或環境變數標籤，並基於安全風險而遭到丟棄。若要將這些字元作為一般文字使用，必須以 \\\\ 或 \\% 等方式逸出。
+另外，以\\或%開頭的字串會被視為Sakura Script或環境變數的標籤，並因安全性風險而被捨棄。若要將它們當作一般文字使用，必須以\\\\或\\%等方式跳脫。
+
+## 位置的預設值
+
+若省略位置項目，SSP會使用下列位置。
+
+![balloon圖片上的預設位置。origin從左上起為14,14，arrow0從右上起為-20,15，arrow1從右下起為-20,-15，number從右下起為-30,-30，onlinemarker與sstpmarker從左下起為20,-15，sstpmessage從左下起為40,-15](../../../assets/image/balloon-default-position.svg)
+
+直排（[vertical](vertical.md)為1）時，會配合文字行進方向變更如下。
+
+| 項目 | 橫排 | 直排 |
+|---|---|---|
+| [validrect](validrect.left.md)（left, top, right, bottom） | 0, 0, 0, -15 | 15, 0, 0, 0（4項皆省略時） |
+| [origin](origin.x.md)（x, y） | 14, 14 | -14, 14 |
+| [arrow0](arrow0.x.md)（x, y） | -20, 15 | -15, -20 |
+| [arrow1](arrow1.x.md)（x, y） | -20, -15 | 15, -20 |
+| [onlinemarker](onlinemarker.x.md)（x, y） | 20, -15 | 15, 20 |
+| [sstpmarker](sstpmarker.x.md)（x, y） | 20, -15 | 15, 20 |
+| [sstpmessage](sstpmessage.x.md)（x, y） | 40, -15 | 15, 40 |
+| [number](number.x.md)（x, y） | -30, -30 | 30, -30 |
+
+[clickwaitmarker](clickwaitmarker.x.md)與arrow1的位置相同。
+
+## 顏色的預設值
+
+某些顏色項目省略時會使用其他項目的顏色。例如省略[cursor.font.color](cursor.font.color.r.md)時，會使用[font.color](font.color.r.md)的顏色。<br />
+這類項目應一併寫出r、g、b三個分量。只要寫了其中一個，未寫的分量就會變成0，而不是使用其他項目的值。

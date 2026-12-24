@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-Display the dressup for the animation ID at position \* in the dressup menu, under the hierarchy indicated by "menu name". \* is a sequential number starting from 0. (Third character and beyond)<br />
+Displays the dressup with the specified animation ID at position \* under the hierarchy specified by "menu name" in the dressup menu. \* is a sequential number starting at 0. (Third and subsequent characters)<br />
 Specify "-" instead of an ID to display a separator at that position.
 
-**既定値:** No action
+**既定値:** None (in SSP, if neither this item nor [char\*.menuitem\*](char-star-.menuitem-star.md) is specified, all dressups are displayed)
 
 **対応:** SSP

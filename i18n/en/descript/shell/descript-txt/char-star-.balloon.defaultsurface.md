@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-The default surface number for the `\p[*]` balloon.
+The default balloon surface number for `\p[*]`.
 
-This can also be written in the ghost's descript.txt. If specified in the shell, the shell setting takes precedence; otherwise, the ghost's value is used.
+[This can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's value takes precedence.
 
-**既定値:** 0
+**既定値:** The value of [balloon.defaultsurface](balloon.defaultsurface.md), or 0 if not specified
 
 **対応:** SSP

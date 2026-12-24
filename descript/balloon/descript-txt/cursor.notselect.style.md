@@ -8,6 +8,6 @@ underlineで下線を表示。<br />
 square+underlineで矩形と下線を表示。<br />
 noneで矩形も下線もなし。
 
-**既定値:** 不明
+**既定値:** none
 
 **対応:** SSP

@@ -1,11 +1,11 @@
-# sakura.balloon.defaultsurface,number
+# sakura.balloon.defaultsurface,Number
 
 **カテゴリ:** descript.txt
 
 The default surface number for the main character's balloon.
 
-This can also be specified in the ghost's descript.txt. If specified in the shell, the shell's value takes precedence; otherwise, the ghost's value is used.
+[Can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's setting takes precedence.
 
-**既定値:** 0
+**既定値:** The value of [balloon.defaultsurface](balloon.defaultsurface.md), or 0 if that is also unspecified
 
 **対応:** SSP

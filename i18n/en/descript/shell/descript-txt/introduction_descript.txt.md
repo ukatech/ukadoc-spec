@@ -3,10 +3,10 @@
 ## Overview
 
 The shell's basic configuration file.<br />
-In addition to the shell name and author information, it configures balloon display positions, images for the owner draw menu (right-click menu), and how dressup items are displayed in the owner draw menu.
+Besides the shell name and author information, it specifies balloon positions, images for the owner draw menu (right-click menu), and how dressup items appear in the owner draw menu.
 
 !!! note "Items that can also be written in the ghost's descript.txt"
-    Items on this page marked as "can also be written in the ghost's descript.txt" can be written in the same format in the [ghost's `descript.txt`](../../ghost/descript-txt/index.md). Values written on the ghost side become defaults shared by all shells. If the same item is present in the shell's `descript.txt`, the shell's value takes precedence (overrides it).
+    Items on this page marked as also writable in the ghost's descript.txt can be written in the [ghost's `descript.txt`](../../ghost/descript-txt/index.md) in the same format. Values written in the ghost's file become defaults shared by all shells; if the same item is present in the shell's `descript.txt`, the shell's value takes precedence and overrides it. See [shell override](caption_override.md) for details and exceptions.
 
 ## 記述例 and basic usage
 
@@ -57,9 +57,9 @@ kero.menuitem3,2
 
 type and name are required.
 
-In SSP, setting homeurl for a shell also enables network updates from Explorer and similar tools.
+In SSP, setting homeurl for a shell also enables network updates from Explorer and similar applications.
 
-See the respective sections below for each dressup setting.<br />
-The basic mechanism requires assigning a dressup name and category name to an animationID with bind timing defined in [surfaces.txt](../../shell-surfaces/index.md) (sakura(kero).bindgroup\*.name,...) and specifying its placement in the owner draw menu (sakura(kero).menuitem\*,...).
+See the respective sections below for details of each dressup setting.<br />
+The basic mechanism requires assigning a dressup name and category name to an animationID with bind timing defined in [surfaces.txt](../../shell-surfaces/index.md) (sakura(kero).bindgroup\*.name,～), and specifying its placement in the owner draw menu (sakura(kero).menuitem\*,～).
 
-Strings beginning with \\ or % are treated as Sakura Script or environment variable tags and discarded due to security risks. To include them as literal characters, escape them as \\\\ or \\%, respectively.
+Strings beginning with \\ or % are treated as Sakura Script or environment variable tags and discarded due to security risks. To include them as literal characters, escape them as \\\\ or \\%, for example.

@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-搭檔側圖示（臉部縮圖）顯示於[對話紀錄（發言歷史）視窗](../../../list/sakura-script/open/bang-open-backlogviewer.md)時，邊框的綠色分量（0～255）。[※注意](note-1.md#アイコン枠色の明度調整について)
+搭檔側圖示（臉部縮圖）顯示在[對話紀錄視窗](../../../list/sakura-script/open/bang-open-backlogviewer.md)時，外框的綠色分量（0～255）。[※注意](note-1.md#アイコン枠色の明度調整について)
 
-也可寫在 ghost 側的 descript.txt 中。若 shell 側有設定，則優先使用 shell 側的值；否則使用 ghost 側的值。
+[也可寫在 ghost 側的 descript.txt 中](caption_override.md)。兩邊皆有設定時，以 shell 側為優先。
 
-**既定値:** 無值
+**既定値:** 0（若 r、g、b 均未設定，外框為藍色系。只要設定其中一項，未設定的分量即為 0）
 
 **対応:** SSP 2.8.53

@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-第 \* 个角色（`\p[*]`）默认位置的 Y 坐标。与[sakura.defaulttop](sakura.defaulttop.md)相同。
+第\*个角色（`\p[*]`）的默认位置的Y坐标。与[sakura.defaulttop](sakura.defaulttop.md)相同。
 
-也可以写在 ghost 侧的 descript.txt 中。如果 shell 侧有此设置，则优先使用 shell 侧的值，否则使用 ghost 侧的值。
+[也可以写在 ghost 侧的 descript.txt 中](caption_override.md)。两侧都指定时，shell 侧优先。
 
-**既定値:** 无值（放在与前一个角色相同的高度）
+**既定値:** 无值（与前一个角色放在相同高度）
 
 **対応:** SSP

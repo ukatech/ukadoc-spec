@@ -1,9 +1,9 @@
-# anchor.visited.font.shadowstyle,Appearance specification
+# anchor.visited.font.shadowstyle,style
 
 **カテゴリ:** descript.txt
 
-Shadow display style for visited anchors. offset places it at the lower right; outline adds an outline.
+Shadow style for visited anchors. offset places the shadow at the bottom right; outline draws an outline.
 
-**既定値:** font.shadowstyle
+**既定値:** The value of [font.shadowstyle](font.shadowstyle.md).
 
 **対応:** SSP 2.5.27

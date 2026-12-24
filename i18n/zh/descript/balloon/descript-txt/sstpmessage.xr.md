@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-SSTP消息的显示结束位置X坐标。以左侧为基准。（※指定负值时以右侧为基准）<br />
+SSTP消息显示结束位置的X坐标。从左侧起算。（※指定负值时从右侧起算）<br />
 仅在横排（[vertical](vertical.md)为0）时使用。竖排时请使用[sstpmessage.yb](sstpmessage.yb.md)。
 
-**既定値:** 未知
+**既定値:** -1（距图像右边缘1像素处）
 
 **対応:** SSP

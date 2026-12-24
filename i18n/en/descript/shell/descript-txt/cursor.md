@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-The cursor (pointing finger) used over interactive parts of the ghost. The mousecursor alias is available starting with SSP 2.5.41.
+The cursor (pointing hand) used over interactive parts of the ghost. The name mousecursor can be used starting with SSP 2.5.41.
 
-This can also be specified in the ghost's descript.txt. If specified in the shell, the shell value takes precedence; otherwise, the ghost value is used.
+[It can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's setting takes precedence.
 
-**既定値:** The cursor (pointing finger) configured in the OS (system:finger)
+**既定値:** `cursor.cur`. If that file does not exist, the cursor configured in the OS (pointing hand) (system:finger) is used.
 
 **対応:** Materia / SSP / CROW

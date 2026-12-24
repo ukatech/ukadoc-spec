@@ -12,6 +12,7 @@
 - [pluginpathlist](pluginpathlist.md)
 - [OnSecondChange](OnSecondChange.md)
 - [OnOtherGhostTalk](OnOtherGhostTalk.md)
+- [OnOtherSurfaceChange](OnOtherSurfaceChange.md)
 - [OnGhostBoot](OnGhostBoot.md)
 - [OnGhostExit](OnGhostExit.md)
 - [OnGhostInfoUpdate](OnGhostInfoUpdate.md)

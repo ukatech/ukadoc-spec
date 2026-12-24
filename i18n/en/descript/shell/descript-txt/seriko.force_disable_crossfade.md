@@ -2,9 +2,9 @@
 
 **カテゴリ:** descript.txt
 
-If 1 or true is specified, the crossfade effect when switching surfaces is forcibly disabled.
+If set to 1 or true, forcibly disables the crossfade effect when switching surfaces.
 
-This can also be specified in the ghost's descript.txt. The shell's setting takes precedence if present; otherwise, the ghost's value is used.
+[This can also be specified in the ghost's descript.txt](caption_override.md). If specified in both, the shell's setting takes precedence.
 
 **既定値:** 0
 

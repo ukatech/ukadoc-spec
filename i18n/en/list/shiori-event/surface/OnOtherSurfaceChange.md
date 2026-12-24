@@ -2,14 +2,14 @@
 
 **カテゴリ:** Surface event
 
-Notifies when the surface (expression) of another ghost (not this one) changes.<br />
-This event is disabled by default to reduce load. To use it, you must enable it in advance with `\![set,othersurfacechange,true]`.
+Notifies the ghost when another ghost's surface (expression) changes.<br />
+This event is disabled by default to reduce load. To use it, first enable it with `\![set,othersurfacechange,true]`.
 
 - **Reference0**: Ghost name
-- **Reference1**: Ghost Sakura name
-- **Reference2**: Window ID whose surface changed (Sakura=0)
+- **Reference1**: Ghost's sakura name
+- **Reference2**: Window ID where the surface changed (Sakura=0)
 - **Reference3**: New surface ID
-- **Reference4**: Old surface ID
-- **Reference5**: Size of the new surface (coordinates: left, top, right, bottom)
+- **Reference4**: Previous surface ID
+- **Reference5**: Size of the new surface (width, height)
 
 **対応:** SSP / Ninix

@@ -3,9 +3,9 @@
 **カテゴリ:** descript.txt
 
 The font used for the counter number.<br />
-A font file placed in the balloon's folder can also be specified as the font name (SSP only).<br />
-Multiple font names can be specified, separated by commas. One is selected from the fonts installed automatically, in the order listed (SSP only).
+A font file placed in the balloon folder can also be specified as the font name (SSP only).<br />
+Multiple font names can be specified, separated by commas. An installed font is automatically selected in the order listed, which determines priority (SSP only).
 
-**既定値:** MS Gothic
+**既定値:** Value of [font.name](font.name.md)
 
 **対応:** Materia / SSP / CROW

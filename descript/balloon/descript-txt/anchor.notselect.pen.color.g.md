@@ -4,6 +4,6 @@
 
 非選択中アンカーの矩形枠および下線の色緑(0～255)
 
-**既定値:** anchor.notselect.font.color.g
+**既定値:** [anchor.pen.color.g](anchor.pen.color.g.md)の値、それもなければ[anchor.notselect.font.color.g](anchor.notselect.font.color.g.md)の値
 
 **対応:** SSP

@@ -1,9 +1,9 @@
-# sstpmessage.font.color.g,numeric value
+# sstpmessage.font.color.g,number
 
 **カテゴリ:** descript.txt
 
-SSTP message font green (0–255)
+The green component of the SSTP message font color (0–255).
 
-**既定値:** 0
+**既定値:** 192
 
 **対応:** Materia / SSP / CROW
