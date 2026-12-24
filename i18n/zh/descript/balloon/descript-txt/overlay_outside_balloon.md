@@ -2,8 +2,8 @@
 
 **カテゴリ:** descript.txt
 
-数值为1时，在线显示、SSTP 标记等图像部件也可以绘制在气球外部。<br />
-此设置只能统一设置整个气球，不能覆盖。
+值为 1 时，允许在 balloon 外部绘制在线状态标记、SSTP 标记等图像部件。<br />
+此设置只能应用于整个 balloon，无法通过[单独指定](../balloonsoption/caption_override.md)覆盖。
 
 **既定値:** 0
 

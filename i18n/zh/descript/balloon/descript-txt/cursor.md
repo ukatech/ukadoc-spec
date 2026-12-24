@@ -2,8 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-用于balloon中可操作部分的光标。从SSP 2.5.40开始可以写作mousecursor。
+用于 balloon 中可操作部分的光标。从 SSP 2.5.40 开始可写为 mousecursor。
 
-**既定値:** ghost指定的光标→OS设置的光标（箭头）
+此设置只能对整个 balloon 统一设置，不能通过[单独指定](../balloonsoption/caption_override.md)覆盖。
+
+**既定値:** ghost 指定的光标→OS 中设置的光标(箭头)
 
 **対応:** Materia / SSP

@@ -10,6 +10,8 @@ bottom (SSPのみ)でシェルの中央下に固定。<br />
 上記以外の文字列(left、right、free など)は受け付けず、0として扱われる。SSPではエラーログに警告を出す。<br />
 またSSPに限り、descript.txtにも書ける。
 
+descript.txtにcenter、top、bottomを書くと、[個別指定](../balloonsoption/caption_override.md)に数値を書いても、中央への固定は解除されない。
+
 **既定値:** 0
 
 **対応:** Materia / SSP / CROW

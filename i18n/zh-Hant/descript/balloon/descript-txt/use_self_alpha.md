@@ -2,10 +2,10 @@
 
 **カテゴリ:** descript.txt
 
-指定1或true時，具有透明度的影像（含 alpha channel 的 PNG）以及有 .pna 的 surface，會參照 alpha channel 並將其用作透明度。若兩者皆不存在，則會沿用原有行為，將影像左上角的顏色視為色鍵。<br />
-指定full時，除了上述行為外，也會將所有沒有 alpha channel 的 surface 視為不透明（不使用左上角色鍵透明效果）。<br />
-請注意，輸入框類型的 balloon 必須同時將 use_input_alpha 設為1，才能半透明化。<br />
-此設定只能套用至整個 balloon，不能覆寫。
+指定 1 或 true 時，含透明度的圖片（帶有 Alpha 通道的 PNG）及具有 .pna 的 surface 會參照 Alpha 通道作為透明度。若 Alpha 通道和 .pna 都不存在，則採用以圖片左上角顏色作為鍵色的傳統行為。<br />
+指定 full 時，除了上述行為外，沒有 Alpha 通道的 surface 也全部視為不透明（不以左上角的鍵色進行透明處理）。<br />
+請注意，輸入框類型的 balloon 必須同時將 use_input_alpha 設為 1，才能變為半透明。<br />
+此設定只能套用至整個 balloon，無法透過[個別指定](../balloonsoption/caption_override.md)覆寫。
 
 **既定値:** 0
 

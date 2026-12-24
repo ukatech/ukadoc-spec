@@ -1,11 +1,11 @@
-# descript.txt（balloon的）
+# descript.txt（balloon 的）
 
 ## 概要
 
-balloon的基本設定檔。<br />
-除了balloon名稱和作者資訊外，也設定元件的顯示位置及文字顯示等事項。
+balloon 的基本設定檔。<br />
+除了 balloon 名稱和作者資訊外，也設定元件的顯示位置和文字顯示等事項。
 
-descript.txt是整個balloon的標準設定，在此設定之上，再透過各balloon surface的個別設定檔[balloon(s/k)\*s.txt](../balloonsoption/index.md)進行調整。
+descript.txt 是整個 balloon 的標準設定，其設計是在此設定的基礎上，再以各自的個別設定檔 [balloon(s/k)\*s.txt](../balloonsoption/index.md) 調整 balloon 的各個 surface。設定的套用順序與例外情況請參閱[透過個別指定覆寫](../balloonsoption/caption_override.md)。
 
 ## 記述例 與基本寫法
 
@@ -73,23 +73,23 @@ communicatebox.width,385
 communicatebox.height,20
 ```
 
-與ghost或shell的descript.txt相比，其特點是在規格上或實際上必須設定的項目非常多。在SSP中，省略的項目會使用下列預設值，但不一定適合balloon圖片，因此建議不要省略位置項目。
+與 ghost 或 shell 的 descript.txt 相比，其特點是在規格上或實際使用中必須設定的項目非常多。在 SSP 中，省略的項目會使用下列預設值，但不一定適合 balloon 的圖片，因此建議不要省略位置項目。
 
-在SSP中，為balloon設定homeurl後，也可以從檔案總管等處進行network update。
+在 SSP 中，也可以為 balloon 設定 homeurl，以便從檔案總管等處進行 network update。
 
-另外，以\\或%開頭的字串會被視為Sakura Script或環境變數的標籤，並因安全性風險而被捨棄。若要將它們當作一般文字使用，必須以\\\\或\\%等方式跳脫。
+另外，以 \\ 或 % 開頭的字串會被視為 Sakura Script 或環境變數的標籤，並因安全風險而遭到捨棄。若只想將它們作為一般字元使用，必須以 \\\\ 或 \\% 等形式跳脫。
 
 ## 位置的預設值
 
-若省略位置項目，SSP會使用下列位置。
+省略位置項目時，SSP 會使用下列位置。
 
-![balloon圖片上的預設位置。origin從左上起為14,14，arrow0從右上起為-20,15，arrow1從右下起為-20,-15，number從右下起為-30,-30，onlinemarker與sstpmarker從左下起為20,-15，sstpmessage從左下起為40,-15](../../../assets/image/balloon-default-position.svg)
+![balloon 圖片上的預設位置。origin 為左上角起 14,14，arrow0 為右上角起 -20,15，arrow1 為右下角起 -20,-15，number 為右下角起 -30,-30，onlinemarker 和 sstpmarker 為左下角起 20,-15，sstpmessage 為左下角起 40,-15](../../../assets/image/balloon-default-position.svg)
 
-直排（[vertical](vertical.md)為1）時，會配合文字行進方向變更如下。
+直排（[vertical](vertical.md) 為 1）時，會配合文字行進方向變更如下。
 
 | 項目 | 橫排 | 直排 |
 |---|---|---|
-| [validrect](validrect.left.md)（left, top, right, bottom） | 0, 0, 0, -15 | 15, 0, 0, 0（4項皆省略時） |
+| [validrect](validrect.left.md)（left, top, right, bottom） | 0, 0, 0, -15 | 15, 0, 0, 0（4 個都省略時） |
 | [origin](origin.x.md)（x, y） | 14, 14 | -14, 14 |
 | [arrow0](arrow0.x.md)（x, y） | -20, 15 | -15, -20 |
 | [arrow1](arrow1.x.md)（x, y） | -20, -15 | 15, -20 |
@@ -98,9 +98,9 @@ communicatebox.height,20
 | [sstpmessage](sstpmessage.x.md)（x, y） | 40, -15 | 15, 40 |
 | [number](number.x.md)（x, y） | -30, -30 | 30, -30 |
 
-[clickwaitmarker](clickwaitmarker.x.md)與arrow1的位置相同。
+[clickwaitmarker](clickwaitmarker.x.md) 的位置與 arrow1 相同。
 
 ## 顏色的預設值
 
-某些顏色項目省略時會使用其他項目的顏色。例如省略[cursor.font.color](cursor.font.color.r.md)時，會使用[font.color](font.color.r.md)的顏色。<br />
-這類項目應一併寫出r、g、b三個分量。只要寫了其中一個，未寫的分量就會變成0，而不是使用其他項目的值。
+有些顏色項目在省略時會使用其他項目的顏色。例如，省略 [cursor.font.color](cursor.font.color.r.md) 時會使用 [font.color](font.color.r.md) 的顏色。<br />
+這類項目應同時填寫 r、g、b 這 3 個值。只要填寫其中一個，未填寫的分量就會變成 0，而不是使用其他項目的值。

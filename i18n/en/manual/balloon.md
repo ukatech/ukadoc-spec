@@ -19,6 +19,8 @@ The files in a balloon folder are as follows.
 　　+-balloonc*.pna  (SSP 2.5.37～)
 　　+-balloonc*s.txt  (SSP 2.5.37～)
 　　+-online*.png
+　　+-onlinek*.png  (SSP 2.5.51～)
+　　+-onlinep*def*.png  (SSP 2.5.51～)
 　　+-sstp.png
 　　+-arrow0.png
 　　+-arrow1.png
@@ -33,8 +35,8 @@ The files in a balloon folder are as follows.
 　　+-cancel_down.png/cancel_up.png （SSPのみ）
 　　+-mode_down.png/mode_up.png （SSPのみ）
 　　+-sstp_new.png （SSPのみ）
-　　+-sstp_newk.png  (SSP 2.5.51～)
-　　+-sstp_newp*def.png  (SSP 2.5.51～)
+　　+-sstpk_new.png  (SSP 2.5.51～)
+　　+-sstpp*def_new.png  (SSP 2.5.51～)
 　　+-marker.png （SSPのみ）
 　　+-markers.png  (SSP 2.4.78～)
 　　+-markerk.png  (SSP 2.4.78～)
@@ -47,119 +49,123 @@ The files in a balloon folder are as follows.
 
 - **[descript.txt](../descript/balloon/index.md)**: A file used to identify the balloon.
 
-  It has more entries than the descript.txt for a ghost or shell.
+  It has more entries than a ghost's or shell's descript.txt.
 
   See the [linked page](../descript/balloon/index.md) for details.
 
 - **[balloons\*s.txt/balloonk\*s.txt/balloonc\*s.txt](../descript/balloon/balloonsoption/index.md)**: Files for configuring individual balloons.
 
-  When provided for a surface with the corresponding ID (balloons1s.txt for balloons1.png), the settings in descript.txt are overridden for that surface.
+  When provided for a surface with the corresponding ID (for example, balloons1s.txt for balloons1.png), the settings are applied to that surface, overriding individual entries in descript.txt ([overriding with individual settings](../descript/balloon/balloonsoption/caption_override.md)).
 
-  Use these files when you want to change settings for only a specific surface ID, for example.
+  Use these files to change settings for surfaces with specific IDs.
 
-  ※Note the s in the file name (it is balloons\**s*.txt, not balloons\*.txt)
+  Note the s in the filename (balloons\**s*.txt, not balloons\*.txt).
 
-  These files can also be used for input boxes. Specify the settings in balloonc\*s.txt.
+  These files can also be used for input boxes. Specify them in balloonc\*s.txt.
 
   See the [linked page](../descript/balloon/balloonsoption/index.md) for details.
 
-- **readme.txt**: A file for balloon authors to provide information such as the distribution source.
+- **readme.txt**: A file for the balloon author to provide information such as the distribution source.
 
-  This file is optional, but if provided, it can be viewed during installation and from baseware menus.
+  It is optional, but if provided, it can be viewed during installation or from the baseware menu.
 
-- **balloons\*.png**: The main-side speech balloons.
+- **balloons\*.png**: Speech balloons for the main character.
 
-  \* is a number representing the balloon surface ID.
+  \* is a number representing the balloon's surface ID.
 
-  Even-numbered IDs are left-facing balloons, and odd-numbered IDs are right-facing balloons; they are used in pairs.
+  An even-numbered ID is a left-facing balloon and an odd-numbered ID is a right-facing balloon; together they form a pair.
 
-  The usual assignments are as follows, but these are not fixed. You can add pairs such as 4-5 and 6-7, or use only 0-1.
+  The following assignments are common, but not mandatory. Additional pairs such as 4-5 and 6-7 may be added, or only 0-1 may be used.
 
-  - balloons0.png　and　balloons1.png　……　normal speech balloons (left and right)
-  - balloons2.png　and　balloons3.png　……　vertically elongated speech balloons (left and right)
+  - balloons0.png and balloons1.png: Normal speech balloons (left and right)
+  - balloons2.png and balloons3.png: Tall speech balloons (left and right)
 
-- **balloons\*.pna**: Not supported in MATERIA.
+- **balloons\*.pna**: Not supported by MATERIA.
 
-  A grayscale PNG image (black: transparent ←→ opaque: white) renamed with the pna extension.
+  A grayscale png image (black: transparent; white: opaque) with its extension renamed to pna.
 
-  If you provide a pna corresponding to a PNG with the same ID (balloons0.pna for balloons0.png), it can be used to set transparency.
+  If a pna is provided for a png with the corresponding ID (for example, balloons0.pna for balloons0.png), it can be used to set transparency.
 
-  SSP also allows the alpha channel of the PNG itself to be used through [settings](../descript/balloon/descript-txt/use_self_alpha.md).
+  In SSP, the png's own alpha channel can also be used through a [setting](../descript/balloon/descript-txt/use_self_alpha.md).
 
   This file is optional.
 
-- **balloonk\*.png**: Speech balloons for the partner (or third and later characters).
+- **balloonk\*.png**: Speech balloons for the partner character (or the third and subsequent characters).
 
-  They are generally the same as balloons\*.png, but slightly shorter in height.
+  These are basically the same as balloons\*.png, but are generally somewhat shorter.
 
-  This file is optional. If omitted, the corresponding ID from the main-side balloon is used.
+  This file is optional. If omitted, the main character's file with the corresponding ID is used.
 
-- **balloonk\*.pna**: The balloonk\*.png version of balloons\*.pna. See the preceding description of balloons\*.pna.
+- **balloonk\*.pna**: The balloonk\*.png equivalent of balloons\*.pna. See the balloons\*.pna description above.
 
-- **balloonp\*def\*.png**: Speech balloons for the third and later characters. The balloon corresponding to `\p[2]` is balloonp2def0.png / balloonp2def1.png.
+- **balloonp\*def\*.png**: Speech balloons for the third and subsequent characters. The balloons for `\p[2]` are balloonp2def0.png / balloonp2def1.png.
 
-  This file is optional. If omitted, balloonk is used, or balloons if balloonk is also unavailable.
+  This file is optional. If omitted, balloonk is used, or balloons if balloonk is also absent.
 
-- **balloonp\*def\*.pna**: The balloonp\*def\*.png version of balloons\*.pna. See the preceding description of balloons\*.pna.
+- **balloonp\*def\*.pna**: The balloonp\*def\*.png equivalent of balloons\*.pna. See the balloons\*.pna description above.
 
-- **balloonc\*.png**: The balloon's input window.
+- **balloonc\*.png**: Balloon input windows.
 
-  \* is a number from 0 to 3 (or 4 in SSP), and each file number corresponds to the following:
+  \* is a number from 0 to 3 (4 in SSP), and the files for each number correspond to the following.
 
-  - balloonc0.png　……　Send box
-  - balloonc1.png　……　Communicate box
-  - balloonc2.png　……　Teach box
-  - balloonc3.png　……　Input box
-  - balloonc4.png　……　Address Bar box (SSP only)
-  - balloonc5.png　……　Multiline input (Textarea) box (SSP 2.9.10 and later. If absent, the balloon's main image is used)
+  - balloonc0.png: Send box
+  - balloonc1.png: Communicate box
+  - balloonc2.png: Teach box
+  - balloonc3.png: Input box
+  - balloonc4.png: Address Bar box (SSP only)
+  - balloonc5.png: Multiline input (Textarea) box (SSP 2.9.10 or later; uses the balloon's main image if absent)
 
-- **balloonc\*.pna**: The input-box version of balloons\*.pna.
+- **balloonc\*.pna**: The input box equivalent of balloons\*.pna.
 
 - **online\*.png**: Images displayed while receiving network information.
 
   The animation repeats in numerical order.
 
+  SSP allows images to be defined specifically for the partner (onlinek\*.png) and for `\p[2]` and subsequent characters (onlinep\*def\*.png). If absent, online\*.png is used.
+
 - **arrow\*.png**: Images used to scroll text.
 
-  0 points upward, and 1 points downward.
+  0 points up and 1 points down.
 
-  In SSP, separate images can be defined for the main character and partner. See below.
+  SSP allows separate images to be defined for the main and partner characters. See below.
 
 - **sstp.png**:
 
-  - When displaying sender information and other details upon receiving SSTP
-  - When executing the `\![*]` tag (also applies to %\* in SSP)
+  - When displaying sender information and similar details upon receiving SSTP
+  - When executing the `\![*]` tag (or %\* in SSP)
 
-  The image displayed in these cases. In SSP, separate images can be configured for each use. See below.
+  This image is displayed in these cases. SSP allows separate images to be configured for each purpose. See below.
 
-- **thumbnail.png**: The thumbnail displayed when selecting a balloon from the menu tree.
+- **thumbnail.png**: A thumbnail displayed when selecting a balloon in the menu tree.
 
-  Supported image formats are PNG and JPG.
+  Supported image formats are png and jpg.
 
-  Renaming a PNG to PNR makes the pixel at the top left of the image (coordinates 0,0) transparent wherever that color appears.
+  If a png is renamed to pnr, pixels matching the color of the top-left pixel (coordinates 0,0) become transparent.
 
   This file is optional.
 
-The following files are SSP-specific. All are optional.
+The following files are specific to SSP. All are optional.
 
-- **ok_down.png/ok_up.png**: Images for the OK button in input-box controls.
+- **ok_down.png/ok_up.png**: Images for the OK button in input boxes.
 
-- **cancel_down.png/cancel_up.png**: Images for the Cancel button in input-box controls.
+- **cancel_down.png/cancel_up.png**: Images for the Cancel button in input boxes.
 
-- **mode_down.png/mode_up.png**: Images for the mode-switching button.
+- **mode_down.png/mode_up.png**: Images for the mode switch button.
 
-- **sstp_new.png / sstp_newk.png / sstp_newp\*def.png**: Images used to display sender information and other details upon receiving SSTP (unlike sstp.png, these images are dedicated to this purpose).
+- **sstp_new.png / sstpk_new.png / sstpp\*def_new.png**: Images used to display sender information and similar details upon receiving SSTP (unlike sstp.png, these are dedicated to this purpose).
 
-- **marker.png / markers.png / markerk.png / markerp\*def.png**: Images displayed by the `\![*]` tag (also applies to %\* in SSP; unlike sstp.png, these images are dedicated to this purpose).
+  sstpk_new is for the partner, and sstpp2def_new and subsequent files are for `\p[2]` and subsequent characters. If absent, sstp_new is used.
 
-  markers is for the main character (using marker instead is recommended for compatibility with older versions), markerk is for the partner, and markerp2def onward are for `\p[2]` and later.
+- **marker.png / markers.png / markerk.png / markerp\*def.png**: Images displayed by the `\![*]` tag (or %\* in SSP) (unlike sstp.png, these are dedicated to this purpose).
 
-- **arrows\*.png / arrowk\*.png / arrowp\*def.png**: Images used to scroll text. SSP 2.4.78 and later only.
+  markers is for the main character (using marker instead is recommended for compatibility with older versions), markerk is for the partner, and markerp2def and subsequent files are for `\p[2]` and subsequent characters.
 
-  0 points upward, and 1 points downward.
+- **arrows\*.png / arrowk\*.png / arrowp\*def.png**: Images used to scroll text. SSP 2.4.78 or later only.
 
-  arrows is for the main character (using arrow instead is recommended for compatibility with older versions), arrowk is for the partner, and arrowp2def onward are for `\p[2]` and later.
+  0 points up and 1 points down.
 
-- **clickwait.png / clickwaits\*.png / clickwaitk\*.png / clickwaitp\*def.png**: Images used to indicate a click wait (`\x`). SSP 2.5.54 and later only.
+  arrows is for the main character (using arrow instead is recommended for compatibility with older versions), arrowk is for the partner, and arrowp2def and subsequent files are for `\p[2]` and subsequent characters.
 
-  clickwaits is for the main character, clickwaitk is for the partner, and clickwaitp2def onward are for `\p[2]` and later.
+- **clickwait.png / clickwaits\*.png / clickwaitk\*.png / clickwaitp\*def.png**: Images used to indicate a wait for a click (`\x`). SSP 2.5.54 or later only.
+
+  clickwaits is for the main character, clickwaitk is for the partner, and clickwaitp2def and subsequent files are for `\p[2]` and subsequent characters.

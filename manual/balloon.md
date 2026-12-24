@@ -19,6 +19,8 @@
 　　+-balloonc*.pna  (SSP 2.5.37～)
 　　+-balloonc*s.txt  (SSP 2.5.37～)
 　　+-online*.png
+　　+-onlinek*.png  (SSP 2.5.51～)
+　　+-onlinep*def*.png  (SSP 2.5.51～)
 　　+-sstp.png
 　　+-arrow0.png
 　　+-arrow1.png
@@ -33,8 +35,8 @@
 　　+-cancel_down.png/cancel_up.png （SSPのみ）
 　　+-mode_down.png/mode_up.png （SSPのみ）
 　　+-sstp_new.png （SSPのみ）
-　　+-sstp_newk.png  (SSP 2.5.51～)
-　　+-sstp_newp*def.png  (SSP 2.5.51～)
+　　+-sstpk_new.png  (SSP 2.5.51～)
+　　+-sstpp*def_new.png  (SSP 2.5.51～)
 　　+-marker.png （SSPのみ）
 　　+-markers.png  (SSP 2.4.78～)
 　　+-markerk.png  (SSP 2.4.78～)
@@ -53,7 +55,7 @@
 
 - **[balloons\*s.txt/balloonk\*s.txt/balloonc\*s.txt](../descript/balloon/balloonsoption/index.md)**: バルーンごとの個別設定用ファイル。
 
-  対応するIDのサーフェス（balloons1.pngに対してballoons1s.txt）について用意すると、そのサーフェスに対してdescript.txtの記述を上書きする形で適応される。
+  対応するIDのサーフェス（balloons1.pngに対してballoons1s.txt）について用意すると、そのサーフェスに対してdescript.txtの記述を項目単位で上書きする形で適用される（[個別指定による上書き](../descript/balloon/balloonsoption/caption_override.md)）。
 
   特定IDのサーフェスのみ設定を変更したいとき等に使用する。
 
@@ -119,6 +121,8 @@
 
   番号順にアニメーションを繰り返す。
 
+  SSPでは相方専用（onlinek\*.png）と、`\p[2]`以降専用（onlinep\*def\*.png）のものを定義できる。ない場合はonline\*.pngが使われる。
+
 - **arrow\*.png**: 文章をスクロールさせるのに使用する画像。
 
   0が上向き、1が下向き。
@@ -148,7 +152,9 @@
 
 - **mode_down.png/mode_up.png**: モード切替ボタンの画像。
 
-- **sstp_new.png / sstp_newk.png / sstp_newp\*def.png**: SSTP受信時に、送信者情報などを表示する際に使用される画像（sstp.pngと異なりこの用途専用）。
+- **sstp_new.png / sstpk_new.png / sstpp\*def_new.png**: SSTP受信時に、送信者情報などを表示する際に使用される画像（sstp.pngと異なりこの用途専用）。
+
+  sstpk_newが相方用、sstpp2def_new以降が`\p[2]`以降用。ない場合はsstp_newが使われる。
 
 - **marker.png / markers.png / markerk.png / markerp\*def.png**: `\![*]`タグ（SSPは%\*でも同様）で表示される画像（sstp.pngと異なりこの用途専用）。
 
