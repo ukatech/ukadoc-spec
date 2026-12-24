@@ -1,12 +1,12 @@
-# `\![biff(,帳戶名稱)]`
+# `\![biff(,アカウント名)]`
 
-**カテゴリ:** 事件命令
+**カテゴリ:** 事件指令
 
-開始電子郵件檢查事件。<br />
-使用 `\![biff,帳戶名稱]` 時，可以執行指定帳戶名稱的電子郵件檢查。<br />
-帳戶名稱會透過[configuredbiffname](../../shiori-event/notify/configuredbiffname.md)通知。
+開始郵件檢查事件。省略帳號名稱時，會檢查所有帳號。<br />
+使用 `\![biff,アカウント名]` 可檢查特定帳號的郵件。<br />
+帳號名稱會透過 [configuredbiffname](../../shiori-event/notify/configuredbiffname.md) 通知。
 
-**対応:** Materia / SSP (指定名稱 2.5) / CROW
+**対応:** Materia / SSP（名稱指定 2.5）/ CROW
 
 ## 記述例
 

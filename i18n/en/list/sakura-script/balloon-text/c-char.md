@@ -2,7 +2,7 @@
 
 **カテゴリ:** Balloon, text command
 
-Clears the specified number of characters from the cursor position on the current scope. The characters to be cleared are determined by their order of appearance in the script, regardless of their position in the balloon. An image pasted using `\_b[ファイルパス,inline]` is treated as one character and is cleared.
+Clears the specified number of characters immediately before the cursor position in the current scope. The number defaults to 1. Characters to clear are determined by their order of appearance in the script, regardless of their display position in the balloon. An image inserted with `\_b[ファイルパス,inline]` counts as one character and is cleared.
 
 **対応:** SSP
 

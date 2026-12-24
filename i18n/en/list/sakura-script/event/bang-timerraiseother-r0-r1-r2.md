@@ -2,14 +2,14 @@
 
 **カテゴリ:** Event command
 
-Notifies another running ghost of an event after a specified delay in milliseconds.<br />
-Set the repeat argument to 0 to raise the event repeatedly at the specified interval, or to 1 or greater to raise it only once.<br />
+Notifies another running ghost of an event after a specified waiting time in milliseconds. Values from 1 to 49 become 50.<br />
+A repeat argument of 0 causes the event to recur at the specified interval; 1 or greater causes it to occur only once.<br />
 The sixth and subsequent arguments are references.<br />
-Events with different names can run independently, but repeatedly executing this command for an event with the same name overwrites it.<br />
-To cancel the event, execute Sakura Script with the same event name and a time of 0.<br />
-Set the ghost name to \_\_SYSTEM_ALL_GHOST\_\_ to notify all running ghosts.<br />
+Timers for differently named events can run independently, but repeatedly setting a timer for an event with the same name overwrites it.<br />
+The timer can be canceled by executing Sakura Script with the same event name and a time of 0.<br />
+Setting the ghost name to \_\_SYSTEM_ALL_GHOST\_\_ notifies all running ghosts.<br />
 Multiple ghost names can be specified, separated by byte value 1.<br />
-\[SSP 2.9.35\] A running ghost's [UUID](../../propertysystem/property-system/general-property/uuid.md) can also be specified instead of its name, as with [raiseother](bang-raiseother-r0-r1-r2.md). The destination is determined each time the event is sent, not when the timer is set.
+\[SSP 2.9.35\] The [UUID](../../propertysystem/property-system/general-property/uuid.md) of a running ghost can also be specified instead of its name, as with [raiseother](bang-raiseother-r0-r1-r2.md). The recipient is determined each time the event is sent, not when the timer is set.
 
 **対応:** SSP
 

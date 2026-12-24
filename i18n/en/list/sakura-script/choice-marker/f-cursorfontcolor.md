@@ -1,9 +1,9 @@
 # `\f[cursorfontcolor,色指定]`
 
-**カテゴリ:** Choice marker change command
+**カテゴリ:** Choice marker modification command
 
-Change the text color of the selected marker using RGB (0–255).<br />
-For the specification method, see [the note below](note-1.md#形状指定の方法).
+Changes the text color of the selected marker using RGB (0～255).<br />
+For how to specify the color, see [below](note-1.md#文字色指定の方法).
 
 **対応:** SSP
 

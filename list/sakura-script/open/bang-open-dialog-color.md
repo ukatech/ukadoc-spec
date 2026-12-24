@@ -7,7 +7,7 @@
 閉じるとSHIORIイベント[OnSystemDialogCancel](../../shiori-event/dialogbox/OnSystemDialogCancel.md)が発生する。<br />
 パラメータは以下をカンマ区切りで指定可能。
 
-- **--color=R G B**: RGBをそれぞれ0～255で指定
+- **--color=R G B**: 初期表示色。RGBをそれぞれ0～255で指定。省略時は、前回このダイアログで選んだ色。
 - **--id=イベントID**: OnSystemDialog/OnSystemDialogCancelに送るID<br />
   イベントIDをOn～にするとそのIDのイベントが発生する。Referenceの内容はOnSystemDialogと同じ。<br />
   Reference0は固定で「color」が入っている。

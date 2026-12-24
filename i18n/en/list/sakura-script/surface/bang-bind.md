@@ -2,11 +2,13 @@
 
 **カテゴリ:** Surface command
 
-Dress or undress dressup parts.<br />
-The numeric value is 1 to dress and 0 to undress.<br />
-If the part name is empty, the operation applies to the entire category.<br />
-If the numeric value is empty or omitted, it toggles ON/OFF as when using the menu.<br />
-After the script runs, the SHIORI event OnDressupChanged is notified, followed by the SHIORI event OnNotifyDressupInfo.
+Puts on or removes dressup parts.
+
+- **Category name**: The dressup category. Cannot be omitted.
+- **Part name**: A part in the category. If left blank, all parts in the category are targeted. The separator `,` is required even when this is blank.
+- **Value**: 1 puts the part on; 0 removes it. If blank or omitted, toggles the current state, as when using the menu (removes it if worn, or puts it on if not).
+
+After the script runs, the SHIORI event OnDressupChanged is sent, followed by the SHIORI event OnNotifyDressupInfo.
 
 **対応:** SSP / Ninix
 

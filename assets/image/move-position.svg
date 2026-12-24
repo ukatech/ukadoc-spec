@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 446" width="700" height="446" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>作業領域の左下から右へ80、上へ400ピクセル進んだ点に、サーフェスの左上を合わせる</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="698" height="444" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <text x="30" y="34" fill="#222" font-size="13" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">\![move,--X=80,--Y=-400,--base=screen,--base-offset=left.bottom,--move-offset=left.top]</text>
+  <rect x="30" y="60" width="640" height="340" rx="0" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <rect x="30" y="400" width="640" height="26" rx="0" fill="#d5d8dd" stroke="#6b7a8f" stroke-width="1.5"/>
+  <text x="350" y="419" fill="#333" font-size="13" text-anchor="middle">タスクバー</text>
+  <text x="658" y="86" fill="#1f3a66" font-size="14" text-anchor="end">基準 --base=screen（モニタの作業領域）</text>
+  <rect x="90" y="140" width="100" height="150" rx="0" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2" fill-opacity="0.55"/>
+  <circle cx="140" cy="169" r="20" fill="#b03a3a" fill-opacity="0.35"/>
+  <path d="M140 192 L168 290 L112 290 Z" fill="#b03a3a" fill-opacity="0.35"/>
+  <line x1="30" y1="400" x2="90" y2="400" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="90" y1="400" x2="90" y2="148" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="98" y="392" fill="#222" font-size="13" text-anchor="start">X=80（右へ）</text>
+  <text x="98" y="330" fill="#222" font-size="13" text-anchor="start">Y=-400（上へ）</text>
+  <circle cx="30" cy="400" r="7" fill="#3a5f9a" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="90" cy="140" r="7" fill="#b03a3a" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="90" y1="140" x2="230" y2="104" stroke="#888" stroke-width="1.5"/>
+  <text x="236" y="104" fill="#7a1f1f" font-size="14" text-anchor="start">③ サーフェスの left.top が、ここに来る</text>
+  <text x="236" y="124" fill="#7a1f1f" font-size="13" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">--move-offset=left.top</text>
+  <line x1="30" y1="400" x2="250" y2="330" stroke="#888" stroke-width="1.5"/>
+  <text x="256" y="316" fill="#1f3a66" font-size="14" text-anchor="start">① 基準の left.bottom（作業領域の左下）から</text>
+  <text x="256" y="336" fill="#1f3a66" font-size="13" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">--base-offset=left.bottom</text>
+  <text x="256" y="366" fill="#222" font-size="14" text-anchor="start">② 右へ80、上へ400ピクセル進んだ点に</text>
+</svg>

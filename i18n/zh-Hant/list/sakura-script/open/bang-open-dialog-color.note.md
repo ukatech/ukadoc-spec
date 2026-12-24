@@ -1,28 +1,23 @@
-# 開啟檔案 / 儲存檔案 / 選擇資料夾 / 選擇調色盤的參數
+# 開啟檔案 / 儲存檔案 / 選擇資料夾 / 選擇調色盤參數
 
-- **--title=テキスト**: 顯示於對話框標題列的文字<br />
-  省略時，open 對話框顯示「Open File」、save 對話框顯示「Save File」、folder 對話框顯示空白、color 對話框顯示「色の設定」。
+全部都可以省略。
 
-- **--dir=パス**: 初始顯示的資料夾，以絕對路徑指定<br />
-  省略時，使用上次在對話框中開啟的資料夾
-
-  <br />
-  在路徑部分指定以下內容，即可指定 Windows 的特殊資料夾<br />
+- **--title=文字**: 顯示在對話方塊標題列的文字<br />
+  省略時，open 對話方塊為「Open File」、save 對話方塊為「Save File」、folder 對話方塊為空白、color 對話方塊為「色の設定」。
+- **--dir=路徑**: 初始顯示的資料夾，以絕對路徑指定<br />
+  省略時為上次在對話方塊中開啟的資料夾<br />
+  路徑部分可使用以下項目指定 Windows 特殊資料夾<br />
   \_\_system_mydocument\_\_<br />
   \_\_system_mypictures\_\_<br />
   \_\_system_myvideo\_\_<br />
   \_\_system_mymusic\_\_<br />
   \_\_system_desktop\_\_
-
-- **--filter=フィルタ**: 以 BMP|\*.bmp|其他|\*.png;\*.gif 的格式指定<br />
-  僅對 open 對話框和 save 對話框有效。
-
-- **--ext=拡張子**: 儲存時的預設副檔名<br />
-  僅對 save 對話框有效。
-
-- **--name=ファイル名**: 儲存時的預設檔名<br />
-  僅對 save 對話框有效。
-
-- **--id=イベントID**: 傳送給 OnSystemDialog/OnSystemDialogCancel 的 ID<br />
-  將事件 ID 設為 On～時，會觸發該 ID 的事件。Reference 的內容與 OnSystemDialog 相同。<br />
-  Reference0 會依對話框種類，設為「open」、「save」或「folder」。
+- **--filter=篩選條件**: 以 BMP|\*.bmp|其他|\*.png;\*.gif 的形式填寫<br />
+  僅適用於 open 和 save 對話方塊。省略時為所有檔案（\*.\*）。
+- **--ext=副檔名**: 儲存時的預設副檔名<br />
+  僅適用於 save 對話方塊。省略時不補上副檔名。
+- **--name=檔案名稱**: 儲存時的預設檔案名稱<br />
+  僅適用於 save 對話方塊。省略時為空白。
+- **--id=事件ID**: 傳送至 OnSystemDialog/OnSystemDialogCancel 的 ID<br />
+  將事件 ID 設為以 On 開頭時，會觸發該 ID 的事件。Reference 的內容與 OnSystemDialog 相同。省略時 ID 為空。<br />
+  Reference0 依對話方塊種類填入「open」「save」「folder」其中之一。

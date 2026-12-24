@@ -2,7 +2,9 @@
 
 **カテゴリ:** Balloon, text command
 
-Clears the specified number of characters on the current scope, starting at the specified position. The start position is zero-based (0 for the first character, 1 for the second). The criteria for which characters are cleared are the same as for `\c[char,数値]`.
+Clears the specified number of characters from the specified position in the current scope. The starting position is zero-based (0 for the first character, 1 for the second). Characters to clear are determined in the same way as for `\c[char,数値]`.
+
+If the starting position is omitted, characters are cleared backward from the cursor position, as with [`\c[char,数値]`](c-char.md).
 
 **対応:** SSP
 

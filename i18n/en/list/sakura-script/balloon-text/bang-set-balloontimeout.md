@@ -2,12 +2,12 @@
 
 **カテゴリ:** Balloon, text command
 
-Specifies the timeout for displaying the balloon. The unit is milliseconds.<br />
+Sets the balloon display timeout in milliseconds.<br />
 The timeout is counted from when the script finishes displaying. A value of 0 or less disables the timeout.<br />
-This setting is effective only during the current script.
+Valid only within the current script.
 
-Omitting the time: Reverts to the default value<br />
-Time specified as 0 or -1: No timeout
+Time omitted: Restores the SSP setting (the initial default is 15 seconds).<br />
+Time set to 0 or -1: No timeout.
 
 **対応:** SSP
 

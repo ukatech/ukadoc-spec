@@ -2,8 +2,8 @@
 
 **カテゴリ:** Open command
 
-Open the browser configured in the baseware.<br />
-This is the browser specified under "External Applications -\> Browser Settings" in the baseware settings from the owner-draw menu.
+Opens the URL specified in the parameter using the browser configured in the baseware. If omitted, the browser is launched without specifying a URL.<br />
+The browser is configured under "External Applications -\> Browser Settings" in the owner draw menu's baseware settings.
 
 **対応:** Materia / SSP / CROW / Ninix
 

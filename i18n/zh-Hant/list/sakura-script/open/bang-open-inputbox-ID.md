@@ -3,16 +3,17 @@
 **カテゴリ:** 開啟指令
 
 開啟 InputBox。<br />
-按下確定（OK 按鈕）時會觸發 SHIORI 事件[OnUserInput](../../shiori-event/inputbox/OnUserInput.md)。<br />
-超過顯示時間（逾時）或按下關閉按鈕關閉時，會觸發[OnUserInputCancel](../../shiori-event/inputbox/OnUserInputCancel.md)。<br />
-若未回應 OnUserInputCancel，且因顯示時間到期而逾時，為確保相容性，會以「timeout」作為輸入文字觸發 OnUserInput。<br />
-此外，過去在輸入期間會禁止所有其他操作，但 SSP 不會如此限制。
+確認時（按下 OK 按鈕）會觸發 SHIORI 事件 [OnUserInput](../../shiori-event/inputbox/OnUserInput.md)。<br />
+超過顯示時間（逾時）或按下關閉按鈕關閉時，會觸發 [OnUserInputCancel](../../shiori-event/inputbox/OnUserInputCancel.md)。<br />
+若 OnUserInputCancel 沒有回應且因超過顯示時間而逾時，為了確保相容性，會觸發以 "timeout" 為輸入文字的 OnUserInput。<br />
+原本輸入時會限制所有其他操作，但 SSP 不會如此。
 
 <br />
-ID 會存入按下確定時觸發的 OnUserInput；若 ID 以「On」開頭，則會觸發同名事件。請參照[※ID](bang-close-textareabox-ID.note-2.md)。<br />
-顯示時間以毫秒指定。省略或指定 0 以下的數值時，顯示時間不受限制。<br />
-文字是 box 展開後預先顯示的文字（CROW 不支援），可省略。<br />
-僅 SSP 可使用 --option=○○ 的格式指定[※選項](bang-close-textareabox-ID.note.md)，可省略。
+ID 會儲存在確認時觸發的 OnUserInput 中，但若 ID 以「On」開頭，則會觸發以該 ID 命名的事件。參閱[※ID](bang-close-textareabox-ID.note-2.md)。<br />
+- **ID**: 如上所述。省略時 ID 為空。
+- **顯示時間**: 單位為毫秒。省略或指定為0以下的數值時，顯示時間不受限制。
+- **文字**: 開啟時輸入欄中已有的字串（CROW 不支援）。省略時為空白。
+- **選項**: 僅 SSP 可用 `--名前=値` 的形式指定[※選項](bang-close-textareabox-ID.note.md)。省略時無選項。只要指定一個選項，其後的引數也必須以選項形式指定。
 
 **対応:** Materia / SSP / CROW / Ninix
 

@@ -2,7 +2,9 @@
 
 **カテゴリ:** Wait command
 
-Synchronizes the scopes with the specified IDs.
+Starts a synchronize section for the scopes with the specified IDs.
+
+At least two IDs are required. If omitted, `\0` and `\1` are used ([`\_s`](_s.md)).
 
 **対応:** SSP
 

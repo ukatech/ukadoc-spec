@@ -1,9 +1,9 @@
 # `\f[cursorcolor,色指定]` or `\f[cursorbrushcolor,色指定]`
 
-**カテゴリ:** Choice marker change command
+**カテゴリ:** Choice marker modification command
 
-The color inside the rectangle of the selected marker changes. Note that the color is determined by the effect of `\f[cursormethod,描画方法]`.<br />
-For how to specify it, [※see below](note-1.md#形状指定の方法).
+Changes the color inside the selected marker's rectangle. Note that the resulting color is affected by `\f[cursormethod,描画方法]`.<br />
+For how to specify the color, see [below](note-1.md#文字色指定の方法).
 
 **対応:** SSP
 

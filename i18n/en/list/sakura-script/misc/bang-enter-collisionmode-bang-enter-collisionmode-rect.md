@@ -1,10 +1,10 @@
 # `\![enter,collisionmode]\![enter,collisionmode,rect]`
 
-**カテゴリ:** Uncategorized command
+**カテゴリ:** Miscellaneous command
 
-Does the same thing as “Show hit regions” in the developer palette. If rect is specified as the third argument, only the region outlines are shown, without displaying collision names.
+Does the same as "Show collision regions" in the development palette. If rect is specified as the third argument, only the region outlines are displayed, without collision region names. If omitted, both outlines and names are displayed.
 
-Remains in effect until the ghost ends.
+Remains active until the ghost exits.
 
 **対応:** SSP / Ninix
 

@@ -9,5 +9,5 @@ timerraiseと同じで、違いはこの通知イベントで何か値を返し�
 ## 記述例
 
 ```sakurascript
-\![notify,OnNotifyTest,test]OnNotifyTestが通知され、Reference0に「test」が入っている。OnNotifyTestでトークを書いてもSSPに反映されない。
+\![timernotify,5000,1,OnNotifyTest,test]5秒(5000ミリ秒)後にOnNotifyTestが通知され、Reference0に「test」が入っている。OnNotifyTestでトークを書いてもSSPに反映されない。
 ```

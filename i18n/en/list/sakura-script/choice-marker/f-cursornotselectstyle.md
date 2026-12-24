@@ -1,9 +1,9 @@
 # `\f[cursornotselectstyle,形状]`
 
-**カテゴリ:** Choice marker change command
+**カテゴリ:** Choice marker modification command
 
-Change the shape of the unselected marker.<br />
-See [※below](note-1.md#補足) for how to specify it.
+Changes the shape of unselected markers.<br />
+For how to specify the shape, [see below](note-1.md#形状指定の方法).
 
 **対応:** SSP
 

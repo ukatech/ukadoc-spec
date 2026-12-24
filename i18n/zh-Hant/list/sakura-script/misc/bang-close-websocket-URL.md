@@ -2,10 +2,10 @@
 
 **カテゴリ:** 未分類指令
 
-遵循 RFC 6455 傳送 Close frame，正常中斷連線。等待伺服器回應 Close frame 後再關閉連線。中斷後會觸發 [OnExecuteWebSocketClose](../../shiori-event/other-communication/OnExecuteWebSocketClose.md) (Reference2="1000")。
+依照 RFC 6455 傳送 Close 框架並正常中斷連線。等待伺服器端的 Close 框架回應後關閉連線。中斷連線後會觸發 [OnExecuteWebSocketClose](../../shiori-event/other-communication/OnExecuteWebSocketClose.md) (Reference2="1000")。
 
-- URL……與連線時使用的 URL 相同的字串。
-- status_code……省略時為 1000（正常結束）。1001=going away、1008=policy violation 等 (RFC 6455 §7.4.1)。
+- **URL**: 與連線時使用的 URL 相同的字串。
+- **狀態碼**: 省略時為 1000（正常結束）。1001=going away、1008=policy violation 等（RFC 6455 §7.4.1）。
 
 **対応:** SSP 2.8.05
 

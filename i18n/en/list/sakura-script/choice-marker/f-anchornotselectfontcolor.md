@@ -2,8 +2,8 @@
 
 **カテゴリ:** Choice marker modification command
 
-Change the text color of an unselected anchor.<br />
-For how to specify the color, see [※refer below](note-1.md#形状指定の方法).
+Changes the text color of unselected anchors.<br />
+For how to specify the color, see [below](note-1.md#文字色指定の方法).
 
 **対応:** SSP
 

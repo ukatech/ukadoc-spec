@@ -2,8 +2,8 @@
 
 **カテゴリ:** Choice marker modification command
 
-Changes the color of the rectangular border and underline of the unselected marker.<br />
-For how to specify the color, see [below](note-1.md#形状指定の方法).
+Changes the color of the rectangular border and underline of unselected markers.<br />
+For how to specify the color, [see below](note-1.md#文字色指定の方法).
 
 **対応:** SSP
 

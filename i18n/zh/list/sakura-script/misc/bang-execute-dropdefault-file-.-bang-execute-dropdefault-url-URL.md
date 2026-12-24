@@ -1,19 +1,19 @@
 # `\![execute,dropdefault,file,ファイルパス,ファイルパス...]` `\![execute,dropdefault,url,URL,種別]`
 
-**カテゴリ:** 未分類命令
+**カテゴリ:** 未分类命令
 
-执行由于 ghost 响应拖放事件而未执行的 baseware 默认处理。<br />
-适用于接收拖放内容并说了些什么之后，希望将后续处理交给 baseware 的情况。既可以在响应事件的脚本中使用，也可以在之后执行，例如选择选项之后。
+执行因 ghost 响应拖放事件而未执行的本体默认处理。<br />
+用于接收拖放并说话后，希望将后续处理交给本体的情况。不仅可在响应事件的脚本中执行，也可在选择选项后等时机执行。
 
-- file……执行与未响应[OnFileDrop2](../../shiori-event/file-drop/OnFileDrop2.md)（包括 OnFileDropEx、OnFileDrop 等）时相同的处理。图像会由图像查看器打开，音频和视频会由媒体播放器打开，压缩包会由归档查看器打开。无法由这些程序打开的文件不会进行任何处理（不会通过关联的应用程序打开）。<br />
-  文件路径可以直接传入 OnFileDrop2 的 Reference0（以字节值 1 分隔），也可以用逗号分隔并列出多个路径。路径中含有逗号时，需用 " " 括起来。相对路径以 ghost 文件夹（ghost/master）为基准。<br />
-  由于原本就没有 ghost 未响应目录时的处理，因此如果第一个路径是目录，则不进行任何处理。<br />
-  nar 或 SSF 的安装、壁纸更改（[OnWallpaperChange](../../shiori-event/file-drop/OnWallpaperChange.md)）会在 OnFileDrop2 之前处理，因此此标签不会执行这些操作。
-- url……执行与未响应[OnURLQuery](../../shiori-event/url-drop/OnURLQuery.md)时相同的处理。种类直接传入 OnURLQuery 的 Reference3。<br />
-  种类为 unknown 时不进行任何处理。省略种类时，会根据 Content-Type 和文件内容重新判断（为进行判断会再次通信）。<br />
-  此标签执行的处理与 [`\![execute,install,url]`](bang-execute-install-url-URL.md) 相同，但之后发生的 OnURLDropping 等事件的 scope 编号将是执行此标签的 scope。
+- **file**: 执行与未响应 [OnFileDrop2](../../shiori-event/file-drop/OnFileDrop2.md)（包括 OnFileDropEx、OnFileDrop 等）时相同的处理。图像使用图像查看器打开，音频和视频使用媒体播放器打开，归档文件使用归档查看器打开。以上工具均无法打开的文件不做任何处理（不会使用关联的应用程序打开）。<br />
+  文件路径可以直接传入 OnFileDrop2 的 Reference0（以字节值 1 分隔），也可以用逗号分隔多个路径。路径中包含逗号时，须用 " " 括起来。相对路径以 ghost 文件夹（ghost/master）为基准。<br />
+  由于 ghost 未响应时原本就没有针对目录的处理，因此第一个路径为目录时不做任何处理。<br />
+  nar 和 SSF 的安装、壁纸更换（[OnWallpaperChange](../../shiori-event/file-drop/OnWallpaperChange.md)）在 OnFileDrop2 之前处理，因此此标签不会执行这些操作。
+- **url**: 执行与未响应 [OnURLQuery](../../shiori-event/url-drop/OnURLQuery.md) 时相同的处理。类型直接传入 OnURLQuery 的 Reference3。<br />
+  类型为 unknown 时不做任何处理。省略类型时，根据 Content-Type 和文件内容重新判断（判断时会再次进行通信）。<br />
+  处理与 [`\![execute,install,url]`](bang-execute-install-url-URL.md) 相同，但之后触发的 OnURLDropping 等事件的 scope 编号为执行此标签的 scope 编号。
 
-通过此标签打开图像查看器等时，也会触发 [OnPictureViewerOpen](../../shiori-event/file-drop/OnPictureViewerOpen.md)、[OnMediaPlayerOpen](../../shiori-event/file-drop/OnMediaPlayerOpen.md) 和 [OnArchiveViewerOpen](../../shiori-event/file-drop/OnArchiveViewerOpen.md)。Reference1（scope 编号）将是执行此标签的 scope。
+对于通过此标签打开的图像查看器等，也会触发 [OnPictureViewerOpen](../../shiori-event/file-drop/OnPictureViewerOpen.md)、[OnMediaPlayerOpen](../../shiori-event/file-drop/OnMediaPlayerOpen.md) 和 [OnArchiveViewerOpen](../../shiori-event/file-drop/OnArchiveViewerOpen.md)。Reference1（scope 编号）为执行此标签的 scope 编号。
 
 **対応:** SSP 2.9.10
 

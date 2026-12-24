@@ -2,20 +2,21 @@
 
 **カテゴリ:** balloon、文字指令
 
-將 balloon 切換為下列 ID 所指定的顯示方向。可定義以下 ID。<br />
-以以下位置為基準，套用 [shell 的 descript.txt 中 balloon.offsetx 及 balloon.offsety 的值](../../../descript/shell/descript-txt/sakura.balloon.offsetx.md)、[surfaces.txt 中 balloon.offsetx 及 balloon.offsety 的值](../../../descript/shell-surfaces/surface-brace/sakura.balloon.offsetx.md)。初始值為 none。
+將 balloon 切換至下列 ID 指定的顯示方向。ID 可指定為以下值。<br />
+以以下位置為基準，套用 [shell 的 descript.txt 中 balloon.offsetx 及 balloon.offsety 的值](../../../descript/shell/descript-txt/sakura.balloon.offsetx.md)、[surfaces.txt 中 balloon.offsetx 及 balloon.offsety 的值](../../../descript/shell-surfaces/surface-brace/sakura.balloon.offsetx.md)。<br />
+省略 ID 時，取消此標籤的指定，恢復為 [shell 的 descript.txt 中的 balloon.alignment](../../../descript/shell/descript-txt/sakura.balloon.alignment.md) 等設定。
 
-持續有效直到 ghost 結束。
+有效至 ghost 結束。
 
-- **left**: shell 左上座標與 balloon 右上座標相接。
-- **center**: shell 中央上方座標與 balloon 中央下方座標相接。
+- **left**: balloon 的右上角座標與 shell 的左上角座標相接。
+- **center**: balloon 的下方中央座標與 shell 的上方中央座標相接。
 - **top**: 與 center 相同。
-- **right**: shell 右上座標與 balloon 左上座標相接。
-- **bottom**: shell 中央下方座標與 balloon 中央上方座標相接。
-- **none**: 依座標切換 left 和 right。shell 拖曳移動後，如果 balloon 超出畫面，就會切換方向。
+- **right**: balloon 的左上角座標與 shell 的右上角座標相接。
+- **bottom**: balloon 的上方中央座標與 shell 的下方中央座標相接。
+- **none**: 依座標切換 left 和 right。拖曳移動 shell 後，若 balloon 超出顯示範圍則切換。
 - **上述以外**: 與 none 相同。
 
-也可以讓各方向使用不同的 offset 值。left/right 優先使用 offsetxl/offsetxr，center・top 優先使用 offsetxc，bottom 優先使用 offsetxb（若無則使用 offsetxc）。詳情請參閱 [sakura.balloon.offsetx](../../../descript/shell/descript-txt/sakura.balloon.offsetx.md)。
+也可以依方向使用不同的偏移值。left/right 優先使用 offsetxl/offsetxr，center、top 優先使用 offsetxc，bottom 優先使用 offsetxb（不存在時使用 offsetxc）。詳情請參閱 [sakura.balloon.offsetx](../../../descript/shell/descript-txt/sakura.balloon.offsetx.md)。
 
 **対応:** SSP
 

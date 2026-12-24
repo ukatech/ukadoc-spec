@@ -1,4 +1,6 @@
-# Choice marker commands
+# Choice marker modification commands
+
+Changes apply only within the current script. Unspecified settings follow the balloon's descript.txt settings. Tags with the second and subsequent arguments omitted do nothing.
 
 ## 一覧
 

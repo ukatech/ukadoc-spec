@@ -1,11 +1,11 @@
 # `\![open,communicatebox]`
 
-**カテゴリ:** Open command
+**カテゴリ:** Open commands
 
-Open the CommunicateBox.<br />
-After input is confirmed, [OnCommunicate](../../shiori-event/inputbox/OnCommunicate.md) is triggered. When it is closed, [OnCommunicateInputCancel](../../shiori-event/inputbox/OnCommunicateInputCancel.md) is triggered.<br />
-Only in SSP, default text can be specified after the command (in the form `\![open,communicatebox,テキスト]`).<br />
-Only in SSP, [※options](bang-close-textareabox-ID.note.md) can be specified in the form --option=○○. This is optional.
+Opens the CommunicateBox.<br />
+[OnCommunicate](../../shiori-event/inputbox/OnCommunicate.md) occurs when input is submitted. [OnCommunicateInputCancel](../../shiori-event/inputbox/OnCommunicateInputCancel.md) occurs when it is closed.<br />
+In SSP only, default text can be specified after the command (in the form `\![open,communicatebox,テキスト]`). If omitted, the field is empty. In 2.9.52 and earlier, text specified in this form is not displayed, so use `--text=` instead.<br />
+In SSP only, optional [options](bang-close-textareabox-ID.note.md) can be specified in the form --option=○○.
 
 **対応:** Materia / SSP / CROW / Ninix
 

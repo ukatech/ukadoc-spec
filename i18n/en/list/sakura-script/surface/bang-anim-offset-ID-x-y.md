@@ -2,10 +2,14 @@
 
 **カテゴリ:** Surface command
 
-Offset the position of the surface animation with the specified ID by the specified coordinates.<br />
-Dressup items can also be offset.
+Offsets the position of the surface animation identified by ID by the specified coordinates.<br />
+Dressup elements can also be offset.
 
-This remains in effect until the surface changes (`\s[ID]` is executed).
+This remains in effect until the surface changes (when `\s[ID]` is executed).
+
+- **ID**: The animation number.
+- **x座標**: The number of pixels to offset to the right. Use a negative value for left. The default is 0.
+- **y座標**: The number of pixels to offset downward. Use a negative value for up. The default is 0.
 
 **対応:** SSP
 

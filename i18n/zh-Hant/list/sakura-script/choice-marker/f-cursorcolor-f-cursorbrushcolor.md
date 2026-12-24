@@ -1,9 +1,9 @@
-# `\f[cursorcolor,色指定]`或`\f[cursorbrushcolor,色指定]`
+# `\f[cursorcolor,色指定]` 或 `\f[cursorbrushcolor,色指定]`
 
-**カテゴリ:** 修改選項標記指令
+**カテゴリ:** 選項標記變更指令
 
-修改選取中標記矩形內的顏色。請注意，顏色會受`\f[cursormethod,描画方法]`的效果影響。<br />
-指定方法請參閱[※下方說明](note-1.md#形状指定の方法)。
+變更選取中標記的矩形內部顏色。請注意，顏色會受到 `\f[cursormethod,描画方法]` 的效果影響。<br />
+指定方法請[參見下方](note-1.md#文字色指定の方法)。
 
 **対応:** SSP
 

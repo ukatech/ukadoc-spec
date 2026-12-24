@@ -1,5 +1,7 @@
 # http/rss/ical/websocket オプション
 
+どれも省略できる。`--async=`・`--sync=`をどちらも書かないときは、WebSocketを除き、処理が終わるまでスクリプトの実行が止まり、識別IDは空になる。
+
 - **--accept=Acceptリクエストヘッダの中身 \[2.7.34\]**: 受け取れるContent-Type形式を指定するAcceptヘッダを指定する。
 - **--accept-language=Accept-Languageリクエストヘッダの中身 \[2.7.34\]**: 国際化関連の挙動を制御するためのAccept-Languageヘッダを指定する。
 - **--async=識別ID**: 処理を待たずにSakuraScriptの続きを実行し、処理が完了してからイベントを通知する。<br />
@@ -21,7 +23,8 @@
   \[2.6.37\] より、Content-Typeリクエストヘッダに直接この情報を反映するようになった。
 - **--expand または --expand=日数 \[2.8.90\]**: ical-get/ical-post限定。[※iCal絞り込みオプション](bang-execute-ical-post-URL.note.md)を参照。<br />
   RRULEによる繰り返しを展開し、「発生」1回ごとに1件返す。日数を書いた場合は--to省略時の期間長（既定30日）になる。
-- **--file=ファイル名**: 取得するデータの保存名を指定。\[実行したゴーストのフォルダ\]/ghost/master/var/ファイル名に保存される。
+- **--file=ファイル名**: 取得するデータの保存名を指定。\[実行したゴーストのフォルダ\]/ghost/master/var/ファイル名に保存される。<br />
+  省略時は、URLの最後の`/`より後ろ（`?`や`#`以降は除く）を保存名にする。そこが空なら`index.html`。rss/icalでは一時ファイルになり、varフォルダには残らない。
 - **--from=yyyymmdd \[2.8.90\]**: ical-get/ical-post・rss-get/rss-post \[2.8.92\] 限定。[※iCal絞り込みオプション](bang-execute-ical-post-URL.note.md)・[※RSS絞り込みオプション](bang-execute-rss-post-URL.note.md)を参照。<br />
   返すイベントの期間の開始日。省略時は当日。<br />
   \[2.8.92\] rss-get/rss-postでは返す項目の更新日時の下限（その日の0時から）。省略時は下限なし。
@@ -81,7 +84,7 @@
   種類指定なしで--streamingとした場合は、サーバからのレスポンスのContent-Typeに応じて適切にストリーミング処理を行う。<br />
   受信したデータは[OnExecuteHTTPStreaming](../../shiori-event/other-communication/OnExecuteHTTPStreaming.md)イベント、またはイベントIDがOnではじまる場合はOnHogehogeStreamingのように後ろにStreamingをつけたイベントを通知する。
 - **--sync=識別ID \[2.6.44\]**: SakuraScriptの実行を一旦止めて処理待ちする点を除き、--async指定と同じ挙動となる。
-- **--timeout=秒数**: レスポンスを待つ時間(※ダウンロードに要する時間ではない)を指定する。最大300秒。<br />
+- **--timeout=秒数**: レスポンスを待つ時間(※ダウンロードに要する時間ではない)を指定する。最大300秒。省略時は10秒（WebSocketでは30秒）。<br />
   指定秒数までにレスポンスがなかった場合、SHIORIイベント「OnExecuteHTTPFailure」が通知され、Reference4に「timeout」が入っている。<br />
   whois-get \[2.9.53\] では、接続と、1回の受信ごとの待ち時間になる(省略時は15秒)。
 - **--to=yyyymmdd \[2.8.90\]**: ical-get/ical-post・rss-get/rss-post \[2.8.92\] 限定。[※iCal絞り込みオプション](bang-execute-ical-post-URL.note.md)・[※RSS絞り込みオプション](bang-execute-rss-post-URL.note.md)を参照。<br />

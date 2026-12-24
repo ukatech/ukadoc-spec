@@ -65,6 +65,7 @@ Commandヘッダに指定できる文字列と、responseの「追加データ�
   オプションは以下の通り。<br />
   --event=イベント識別子……イベント識別子を指定すると、レスポンス後に圧縮を続け、終わり次第イベントが起きる。識別子がOnではじまる場合はその識別子のイベントが発生し、それ以外の場合はOnCompressArchiveCompleteまたはOnCompressArchiveFailureが発生する。省略時は処理が完了するまでレスポンスが返らない。<br />
   --password=パスワード……指定したパスワードを使用してAES暗号化ZIPを有効にする。<br />
+  --option=overwrite・--option=append……圧縮先のファイルが既にあるときの動作。[`\![execute,compressarchive]`](../../list/sakura-script/misc/bang-execute-compressarchive.md)と同じ。<br />
   動作後のイベントに関する仕様は[OnCompressArchiveComplete](../../list/shiori-event/other/OnCompressArchiveComplete.md)・[OnCompressArchiveFailure](../../list/shiori-event/other/OnCompressArchiveFailure.md)を参照。<br />
   \[SSP 2.9.25\] SAORI over DirectSSTPからは、[internal_fileのCompressArchive](../saori-ex/internal_file/internal_file.CompressArchive.md)でも呼べる（相対パス指定や`/`区切りも書ける）。<br />
   \[SSP 2.9.33\] パラメータ1がフォルダでない（ファイルのパスなど）ときは、圧縮せずに400で失敗する（`--event=`を付けていれば、失敗のイベント（OnCompressArchiveFailure、または識別子に`Failure`を付けたもの）が`invalid parameter`で起きる）。それ以前は、ファイルのパスを渡すと圧縮に失敗した（`file not found`）。<br />

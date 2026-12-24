@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 176" width="640" height="176" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>タグの中は、コマンド名、順番で決まる引数、名前つきの引数の順に並ぶ</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="174" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <text x="24" y="90" fill="#222" font-size="17" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">\![</text>
+  <rect x="54" y="68" width="77.45" height="32" rx="5" fill="#eef1f5" stroke="#6b7a8f" stroke-width="1.5"/>
+  <text x="92.725" y="90" fill="#333" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">execute</text>
+  <text x="134.45" y="90" fill="#222" font-size="17" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">,</text>
+  <rect x="144.45" y="68" width="114.85" height="32" rx="5" fill="#eef1f5" stroke="#6b7a8f" stroke-width="1.5"/>
+  <text x="201.875" y="90" fill="#333" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">dumpballoon</text>
+  <text x="262.3" y="90" fill="#222" font-size="17" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">,</text>
+  <rect x="272.3" y="68" width="49.4" height="32" rx="5" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="1.5"/>
+  <text x="297" y="90" fill="#1f3a66" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">dump</text>
+  <text x="324.7" y="90" fill="#222" font-size="17" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">,</text>
+  <rect x="334.7" y="68" width="21.35" height="32" rx="5" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="1.5"/>
+  <text x="345.375" y="90" fill="#1f3a66" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">0</text>
+  <text x="359.05" y="90" fill="#222" font-size="17" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">,</text>
+  <rect x="369.05" y="68" width="105.5" height="32" rx="5" fill="#f9d2d2" stroke="#b03a3a" stroke-width="1.5"/>
+  <text x="421.8" y="90" fill="#7a1f1f" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">--prefix=b</text>
+  <text x="477.55" y="90" fill="#222" font-size="17" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">,</text>
+  <rect x="487.55" y="68" width="124.2" height="32" rx="5" fill="#f9d2d2" stroke="#b03a3a" stroke-width="1.5"/>
+  <text x="549.65" y="90" fill="#7a1f1f" font-size="17" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">"--hide=x,y"</text>
+  <text x="614.75" y="90" fill="#222" font-size="17" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">]</text>
+  <line x1="54" y1="116" x2="259.875" y2="116" stroke="#6b7a8f" stroke-width="2"/>
+  <line x1="54" y1="116" x2="54" y2="108" stroke="#6b7a8f" stroke-width="2"/>
+  <line x1="259.875" y1="116" x2="259.875" y2="108" stroke="#6b7a8f" stroke-width="2"/>
+  <text x="156.938" y="138" fill="#6b7a8f" font-size="14" text-anchor="middle" font-weight="bold">コマンド名</text>
+  <text x="156.938" y="158" fill="#333" font-size="12.5" text-anchor="middle">この順に書く</text>
+  <line x1="273" y1="116" x2="356.375" y2="116" stroke="#3a5f9a" stroke-width="2"/>
+  <line x1="273" y1="116" x2="273" y2="108" stroke="#3a5f9a" stroke-width="2"/>
+  <line x1="356.375" y1="116" x2="356.375" y2="108" stroke="#3a5f9a" stroke-width="2"/>
+  <text x="314.687" y="138" fill="#3a5f9a" font-size="14" text-anchor="middle" font-weight="bold">順番で決まる引数</text>
+  <text x="314.687" y="158" fill="#333" font-size="12.5" text-anchor="middle">左から順に読む</text>
+  <line x1="368.8" y1="116" x2="611.65" y2="116" stroke="#b03a3a" stroke-width="2"/>
+  <line x1="368.8" y1="116" x2="368.8" y2="108" stroke="#b03a3a" stroke-width="2"/>
+  <line x1="611.65" y1="116" x2="611.65" y2="108" stroke="#b03a3a" stroke-width="2"/>
+  <text x="490.225" y="138" fill="#b03a3a" font-size="14" text-anchor="middle" font-weight="bold">名前つきの引数（オプション）</text>
+  <text x="490.225" y="158" fill="#333" font-size="12.5" text-anchor="middle">順番は自由。要らないものは書かない</text>
+  <text x="24" y="40" fill="#222" font-size="14" text-anchor="start">区切りは半角の「,」。「,」を含む引数は、全体を「"」で囲む</text>
+</svg>

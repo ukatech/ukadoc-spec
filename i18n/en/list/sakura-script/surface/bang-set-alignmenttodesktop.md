@@ -2,22 +2,22 @@
 
 **カテゴリ:** Surface command
 
-Snap the current scope's surface to the specified side of the desktop. The direction can be specified using one of the following options.
+Attaches the current scope's surface to the desktop in the specified direction. The following directions can be specified.
 
-- **top**: Snap to the top.
-- **bottom**: Snap to the bottom.
-- **left**: Snap to the left.
-- **right**: Snap to the right.
-- **free**: Do not snap.
-- **osuwari,オプション,…**: \[SSP 2.9.33\] Follow another window (the foreground window or a specified window) or the screen rectangle (sit down). Options take the form `--name=value`; available options are `--target=` `--origin=` `--target-origin=` `--x=` `--y=` `--interval=` `--xmove` `--ymove` `--noclip` `--area=` `--side=` `--margin=` `--zorder=`. All options are optional. See [about `\![set,alignmenttodesktop,osuwari]`](bang-set-alignmenttodesktop.note.md).
-- **default**: Restore the ghost's default setting.
+- **top**: Attach to the top.
+- **bottom**: Attach to the bottom.
+- **left**: Attach to the left.
+- **right**: Attach to the right.
+- **free**: No attachment.
+- **osuwari,option,…**: \[SSP 2.9.33\] Follow another window (the foreground window or a specified window) or a screen rectangle (osuwari). Options take the form `--名前=値` and include `--target=` `--origin=` `--target-origin=` `--x=` `--y=` `--interval=` `--xmove` `--ymove` `--noclip` `--area=` `--side=` `--margin=` `--zorder=`. All are optional. For details, see [About `\![set,alignmenttodesktop,osuwari]`](bang-set-alignmenttodesktop.note.md).
+- **default**: Restore the ghost's default setting (such as [seriko.alignmenttodesktop](../../../descript/shell/descript-txt/seriko.alignmenttodesktop.md) in descript.txt).
 
-When snapped to the top or bottom, dragging in the vertical direction is disabled.<br />
-When snapped to the left or right, dragging in the horizontal direction is disabled.
+When attached to the top or bottom, the surface cannot be dragged vertically.<br />
+When attached to the left or right, the surface cannot be dragged horizontally.
 
-Effective until the ghost ends.
+Remains effective until the ghost exits.
 
-※The above also works when written as alignment*on*desktop.
+Note: The above also works when written as alignment*on*desktop.
 
 **対応:** SSP / Ninix
 

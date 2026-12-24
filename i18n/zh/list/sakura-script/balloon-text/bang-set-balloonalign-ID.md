@@ -1,21 +1,22 @@
 # `\![set,balloonalign,ID]`
 
-**カテゴリ:** 气球、文本命令
+**カテゴリ:** balloon、文本命令
 
-将气球切换到下列ID指定的显示方向。ID可按以下方式指定。<br />
-以以下位置为基准，应用[shell的descript.txt中的balloon.offsetx和balloon.offsety值](../../../descript/shell/descript-txt/sakura.balloon.offsetx.md)以及[surfaces.txt中的balloon.offsetx和balloon.offsety值](../../../descript/shell-surfaces/surface-brace/sakura.balloon.offsetx.md)。初始值为none。
+将 balloon 的显示方向切换为下列 ID 指定的方向。ID 可指定为以下值。<br />
+以下列位置为基准，应用 [shell 的 descript.txt 中的 balloon.offsetx 和 balloon.offsety 值](../../../descript/shell/descript-txt/sakura.balloon.offsetx.md)、[surfaces.txt 中的 balloon.offsetx 和 balloon.offsety 值](../../../descript/shell-surfaces/surface-brace/sakura.balloon.offsetx.md)。<br />
+省略 ID 时，取消此标签的指定，恢复为 [shell 的 descript.txt 中的 balloon.alignment](../../../descript/shell/descript-txt/sakura.balloon.alignment.md) 等设置。
 
-在ghost结束前一直有效。
+在 ghost 结束前有效。
 
-- **left**: 气球右上角与shell左上角对齐。
-- **center**: 气球下边中央与shell上边中央对齐。
-- **top**: 与center相同。
-- **right**: 气球左上角与shell右上角对齐。
-- **bottom**: 气球上边中央与shell下边中央对齐。
-- **none**: 根据坐标在left和right之间切换。shell拖动后，如果气球超出可见范围，则切换方向。
-- **上述以外**: 与none相同。
+- **left**: balloon 的右上角与 shell 的左上角相接。
+- **center**: balloon 的底边中点与 shell 的顶边中点相接。
+- **top**: 与 center 相同。
+- **right**: balloon 的左上角与 shell 的右上角相接。
+- **bottom**: balloon 的顶边中点与 shell 的底边中点相接。
+- **none**: 根据坐标切换 left 和 right。拖动 shell 后，如果 balloon 显示不全，则切换方向。
+- **上述以外**: 与 none 相同。
 
-也可以为不同方向使用不同的偏移值。left/right优先使用offsetxl/offsetxr，center・top优先使用offsetxc，bottom优先使用offsetxb（若不存在则使用offsetxc）。详情请参阅[sakura.balloon.offsetx](../../../descript/shell/descript-txt/sakura.balloon.offsetx.md)。
+也可以为各个方向使用不同的偏移值。left/right 优先使用 offsetxl/offsetxr，center、top 优先使用 offsetxc，bottom 优先使用 offsetxb（不存在时使用 offsetxc）。详情参见 [sakura.balloon.offsetx](../../../descript/shell/descript-txt/sakura.balloon.offsetx.md)。
 
 **対応:** SSP
 

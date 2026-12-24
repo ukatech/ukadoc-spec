@@ -2,12 +2,13 @@
 
 **カテゴリ:** Event command
 
-Starts a network update event for the specified update targets.<br />
-ghost, shell, and balloon can be specified. To update multiple targets at once, separate them with "+".<br />
-Setting the update target to all is equivalent to `\![updatebymyself]`.<br />
-When `\![update,ghost+shell+balloon]` is specified, unlike `\![updatebymyself]`, the update is forced regardless of the SSP settings.<br />
-When updating anything other than ghost, if an update is available, SHIORI events such as [OnUpdateOtherReady](../../shiori-event/network-update/OnUpdateOtherReady.md) are sent, along with the event group in which OnUpdate is changed to OnUpdateOther. After all updates are complete, [OnUpdateResult](../../shiori-event/network-update/OnUpdateResult.md) is sent as a summary of the results.<br />
-Options are supported only by SSP. See [Specifying update options](note-1.md#補足).
+Starts a network update event for the specified target.<br />
+ghost, shell, and balloon can be specified; to update multiple targets simultaneously, separate them with "+".<br />
+Specifying all as the target is equivalent to `\![updatebymyself]`.<br />
+Unlike `\![updatebymyself]`, `\![update,ghost+shell+balloon]` forces an update regardless of SSP's settings.<br />
+When updating something other than a ghost, if updates are available, SHIORI events with OnUpdate replaced by OnUpdateOther, such as [OnUpdateOtherReady](../../shiori-event/network-update/OnUpdateOtherReady.md), are sent; after all updates finish, [OnUpdateResult](../../shiori-event/network-update/OnUpdateResult.md) is raised to summarize the results.<br />
+The update target cannot be omitted. If options are omitted, a normal update is performed.<br />
+Options are supported only by SSP. See [Update options](note-1.md#補足).
 
 **対応:** SSP
 

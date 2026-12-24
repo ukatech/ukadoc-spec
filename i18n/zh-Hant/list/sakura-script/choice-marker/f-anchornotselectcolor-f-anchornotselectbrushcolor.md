@@ -1,9 +1,9 @@
-# `\f[anchornotselectcolor,色指定]`或`\f[anchornotselectbrushcolor,色指定]`
+# `\f[anchornotselectcolor,色指定]` 或 `\f[anchornotselectbrushcolor,色指定]`
 
-**カテゴリ:** 選項標記變更命令
+**カテゴリ:** 選項標記變更指令
 
-變更未選取 anchor 矩形內的顏色。請注意，顏色會受 `\f[anchornotselectmethod,描画方法]`的效果影響。<br />
-指定方法請參閱[※下方說明](note-1.md#形状指定の方法)。
+變更未選取錨點的矩形內部顏色。請注意，顏色會受到 `\f[anchornotselectmethod,描画方法]` 的效果影響。<br />
+指定方法請[參見下方](note-1.md#文字色指定の方法)。
 
 **対応:** SSP
 

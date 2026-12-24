@@ -2,8 +2,10 @@
 
 **カテゴリ:** Wait command
 
-Starts the quick section. `\![quicksection,1]` can also be used.<br />
-It is mostly compatible with `\_q`; the difference is that it explicitly starts the section instead of using a switch.
+Starts a quick section. `\![quicksection,1]` can also be used.<br />
+This is largely compatible with `\_q`, but explicitly starts the section instead of toggling it.
+
+Omitting `true` (`\![quicksection]`) has the same effect.
 
 **対応:** SSP / Ninix
 

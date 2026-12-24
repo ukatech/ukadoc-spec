@@ -1,12 +1,14 @@
-# `\_b`\[File path,x,y,[options](note-1.md#_bファイルパスについて),options...\]
+# `\_b`\[file path,x,y,[options](note-1.md#_bファイルパスについて),options...\]
 
 **カテゴリ:** Balloon, text command
 
-Embeds an image at the specified XY coordinates in the balloon.<br />
-\[The running ghost's folder\]/ghost/master is the base folder.<br />
-※A base64-encoded string or a resource in an exe/dll can be specified as an image instead of a file name; [see below](note-1.md#補足).
+Pastes an image at the XY coordinates in the balloon.<br />
+\[Executing ghost's folder\]/ghost/master is the base folder.<br />
+A base64-encoded image or an exe/dll resource can be specified instead of a file name; [see below](note-1.md#補足).
 
 For available options, [see below](note-1.md#_bファイルパスについて).
+
+The meaning of x,y and their default values are the same as for [`\_b[ファイルパス,x,y]`](_b-x-y.md).
 
 **対応:** SSP
 

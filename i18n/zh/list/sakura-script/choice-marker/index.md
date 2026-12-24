@@ -1,4 +1,6 @@
-# 选择项标记更改命令
+# 选项标记更改命令
+
+更改仅在该脚本中有效。未指定的项目遵循 balloon 的 descript.txt 设置。省略第二个及后续参数的标签不执行任何操作。
 
 ## 一覧
 
@@ -27,4 +29,4 @@
 - [`\f[anchorvisitedpencolor,色指定]`](f-anchorvisitedpencolor.md)
 - [`\f[anchorvisitedfontcolor,色指定]`](f-anchorvisitedfontcolor.md)
 - [`\f[anchorvisitedmethod,描画方法]`](f-anchorvisitedmethod.md)
-- [补充](note-1.md)
+- [补充说明](note-1.md)

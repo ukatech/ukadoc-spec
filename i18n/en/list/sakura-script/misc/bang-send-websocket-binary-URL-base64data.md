@@ -1,11 +1,11 @@
 # `\![send,websocket-binary,URL,base64data]`
 
-**カテゴリ:** Unclassified command
+**カテゴリ:** Uncategorized command
 
-Send a binary frame to the connected WebSocket session. The URL identifies the target session. If the session does not exist, the tag is ignored.
+Sends a binary frame to an established WebSocket session. The URL identifies the target session. If the session does not exist, the tag is ignored.
 
-- URL……The same string as the URL used when connecting.
-- base64data……Binary data encoded in Base64.
+- **URL**: The same string as the URL used to connect.
+- **base64data**: Base64-encoded binary data.
 
 **対応:** SSP 2.8.05
 

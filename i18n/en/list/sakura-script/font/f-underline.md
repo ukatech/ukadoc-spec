@@ -1,11 +1,12 @@
 # `\f[underline,パラメータ]`
 
-**カテゴリ:** Text change command
+**カテゴリ:** Text formatting commands
 
-Specify true or 1 for the parameter to draw an underline.<br />
-Specify false or 0 for the parameter to disable it.<br />
+Specify true or 1 as the parameter to enable underlining.<br />
+Specify false or 0 as the parameter to disable it.<br />
 Specify default to restore the balloon's default setting.<br />
-Specifying disable applies the same setting as displaying it as disabled.
+Specify disable to use the same setting as disabled display.<br />
+Specify toggle to invert the current state (disable it if enabled, or enable it if disabled).
 
 **対応:** SSP / Ninix
 

@@ -2,11 +2,11 @@
 
 **カテゴリ:** Event command
 
-Sends a specified event to a plugin after a specified delay in milliseconds.<br />
-Set the repeat argument to 0 to raise the event repeatedly at the specified interval, or to 1 or greater to raise it only once.<br />
-Events with different names can run independently, but repeatedly executing this command for an event with the same name overwrites it.<br />
-To cancel the event, execute Sakura Script with the same event name and a time of 0.<br />
-\[SSP 2.9.35\] The plugin's [UUID](../../propertysystem/property-system/general-property/uuid.md) can also be specified, as with [raiseplugin](bang-raiseplugin-ID-r0-r1-r2.md). The destination is determined each time the event is sent, not when the timer is set.
+Sends the specified event to a plugin after a specified waiting time in milliseconds. Values from 1 to 49 become 50.<br />
+A repeat argument of 0 causes the event to recur at the specified interval; 1 or greater causes it to occur only once.<br />
+Timers for differently named events can run independently, but repeatedly setting a timer for an event with the same name overwrites it.<br />
+The timer can be canceled by executing Sakura Script with the same event name and a time of 0.<br />
+\[SSP 2.9.35\] The plugin's [UUID](../../propertysystem/property-system/general-property/uuid.md) can also be specified, as with [raiseplugin](bang-raiseplugin-ID-r0-r1-r2.md). The recipient is determined each time the event is sent, not when the timer is set.
 
 **対応:** SSP
 

@@ -2,13 +2,13 @@
 
 **カテゴリ:** 未分类命令
 
-启动选择模式。执行后会显示透明区域，拖动鼠标即可指定区域。<br />
-执行后会触发 [OnSelectModeBegin](../../shiori-event/select-region-mode/OnSelectModeBegin.md)。另请参阅 OnSelectModeMouseUp、OnSelectModeMouseDown、OnSelectModeCancel 和 OnSelectModeComplete。<br />
-目前只能指定表示矩形选择模式的 "rect"。省略时的处理方式也与指定 rect 相同。<br />
-可以在模式之后指定选择区域的初始位置。可输入坐标，或输入要设为相同大小的碰撞判定名称。<br />
-在此模式下不会重绘 surface。即使执行 Sakura Script（`\s[ID]`）或 dressup，绘制内容也不会改变，但更改会生效，并在执行 `\![leave,selectmode]` 时显示。
+启动选择模式。执行后透明部分也会显示，可以通过拖动鼠标指定区域。<br />
+执行后会运行 [OnSelectModeBegin](../../shiori-event/select-region-mode/OnSelectModeBegin.md)。另请参见 OnSelectModeMouseUp、OnSelectModeMouseDown、OnSelectModeCancel、OnSelectModeComplete。<br />
+目前只能指定表示矩形选择模式的 "rect"。未指定时也按指定了 rect 处理。<br />
+可在模式参数之后指定选择区域的初始位置。填入坐标或希望设置为相同大小的碰撞判定名称。省略时，以未选择任何区域的状态开始。<br />
+在此模式下，surface 不会重绘。即使执行 Sakura Script（`\s[ID]`）或 dressup，显示也不会改变，但更改已生效，并会在执行 `\![leave,selectmode]` 时绘制。
 
-此模式会持续到 ghost 结束。
+在 ghost 退出前有效。
 
 **対応:** SSP
 

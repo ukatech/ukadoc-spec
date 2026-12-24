@@ -1,14 +1,14 @@
 # `\![enter,selectmode,モード(rect),左,上,右,下]\![enter,selectmode,モード(rect),当たり判定名]\![enter,selectmode,モード(rect)]`
 
-**カテゴリ:** Uncategorized command
+**カテゴリ:** Miscellaneous command
 
-Starts selection mode. When executed, transparent areas are also displayed, and you can specify a region by dragging the mouse.<br />
+Starts selection mode. When executed, transparent areas are also displayed, and a region can be selected by dragging the mouse.<br />
 After execution, [OnSelectModeBegin](../../shiori-event/select-region-mode/OnSelectModeBegin.md) is executed. See also OnSelectModeMouseUp, OnSelectModeMouseDown, OnSelectModeCancel, and OnSelectModeComplete.<br />
-Currently, only "rect", which indicates rectangular selection mode, can be specified. If no mode is specified, it is treated as if rect were specified.<br />
-You can specify the initial selection position after the mode. Enter coordinates or the name of a hit region set to the same size.<br />
-The surface is not redrawn while this mode is active. Even if Sakura Script (`\s[ID]`) or dressup is applied, the display does not change, but the changes are applied and displayed when `\![leave,selectmode]` is executed.
+Currently, only "rect", indicating rectangular selection mode, can be specified. Omitting it has the same effect as specifying rect.<br />
+An initial selection can be specified after the mode. Enter coordinates or the name of a collision region whose size the selection should match. If omitted, nothing is selected initially.<br />
+In this mode, the surface is not redrawn. Sakura Script (`\s[ID]`) and dressup do not change the display, but their changes are applied and drawn when `\![leave,selectmode]` is executed.
 
-This remains active until the ghost ends.
+Remains active until the ghost exits.
 
 **対応:** SSP
 

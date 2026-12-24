@@ -2,8 +2,10 @@
 
 **カテゴリ:** 等待指令
 
-讓 balloon 等待點擊。<br />
-點擊後會重設 scope 為 `\0`，並解除 `\f`（文字裝飾）類 Sakura Script 的效果。由 `\e` 解除的 Sakura Script 則會繼續生效。
+使 balloon 等待點擊。<br />
+點擊後，scope 會重設為 `\0`，`\f`（文字裝飾）類 Sakura Script 的效果也會解除。由 `\e` 解除的 Sakura Script 效果則會持續。
+
+若要在點擊後保留內容，請使用 [`\x[noclear]`](x-noclear.md)。
 
 **対応:** Materia / SSP / CROW / Ninix
 

@@ -2,12 +2,12 @@
 
 **カテゴリ:** 等待命令
 
-等待指定名称的同步对象变为信号状态（在 Windows 上为 Mutex、Semaphore、Event、WaitableTimer（从 2.8.28 起））。<br />
-等待 Mutex 后会释放它，等待 Semaphore 后会释放 1 个资源，获取 Event 和 WaitableTimer 后则不执行其他操作。
+等待指定的命名同步对象(在Windows上为Mutex,Semaphore,Event,WaitableTimer(从2.8.28起))进入有信号状态。<br />
+Mutex在等待后释放，Semaphore在等待后释放1次，Event和WaitableTimer在获取后不做特别操作。
 
 可以指定以下选项。
 
-- 数值或 --timeout=数值……超时时间。省略或设为 0 时无限等待（直到脚本中断）；指定 1 以上的数值时，等待指定的毫秒数。
-- --reset=0 or 1……指定等待后是否释放 mutex 和 semaphore。设为 1 时释放（默认值），设为 0 时不释放。
+- **数值 或 --timeout=数值**: 超时时间。省略或为0时无限等待(直到脚本被中断)，指定1以上的值时等待指定的毫秒数。在2.8.28～2.9.52中，即使指定了超时时间也可能无限等待。
+- **--reset=0 or 1**: 是否在等待结束后立即释放mutex和semaphore。1为释放（默认），0为不释放。
 
 **対応:** SSP

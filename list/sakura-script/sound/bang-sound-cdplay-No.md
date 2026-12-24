@@ -10,5 +10,5 @@
 ## 記述例
 
 ```sakurascript
-\![sound,play,test.wav][実行したゴーストのフォルダ]/ghost/masterフォルダにあるtest.wavを再生する。
+\![sound,cdplay,3]音楽CDの3番目のトラックを再生する。
 ```

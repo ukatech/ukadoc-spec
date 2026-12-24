@@ -2,6 +2,7 @@
 
 ## 一覧
 
+- [Sakura Script 的参数](notes_parameter.md)
 - [Sakura Script 的转义](notes_escape.md)
 - [Sakura Script 的生命周期](notes_lifespan.md)
 - [scope 命令](scope/index.md)

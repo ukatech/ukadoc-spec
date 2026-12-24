@@ -3,6 +3,7 @@
 **カテゴリ:** オープンコマンド
 
 IPアドレス入力InputBoxを開く。<br />
+各桁は初期値で、省略した桁は0。<br />
 Windows上では入力ボックスの制限のため、IPv4アドレスのみ受け入れ可能。<br />
 --option=○○の形で[※オプション](bang-close-textareabox-ID.note.md)指定可能。
 
@@ -18,5 +19,5 @@ Windows上では入力ボックスの制限のため、IPv4アドレスのみ受
 ```
 
 ```sakurascript
-\![open,ipinput,IP入力テスト,--timeout=30000,--text="192,168,0,1"]
+\![open,ipinput,IP入力テスト,--timeout=30000,"--text=192,168,0,1"]
 ```

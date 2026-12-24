@@ -1,9 +1,9 @@
 # `\f[anchorvisitedstyle,形状]`
 
-**カテゴリ:** Choice marker change command
+**カテゴリ:** Choice marker modification command
 
-Change the shape of visited anchors.<br />
-For information on how to specify this, see [※ below](note-1.md#補足).
+Changes the shape of visited anchors.<br />
+For how to specify the shape, see [below](note-1.md#形状指定の方法).
 
 **対応:** SSP
 

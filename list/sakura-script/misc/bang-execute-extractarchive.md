@@ -5,8 +5,8 @@
 ZIPファイルの解凍をする。指定はフルパスで行うことを推奨する。相対パス指定の場合はghost/master/以下の相対パスと解釈される。<br />
 オプションは以下の通り。
 
-- --event=イベント識別子……イベント識別子を指定すると、Sakura Scriptの続きを実行しながら解凍を続け、終わり次第イベントが起きる。識別子がOnではじまる場合はその識別子のイベントが発生し、それ以外の場合はOnExtractArchiveCompleteまたはOnExtractArchiveFailureが発生する。省略時は処理が完了するまでスクリプトの実行は停止する。
-- --password=パスワード……指定したパスワードを使用してパスワード問い合わせなしで展開する。
+- **--event=イベント識別子**: イベント識別子を指定すると、Sakura Scriptの続きを実行しながら解凍を続け、終わり次第イベントが起きる。識別子がOnではじまる場合はその識別子のイベントが発生し、それ以外の場合はOnExtractArchiveCompleteまたはOnExtractArchiveFailureが発生する。省略時は処理が完了するまでスクリプトの実行は停止する。
+- **--password=パスワード**: 指定したパスワードを使用してパスワード問い合わせなしで展開する。省略時はパスワードなしとして扱い、パスワードが必要なZIPでは失敗する。
 
 動作後のイベントに関する仕様は[OnExtractArchiveComplete](../../shiori-event/other/OnExtractArchiveComplete.md)・[OnExtractArchiveFailure](../../shiori-event/other/OnExtractArchiveFailure.md)を参照。<br />
 セキュリティ上の観点から、解凍先は、SSP管理下のフォルダ(ghostフォルダ、balloonフォルダなど「フォルダ」設定で指定した場所)以下への展開に制限される。<br />

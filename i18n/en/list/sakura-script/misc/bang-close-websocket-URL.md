@@ -1,11 +1,11 @@
 # `\![close,websocket,URL]`
 
-**カテゴリ:** Miscellaneous commands
+**カテゴリ:** Miscellaneous command
 
-Send a Close frame and disconnect normally, in accordance with RFC 6455. The connection is closed after receiving the server's response Close frame. After disconnection, [OnExecuteWebSocketClose](../../shiori-event/other-communication/OnExecuteWebSocketClose.md) (Reference2="1000") is raised.
+Sends a Close frame according to RFC 6455 and disconnects normally. The connection is closed after waiting for the server's Close frame response. After disconnection, [OnExecuteWebSocketClose](../../shiori-event/other-communication/OnExecuteWebSocketClose.md) (Reference2="1000") is raised.
 
-- URL……The same string as the URL used when connecting.
-- status_code……If omitted, defaults to 1000 (normal closure). 1001=going away, 1008=policy violation, etc. (RFC 6455 §7.4.1).
+- **URL**: The same string as the URL used to connect.
+- **Status code**: Defaults to 1000 (normal closure). Examples include 1001=going away and 1008=policy violation (RFC 6455 §7.4.1).
 
 **対応:** SSP 2.8.05
 

@@ -1,5 +1,7 @@
 # Text formatting commands
 
+Changes apply only within the script. Unspecified properties use the settings in the balloon's descript.txt. Tags that omit the second and subsequent arguments, such as `\f[bold]`, do nothing, except for `\f[default]` and `\f[disable]`.
+
 ## 一覧
 
 - [`\f[align,寄せる側]`](f-align.md)

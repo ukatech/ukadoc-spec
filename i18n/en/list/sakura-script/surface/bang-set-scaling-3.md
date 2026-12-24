@@ -2,11 +2,12 @@
 
 **カテゴリ:** Surface command
 
-Precisely set the surface's scale factors. The unit is %.<br />
-Options allow you to specify an animation duration and wait for it to complete.
+Changes the surface scale over time.
 
-- --time=milliseconds……Animation duration in milliseconds. If omitted or negative, defaults to 0 (applied immediately). Can also be specified as a positional parameter (for backward compatibility).
-- --wait……Wait for the animation to complete before continuing script execution. If omitted, execution is asynchronous (the next operation starts immediately). SSP 2.7.52 and later.
+- **Horizontal scale**: In percent. Clamped to the range -1000–1000. Required.
+- **Vertical scale**: In percent. Has the same range as the horizontal scale. Defaults to the horizontal scale.
+- **--time=milliseconds**: Duration of the change. If omitted or negative, it is 0 (the change is immediate). For backward compatibility, a number may be supplied as the third argument without `--time=`.
+- **--wait**: Pauses script execution until the change is complete. Takes no value. If omitted, execution continues without waiting. Available in SSP 2.7.52 and later.
 
 **対応:** CROW / SSP 2.7.31
 

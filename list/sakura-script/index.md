@@ -2,6 +2,7 @@
 
 ## 一覧
 
+- [さくらスクリプトの引数](notes_parameter.md)
 - [さくらスクリプトのエスケープ](notes_escape.md)
 - [さくらスクリプトの寿命](notes_lifespan.md)
 - [スコープコマンド](scope/index.md)

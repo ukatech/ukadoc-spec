@@ -2,12 +2,12 @@
 
 **カテゴリ:** 事件命令
 
-与timerraiseplugin相同，唯一区别是即使此通知事件返回了值，也不会反映到SSP中。同样可以指定UUID。
+与 timerraiseplugin 相同，唯一的区别是该通知事件即使返回值，也不会反映到 SSP。同样可以指定 UUID。
 
 **対応:** SSP
 
 ## 記述例
 
 ```sakurascript
-\![notifyplugin,スタンプ帳,OnStampAdd,[実行したゴーストのフォルダ]/ghost/master/stamp.png,マイスタンプ,スタンプを押したよ。よろしくね。]プラグイン「スタンプ帳」の登録イベントをnotifyで呼び出す。プラグイン実行で処理は行われるが、ゴースト側への返答は無視される。
+\![timernotifyplugin,5000,1,スタンプ帳,OnStampAdd,[実行したゴーストのフォルダ]/ghost/master/stamp.png,マイスタンプ,スタンプを押したよ。よろしくね。]プラグイン「スタンプ帳」の登録イベントを、5秒(5000ミリ秒)後にnotifyで呼び出す。プラグイン実行で処理は行われるが、ゴースト側への返答は無視される。
 ```

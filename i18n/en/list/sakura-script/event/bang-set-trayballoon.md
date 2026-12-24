@@ -3,22 +3,22 @@
 **カテゴリ:** Event command
 
 Displays a balloon from the tray icon.<br />
-OnTrayBalloonClick is raised when the balloon is dismissed by clicking it.<br />
-OnTrayBalloonTimeout is raised when it times out or is closed using the close button.<br />
-The following options can be specified.
+OnTrayBalloonClick occurs when the balloon is dismissed by clicking it.<br />
+OnTrayBalloonTimeout occurs when it times out or is closed with the close button.<br />
+The available options are listed below.
 
-On Windows 10 and later, if file association settings are set to "Shortcuts only" or higher (excluding kiosk mode and read-only mode; setting changes take effect from the next startup), a toast notification is shown instead of a balloon and remains in the notification center. In this case, it is not displayed by the tray icon. If the conditions are not met or displaying the toast fails, it is shown as a balloon as before.<br />
-For toast notifications, OnTrayBalloonClick is raised when clicked, and OnTrayBalloonTimeout is raised when closed using the close button or when it times out and moves to the notification center. No event is raised if it is clicked after moving to the notification center.\[2.9.14\]
+On Windows 10 and later, if the file association setting is "shortcuts only" or higher, excluding kiosk mode and read-only mode, a toast notification is displayed instead of a balloon and remains in the notification center. Changes to the setting take effect on the next launch. In this case, nothing is displayed at the tray icon. If the conditions are not met or display fails, a balloon is displayed as before.<br />
+For toast notifications, OnTrayBalloonClick occurs when clicked, and OnTrayBalloonTimeout occurs when closed with the close button or moved to the notification center after timing out. Clicking the notification after it has moved to the notification center does not trigger an event.\[2.9.14\]
 
-- **--text=テキスト**: Text to display in the balloon; specify multiple values for multiple lines. (Required)
-- **--title=タイトル**: Balloon title.
-- **--icon=アイコン設定名**: Icon setting to use for the balloon.<br />
-  In toast notifications, the icon is displayed to the left of the message.\[2.9.14\]
+- **--text=text**: The string to display in the balloon. Specify multiple times for multiple lines. (Required)
+- **--title=title**: The balloon title. Defaults to the ghost's name.
+- **--icon=icon setting name**: The icon to display in the balloon. One of `info`, `error`, `warning`, or `none` below. Defaults to the ghost's icon.<br />
+  In toast notifications, the icon appears to the left of the body text.\[2.9.14\]
 - **info**: Information icon
 - **error**: Error icon
 - **warning**: Warning icon
 - **none**: None
-- **--timeout=秒数**: Balloon display duration (in seconds). Only values from 10 to 30 seconds can be specified. Ignored on Windows 7 and later. Also ignored for toast notifications.\[2.9.14\]
+- **--timeout=seconds**: Balloon display duration in seconds. Only values from 10 to 30 seconds are allowed. Defaults to 30. Ignored on Windows 7 and later. Also ignored for toast notifications.\[2.9.14\]
 
 **対応:** SSP
 

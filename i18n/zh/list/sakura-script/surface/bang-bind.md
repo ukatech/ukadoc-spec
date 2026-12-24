@@ -1,12 +1,14 @@
 # `\![bind,カテゴリ名,パーツ名,数値]`
 
-**カテゴリ:** 表面命令
+**カテゴリ:** surface 命令
 
-穿上或脱下dressup部件。<br />
-数值部分为1时穿上，为0时脱下。<br />
-部件名留空时，按类别执行操作。<br />
-数值栏留空或省略时，会像操作菜单一样切换ON/OFF。<br />
-脚本执行后，会通知SHIORI事件OnDressupChanged，随后通知SHIORI事件OnNotifyDressupInfo。
+穿上或脱下 dressup 部件。
+
+- **类别名**: dressup 的类别。不可省略。
+- **部件名**: 类别中的部件。留空时，该类别的所有部件均为操作对象。留空时也需要分隔符 `,`。
+- **数值**: 1 表示穿上，0 表示脱下。留空或省略时，与菜单操作一样，反转当前状态（已穿上则脱下，已脱下则穿上）。
+
+脚本执行后，先通知 SHIORI 事件 OnDressupChanged，然后通知 SHIORI 事件 OnNotifyDressupInfo。
 
 **対応:** SSP / Ninix
 

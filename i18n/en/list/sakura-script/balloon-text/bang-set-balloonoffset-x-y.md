@@ -2,8 +2,11 @@
 
 **カテゴリ:** Balloon, text command
 
-Changes the balloon offset to the specified XY coordinates. The coordinates set by the user by dragging the balloon are added to this value to determine the balloon's display position.<br />
-Normally, specifying a number overrides the default offset value in descript.txt. Prefixing the number with @ instead specifies coordinates relative to the offset values in descript.txt or surfaces.txt.
+Changes the balloon's offset to the specified XY coordinates. The position set by the user by dragging the balloon is added to these values to determine the balloon's display position.<br />
+Normally, specifying numeric values overrides the default offset values in descript.txt. Prefixing them with @ instead specifies coordinates relative to the offset values in descript.txt or surfaces.txt.
+
+- **x**: If omitted, cancels the settings made by this tag, including y, and restores the values from descript.txt or surfaces.txt.
+- **y**: Defaults to `@0` (leaving the value from descript.txt or surfaces.txt unchanged).
 
 **対応:** SSP / Ninix
 

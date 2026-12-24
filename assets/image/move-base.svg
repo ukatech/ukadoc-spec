@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="Meiryo, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="15">
+  <title>基準の4つの指定。青い丸が、--base-offset=を省略したときの原点（基準の左上）</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#444"/></marker>
+  </defs>
+  <rect x="1" y="1" width="718" height="518" rx="10" fill="#ffffff" stroke="#c8c8c8" stroke-width="2"/>
+  <rect x="20" y="20" width="330" height="230" rx="6" fill="#fafbfc" stroke="#c8c8c8" stroke-width="1.5"/>
+  <text x="34" y="46" fill="#222" font-size="14" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">--base=screen（省略時）</text>
+  <text x="34" y="238" fill="#333" font-size="13" text-anchor="start">いまいるモニタの作業領域</text>
+  <rect x="40" y="72" width="130" height="90" rx="0" fill="#eef1f5" stroke="#6b7a8f" stroke-width="2"/>
+  <rect x="40" y="162" width="130" height="9" rx="0" fill="#d5d8dd" stroke="#6b7a8f" stroke-width="1"/>
+  <rect x="190" y="72" width="150" height="90" rx="0" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <rect x="190" y="162" width="150" height="9" rx="0" fill="#d5d8dd" stroke="#6b7a8f" stroke-width="1"/>
+  <rect x="270" y="108" width="34" height="54" rx="0" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2" fill-opacity="0.55"/>
+  <circle cx="287" cy="118.04" r="6.8" fill="#b03a3a" fill-opacity="0.35"/>
+  <path d="M287 125.92 L296.52 162 L277.48 162 Z" fill="#b03a3a" fill-opacity="0.35"/>
+  <circle cx="190" cy="72" r="7" fill="#3a5f9a" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="105" y="122" fill="#333" font-size="13" text-anchor="middle">メイン</text>
+  <rect x="370" y="20" width="330" height="230" rx="6" fill="#fafbfc" stroke="#c8c8c8" stroke-width="1.5"/>
+  <text x="384" y="46" fill="#222" font-size="14" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">--base=primaryscreen</text>
+  <text x="384" y="238" fill="#333" font-size="13" text-anchor="start">メインモニタの作業領域</text>
+  <rect x="390" y="72" width="130" height="90" rx="0" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2"/>
+  <rect x="390" y="162" width="130" height="9" rx="0" fill="#d5d8dd" stroke="#6b7a8f" stroke-width="1"/>
+  <rect x="540" y="72" width="150" height="90" rx="0" fill="#eef1f5" stroke="#6b7a8f" stroke-width="2"/>
+  <rect x="540" y="162" width="150" height="9" rx="0" fill="#d5d8dd" stroke="#6b7a8f" stroke-width="1"/>
+  <rect x="620" y="108" width="34" height="54" rx="0" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2" fill-opacity="0.55"/>
+  <circle cx="637" cy="118.04" r="6.8" fill="#b03a3a" fill-opacity="0.35"/>
+  <path d="M637 125.92 L646.52 162 L627.48 162 Z" fill="#b03a3a" fill-opacity="0.35"/>
+  <circle cx="390" cy="72" r="7" fill="#3a5f9a" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="455" y="122" fill="#1f3a66" font-size="13" text-anchor="middle">メイン</text>
+  <rect x="20" y="270" width="330" height="230" rx="6" fill="#fafbfc" stroke="#c8c8c8" stroke-width="1.5"/>
+  <text x="34" y="296" fill="#222" font-size="14" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">--base=0</text>
+  <text x="34" y="488" fill="#333" font-size="13" text-anchor="start">番号で指定したキャラクター（例は本体側）</text>
+  <rect x="80" y="330" width="64" height="104" rx="0" fill="#dbe7f7" stroke="#3a5f9a" stroke-width="2" fill-opacity="0.55"/>
+  <circle cx="112" cy="349.04" r="12.8" fill="#3a5f9a" fill-opacity="0.35"/>
+  <path d="M112 363.92 L129.92 434 L94.08 434 Z" fill="#3a5f9a" fill-opacity="0.35"/>
+  <rect x="230" y="330" width="64" height="104" rx="0" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2" fill-opacity="0.55"/>
+  <circle cx="262" cy="349.04" r="12.8" fill="#b03a3a" fill-opacity="0.35"/>
+  <path d="M262 363.92 L279.92 434 L244.08 434 Z" fill="#b03a3a" fill-opacity="0.35"/>
+  <circle cx="80" cy="330" r="7" fill="#3a5f9a" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="112" y="452" fill="#1f3a66" font-size="13" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">\0</text>
+  <text x="262" y="452" fill="#7a1f1f" font-size="13" text-anchor="middle" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace">\1（動かす）</text>
+  <rect x="370" y="270" width="330" height="230" rx="6" fill="#fafbfc" stroke="#c8c8c8" stroke-width="1.5"/>
+  <text x="384" y="296" fill="#222" font-size="14" text-anchor="start" font-family="Consolas, Menlo, 'Courier New', Meiryo, monospace" font-weight="bold">--base=me</text>
+  <text x="384" y="488" fill="#333" font-size="13" text-anchor="start">動かすキャラクター自身のいまの位置</text>
+  <rect x="430" y="330" width="64" height="104" rx="0" fill="#ffffff" stroke="#b03a3a" stroke-width="2" stroke-dasharray="5 4" fill-opacity="0.55"/>
+  <circle cx="462" cy="349.04" r="12.8" fill="#b03a3a" fill-opacity="0.35"/>
+  <path d="M462 363.92 L479.92 434 L444.08 434 Z" fill="#b03a3a" fill-opacity="0.35"/>
+  <rect x="580" y="330" width="64" height="104" rx="0" fill="#f9d2d2" stroke="#b03a3a" stroke-width="2" fill-opacity="0.55"/>
+  <circle cx="612" cy="349.04" r="12.8" fill="#b03a3a" fill-opacity="0.35"/>
+  <path d="M612 363.92 L629.92 434 L594.08 434 Z" fill="#b03a3a" fill-opacity="0.35"/>
+  <line x1="430" y1="330" x2="572" y2="330" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <circle cx="430" cy="330" r="7" fill="#3a5f9a" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="462" y="452" fill="#7a1f1f" font-size="13" text-anchor="middle">いまの位置</text>
+  <text x="612" y="452" fill="#7a1f1f" font-size="13" text-anchor="middle">移動後</text>
+</svg>

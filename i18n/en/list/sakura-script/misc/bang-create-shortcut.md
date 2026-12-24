@@ -1,8 +1,8 @@
 # `\![create,shortcut]`
 
-**カテゴリ:** Miscellaneous commands
+**カテゴリ:** Miscellaneous command
 
-Create a desktop shortcut for launching the running ghost.<br />
-Use `\![create,shortcut,startup]` to create it in the Startup folder instead.
+Creates a shortcut for launching the running ghost. If the location is omitted, the shortcut is created on the desktop.<br />
+`\![create,shortcut,startup]` creates it in the startup folder instead.
 
 **対応:** SSP 2.5.86

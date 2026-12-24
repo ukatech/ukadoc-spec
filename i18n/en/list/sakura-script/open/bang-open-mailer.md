@@ -2,8 +2,8 @@
 
 **カテゴリ:** Open command
 
-Opens the mailer configured in the baseware.<br />
-This is specified under "External Applications -> Mailer Settings" in the baseware's owner draw menu settings.
+Creates an email addressed to the recipient specified in the parameter using the mailer configured in the baseware. If omitted, launches the mailer without specifying a recipient.<br />
+The mailer is specified under "External applications -\> Mailer settings" in the baseware settings of the owner draw menu.
 
 **対応:** Materia / SSP
 

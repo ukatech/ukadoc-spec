@@ -2,12 +2,14 @@
 
 **カテゴリ:** Text formatting command
 
-Sets text to right-aligned (`\f[align,right]`), centered (`\f[align,center]`), or left-aligned (`\f[align,left]`).<br />
-This setting remains in effect until an "intentional line break" such as `\n` or `\_l` occurs.<br />
-If this command is run while text or other content is being added, it also moves text already added on the same line.<br />
-When the `\_l` tag is encountered, alignment returns to left.<br />
-If centered alignment is set with the `\f[align]` tag after moving with the `\_l` tag, centering is performed as if the text had been indented by the `\_l` tag's X coordinate.<br />
+Sets text alignment to right (`\f[align,right]`), center (`\f[align,center]`), or left (`\f[align,left]`).<br />
+This setting applies until the next "intentional line break", such as `\n` or `\_l`.<br />
+If this command is executed while text or other content is being added, text already added on the same line is also moved.<br />
+The alignment returns to left when an `\_l` tag is encountered.<br />
+If center alignment is set with `\f[align]` after moving with `\_l`, the text is centered as if indented by the X coordinate of the `\_l` tag.<br />
 In vertical writing mode, left means top-aligned, right means bottom-aligned, and center means vertically centered.
+
+Text is left-aligned when this tag is not used.
 
 **対応:** SSP 2.5.31
 

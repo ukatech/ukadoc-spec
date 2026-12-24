@@ -2,12 +2,11 @@
 
 **カテゴリ:** Surface command
 
-Set the transparency of the current scope's surface to a value from 0 to 100. 0 is fully transparent, and 100 is opaque. Values above 100 are clamped to 100. Negative values redraw the surface without changing its value.<br />
-Options allow you to specify an animation duration and wait for it to complete.<br />
-Effective until the ghost ends.
+Changes the opacity of the surface in the current scope. Effective until the ghost exits.
 
-- --time=milliseconds……Animation duration in milliseconds. If omitted or negative, defaults to 0 (applied immediately). Can also be specified as a positional parameter (for backward compatibility).
-- --wait……Wait for the animation to complete before continuing script execution. If omitted, execution is asynchronous (the next operation starts immediately). SSP 2.7.52 and later.
+- **Value**: 0–100. 0 is fully transparent and 100 is opaque. Values above 100 are treated as 100. A negative value redraws the surface without changing its opacity. Required.
+- **--time=milliseconds**: Duration of the change. If omitted or negative, it is 0 (the change is immediate). For backward compatibility, a number may be supplied as the second argument without `--time=`.
+- **--wait**: Pauses script execution until the change is complete. Takes no value. If omitted, execution continues without waiting. Available in SSP 2.7.52 and later.
 
 **対応:** SSP
 

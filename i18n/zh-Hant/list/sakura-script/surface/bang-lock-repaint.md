@@ -2,9 +2,9 @@
 
 **カテゴリ:** surface 指令
 
-停止重繪，直到呼叫 `\![unlock,repaint]` 為止。<br />
-此停止處理會在指令碼結束時自動解除。<br />
-但指定為 `\![lock,repaint,manual]` 時，會持續停止，直到明確解除鎖定為止 \[2.5.16\]
+停止重新繪製，直到呼叫 `\![unlock,repaint]` 為止。<br />
+省略 `manual` 時，停止狀態會在指令碼結尾自動解除。<br />
+指定 `\![lock,repaint,manual]` 時，會保持停止狀態，直到明確執行 unlock 為止。\[2.5.16\]
 
 **対応:** Materia / SSP / Ninix
 

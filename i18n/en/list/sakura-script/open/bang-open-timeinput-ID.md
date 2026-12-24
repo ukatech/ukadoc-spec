@@ -2,13 +2,13 @@
 
 **カテゴリ:** Open command
 
-Open a time-input InputBox.<br />
-時,分,秒 are the initial values, using 24-hour time.<br />
-The input value is placed in Reference1 of OnUserInput as a comma-separated “hour,minute,second” string.<br />
-Options can be specified in the form --option=○○ via [※options](bang-close-textareabox-ID.note.md).
+Opens a time input InputBox.<br />
+The hour, minute, and second are initial values in 24-hour format. If omitted, they default to the current time. If only trailing fields are omitted, they default to their current values.<br />
+The input value is placed in Reference1 of OnUserInput as a comma-separated "hour,minute,second".<br />
+[Options](bang-close-textareabox-ID.note.md) can be specified in the form --option=○○.
 
 <br />
-Other behavior is the same as [inputbox](bang-open-inputbox-ID.md).
+Otherwise, it behaves the same as [inputbox](bang-open-inputbox-ID.md).
 
 **対応:** SSP
 
@@ -19,5 +19,5 @@ Other behavior is the same as [inputbox](bang-open-inputbox-ID.md).
 ```
 
 ```sakurascript
-\![open,timeinput,時間入力テスト,--timeout=30000,--text="23,45,12"] 上記と同じ(新オプション指定)
+\![open,timeinput,時間入力テスト,--timeout=30000,"--text=23,45,12"] 上記と同じ(新オプション指定)
 ```

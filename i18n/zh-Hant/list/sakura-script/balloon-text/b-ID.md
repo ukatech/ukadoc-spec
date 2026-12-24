@@ -1,12 +1,12 @@
 # `\b[ID番号]`
 
-**カテゴリ:** 氣球、文字指令
+**カテゴリ:** balloon、文字指令
 
-將目前 scope 側的氣球切換為指定 ID 的氣球。<br />
-奇數保留給顯示在角色右側的氣球使用，因此只能使用 ID 0 或偶數。<br />
-使用 `\b[-1]` 可隱藏氣球。
+將目前 scope 的 balloon 變更為指定 ID 編號的 balloon。<br />
+奇數保留給顯示在角色右側的 balloon，因此只能使用 ID 0 或偶數。<br />
+使用 `\b[-1]` 隱藏 balloon。
 
-從 SSP 2.6.34 起，若寫成 `\b[ID1,--fallback=ID2,--fallback=ID3]`，則 ID1 不存在時會改用 ID2，若 ID2 也不存在則改用 ID3。
+自 SSP 2.6.34 起，若寫成 `\b[ID1,--fallback=ID2,--fallback=ID3]`，則 ID1 不存在時使用 ID2，ID2 也不存在時使用 ID3。省略 `--fallback` 或所有 ID 均不存在時，balloon 不會變更。
 
 **対応:** Materia / SSP / CROW / Ninix
 

@@ -2,10 +2,12 @@
 
 **カテゴリ:** Balloon, text command
 
-Paste an image at the balloon's XY coordinates. The image is displayed underneath the text.<br />
-Display the image without making the color of the top-left pixel transparent.<br />
-The base folder is \[folder of the ghost that executed this\]/ghost/master.<br />
-※Base64-encoded data or an exe/dll resource can be specified as the image instead of a filename; [see below](note-1.md#補足).
+Pastes an image at the XY coordinates in the balloon. The image appears below the text.<br />
+Displays the image without making the top-left color transparent.<br />
+\[Executing ghost's folder\]/ghost/master is the base folder.<br />
+A base64-encoded image or an exe/dll resource can be specified instead of a file name; [see below](note-1.md#補足).
+
+The meaning of x,y and their default values are the same as for [`\_b[ファイルパス,x,y]`](_b-x-y.md).
 
 **対応:** SSP
 

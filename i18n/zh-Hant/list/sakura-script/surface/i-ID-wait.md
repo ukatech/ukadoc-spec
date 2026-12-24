@@ -2,8 +2,10 @@
 
 **カテゴリ:** surface 指令
 
-等待 ID 編號的 surface 動畫期間顯示。<br />
-可使用 surfaces.txt 的 animation\*.name 所定義的字串代替 ID。
+顯示指定 ID 編號的 surface 動畫，並等待其完成。<br />
+可以使用 surfaces.txt 的 animation\*.name 定義的字串取代 ID。
+
+省略 `wait` 時與 [`\i[ID番号]`](i-ID.md) 相同，不會等待，直接繼續執行。
 
 **対応:** SSP
 

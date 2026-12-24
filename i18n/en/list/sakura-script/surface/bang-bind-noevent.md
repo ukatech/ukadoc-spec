@@ -2,6 +2,8 @@
 
 **カテゴリ:** Surface command
 
-Like `\![bind]`, this operates dressup parts, but does not trigger an event.
+Controls dressup parts like `\![bind]`, but does not trigger events.
+
+The arguments and behavior when omitted are the same as for [`\![bind]`](bang-bind.md).
 
 **対応:** SSP 2.8.23

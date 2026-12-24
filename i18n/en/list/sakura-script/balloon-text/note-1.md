@@ -2,45 +2,45 @@
 
 ## About `\_b[ファイルパス,...]`
 
-Paths may be absolute or relative to the SHIORI module itself.
+The path can be absolute or relative to the SHIORI module.
 
-Note: SSP only; environment variables can also be used in paths such as file names.
+Note: SSP only. Environment variables can also be used in paths such as file names.
 
 - **When using base64**: Example: "data:image/png;base64,iV～II"
-- **When using exe/dll resources**: Example: D:\\hogehoge.exe,20
-- **When using exe/dll resources (specifying a resource ID)**: Example: D:\\hogehoge.exe,-10
+- **When using an exe/dll resource**: Example: D:\\hogehoge.exe,20
+- **When using an exe/dll resource (specifying a resource ID)**: Example: D:\\hogehoge.exe,-10
 
 ## Options for `\_b[ファイルパス,...]`
 
-Options that can be specified for both `\_b[ファイルパス,x,y,オプション,オプション...]` and `\_b[ファイルパス,inline,オプション,オプション...]`.
+These options can be specified with both `\_b[ファイルパス,x,y,オプション,オプション...]` and `\_b[ファイルパス,inline,オプション,オプション...]`. All are optional. By default, the entire image is displayed at its original size, using the top-left pixel's color as the transparent color.
 
-- **--option=opaque**: Display the image without making the top-left color transparent.
-- **--option=use_self_alpha**: Display PNG images with an alpha channel as transparent.
-- **--clipping=左 上 右 下**: Crop and display a rectangular portion of the image.<br />
-  Specify the crop area as numeric values for left, top, right, and bottom.
-- **--scaling=横 縦**: Scale the image to the specified size.<br />
-  If a number is followed by %, it is treated as a percentage of the original image (after cropping with --clipping); if no unit is specified or it is followed by px, it is treated as a number of pixels.<br />
-  If a number is negative, the image is flipped horizontally or vertically and displayed at the size of its absolute value.<br />
-  If 0 is specified for either the width or height, the image is scaled to fit the non-zero dimension while preserving the original aspect ratio. (If the original image is 300x200, 150 0 produces the same result as 150x100.)\[SSP 2.8.82～\]<br />
-  The size must be in the range of 1–4096px.<br />
+- **--option=opaque**: Displays the image without making the top-left color transparent.
+- **--option=use_self_alpha**: Displays a PNG with an alpha channel using transparency.
+- **--clipping=left top right bottom**: Crops and displays a rectangular portion of the image.<br />
+  Specify the crop area numerically as left, top, right, and bottom. If omitted, the entire image is used.
+- **--scaling=width height**: Scales and displays the image at the specified size.<br />
+  Values followed by % are treated as percentages of the original image (after cropping with --clipping); values with no suffix or followed by px are treated as pixel counts.<br />
+  A negative value flips the image horizontally or vertically at the size given by its absolute value.<br />
+  If either width or height is 0, the image is scaled to the nonzero dimension while preserving its aspect ratio. (For a 300x200 image, 150 0 produces the same result as 150x100.) \[SSP 2.8.82～\]<br />
+  The allowed size is limited to the range 1～4096px.<br />
   \[SSP 2.8.73～\]
-- **--scaling=サイズ 基準辺**: Scale and display the image while preserving its original aspect ratio, so that the specified size is applied to the reference edge. The size must be given in pixels; % cannot be used.<br />
+- **--scaling=size reference-edge**: Scales and displays the image so that the reference edge has the specified size, preserving the original aspect ratio. The size must be in pixels; % cannot be used.<br />
   Specify long (longer edge) or short (shorter edge) as the reference edge.<br />
-  Adding max to the end of the reference edge scales down only (images smaller than the specified size are not enlarged); adding min scales up only (images larger than the specified size are not reduced).<br />
-  If long or short is omitted and only max or min is specified, long is used.<br />
-  If the size is negative, the image is flipped both horizontally and vertically and displayed at the size of its absolute value.<br />
-  The size must be in the range of 1–4096px.<br />
-  Example: --scaling=300 long makes an original image of 400x300 into 300x225.<br />
-  Example: --scaling=300 longmax scales the image down to 300px only if its longer edge exceeds 300px.<br />
+  Append max to the reference edge to scale down only (images smaller than the specified size are not enlarged), or min to scale up only (images larger than the specified size are not reduced).<br />
+  If only max or min is specified without long or short, it is treated as long.<br />
+  A negative size flips the image both horizontally and vertically at the size given by its absolute value.<br />
+  The allowed size is limited to the range 1～4096px.<br />
+  Example: --scaling=300 long changes a 400x300 image to 300x225.<br />
+  Example: --scaling=300 longmax reduces the longer edge to 300px only if it exceeds 300px.<br />
   \[SSP 2.8.82～\]
-- **--option=fixed**: Keep the image stationary when scrolling.<br />
-  Effective only when x,y are specified. It has no effect with inline, since the image is placed within the line.
-- **--option=background**: Composite the image with the balloon's transparency taking precedence over the image's transparency.\[Standard behavior when unspecified\]<br />
-  When x,y are specified, the image is displayed behind the text. This option lets you use the image as a background for text.
-- **--option=foreground**: Composite the image with the image's transparency taking precedence over the balloon's transparency.\[SSP 2.6.54～\]<br />
-  When x,y are specified, the image is displayed in front of the text.
-- **--source=値**: Specify which item to use for rendering from an image or file with multiple rendering candidates.<br />
-  For multipage TIFFs, specify the zero-based page number; for icons in DLL/EXE files, specify the zero-based resource number;<br />
-  for PSD files and others, specify the layer name.<br />
-  To specify a layer inside a layer group, write the group name separated by :: (nested groups are supported).<br />
+- **--option=fixed**: Keeps the image stationary when scrolling.<br />
+  Effective only when x,y is specified. It has no effect with inline because the image is placed within the line.
+- **--option=background**: Composites the image using the balloon's transparency in preference to the image's transparency. \[Default behavior when unspecified\]<br />
+  When x,y is specified, the image is displayed behind the text. This option allows the image to be used as a text background.
+- **--option=foreground**: Composites the image using the image's transparency in preference to the balloon's transparency. \[SSP 2.6.54～\]<br />
+  When x,y is specified, the image is displayed in front of the text.
+- **--source=value**: Selects the item to render from an image or file with multiple rendering candidates. By default, uses the number written at the end of the file path, such as `,20` (or no selection if none is written).<br />
+  For a multipage TIFF, specify a zero-based page number; for an icon in a DLL/EXE, specify a zero-based resource number;<br />
+  for a PSD or similar file, specify a layer name.<br />
+  To specify a layer in a layer group, write the group name separated by :: (nested groups are supported).<br />
   \[SSP 2.8.41～\]

@@ -3,8 +3,8 @@
 **カテゴリ:** Event command
 
 Starts a network update check event.<br />
-The user can also initiate this from the right-click menu or Ghost Explorer.<br />
-Options are supported only by SSP. See [Specifying update options](note-1.md#補足).
+The user can also do this from the right-click menu or the ghost explorer.<br />
+If options are omitted, a normal update is performed. Options are supported only by SSP. See [Update options](note-1.md#補足).
 
 **対応:** Materia / SSP / CROW / Ninix
 

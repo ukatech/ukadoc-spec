@@ -3,7 +3,7 @@
 **カテゴリ:** Text formatting command
 
 Changes the anchor text color.<br />
-For details on how to specify the color, see [the note below](../choice-marker/note-1.md#形状指定の方法).
+See [below](../choice-marker/note-1.md#文字色指定の方法) for how to specify it.
 
 **対応:** SSP
 

@@ -2,6 +2,6 @@
 
 **カテゴリ:** Open command
 
-Open the archive viewer. If (file name) is specified, that file is displayed automatically (optional).
+Opens the archive viewer. If (filename) is specified, the file is displayed automatically. If omitted, only the viewer is displayed without opening a file.
 
 **対応:** SSP 2.8.66

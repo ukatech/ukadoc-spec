@@ -2,11 +2,13 @@
 
 **カテゴリ:** surface 指令
 
-穿上或脫下 dressup 零件。<br />
-數值部分為 1 時穿上，為 0 時脫下。<br />
-零件名稱留空時，會以類別為單位執行操作。<br />
-數值欄留空或省略時，會像操作選單一樣切換 ON/OFF。<br />
-執行指令後會通知 SHIORI 事件 OnDressupChanged，接著通知 SHIORI 事件 OnNotifyDressupInfo。
+穿上或脫下 dressup 部件。
+
+- **類別名稱**: dressup 的類別。不可省略。
+- **部件名稱**: 類別中的部件。留空時，對類別中的所有部件生效。留空時仍需保留分隔用的 `,`。
+- **數值**: 1 為穿上，0 為脫下。留空或省略時，如同操作選單一樣反轉目前狀態（已穿上則脫下，已脫下則穿上）。
+
+指令碼執行後，會通知 SHIORI 事件 OnDressupChanged，接著通知 SHIORI 事件 OnNotifyDressupInfo。
 
 **対応:** SSP / Ninix
 

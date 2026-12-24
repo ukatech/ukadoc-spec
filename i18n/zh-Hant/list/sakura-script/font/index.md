@@ -1,5 +1,7 @@
 # 文字變更指令
 
+變更僅在該腳本內有效。未指定的項目會依照 balloon 的 descript.txt 設定。像 `\f[bold]` 這樣省略第二個以後引數的標籤，除了 `\f[default]` 和 `\f[disable]` 以外，都不會產生任何效果。
+
 ## 一覧
 
 - [`\f[align,寄せる側]`](f-align.md)

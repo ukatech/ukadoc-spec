@@ -2,7 +2,7 @@
 
 **カテゴリ:** 開啟指令
 
-開啟 headline sensor 瀏覽器。
+開啟 headline sensor 總管。
 
 **対応:** Materia / SSP / CROW
 

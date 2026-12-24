@@ -2,9 +2,10 @@
 
 **カテゴリ:** Open command
 
-Opens an IP address input box.<br />
-On Windows, only IPv4 addresses can be accepted due to input box limitations.<br />
-Options can be specified in the form --option=○○ [※options](bang-close-textareabox-ID.note.md).
+Opens an InputBox for entering an IP address.<br />
+Each component is an initial value; omitted components default to 0.<br />
+On Windows, only IPv4 addresses are accepted due to input box limitations.<br />
+[Options](bang-close-textareabox-ID.note.md) can be specified in the form --option=○○.
 
 <br />
 Other behavior is the same as [inputbox](bang-open-inputbox-ID.md).
@@ -18,5 +19,5 @@ Other behavior is the same as [inputbox](bang-open-inputbox-ID.md).
 ```
 
 ```sakurascript
-\![open,ipinput,IP入力テスト,--timeout=30000,--text="192,168,0,1"]
+\![open,ipinput,IP入力テスト,--timeout=30000,"--text=192,168,0,1"]
 ```

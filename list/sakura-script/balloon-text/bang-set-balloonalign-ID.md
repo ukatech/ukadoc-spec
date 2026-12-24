@@ -3,7 +3,8 @@
 **カテゴリ:** バルーン、テキストコマンド
 
 バルーンを下記IDの表示方向へ切り替える。IDは以下の方法が定義可能である。<br />
-下記の位置を基準に、[シェルのdescript.txtのballoon.offsetx及びballoon.offsetyの値](../../../descript/shell/descript-txt/sakura.balloon.offsetx.md)、[surfaces.txtのballoon.offsetx及びballoon.offsetyの値](../../../descript/shell-surfaces/surface-brace/sakura.balloon.offsetx.md)が反映される。初期値none。
+下記の位置を基準に、[シェルのdescript.txtのballoon.offsetx及びballoon.offsetyの値](../../../descript/shell/descript-txt/sakura.balloon.offsetx.md)、[surfaces.txtのballoon.offsetx及びballoon.offsetyの値](../../../descript/shell-surfaces/surface-brace/sakura.balloon.offsetx.md)が反映される。<br />
+IDの省略時は、このタグでの指定を取り消し、[シェルのdescript.txtのballoon.alignment](../../../descript/shell/descript-txt/sakura.balloon.alignment.md)などの設定に戻す。
 
 ゴースト終了まで有効。
 

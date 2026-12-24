@@ -6,7 +6,7 @@
 該当シェルがなかった場合は無視される。<br />
 変更後SHIORIイベント[OnShellChanged](../../shiori-event/boot-close-change/OnShellChanged.md)が通知される。
 
-シェル名をlastinstalledにすると最後にインストールしたゴーストに切り替え。ただしSSPを一度終了した場合は無効。<br />
+シェル名をlastinstalledにすると最後にインストールしたシェルに切り替え。ただしSSPを一度終了した場合は無効。<br />
 シェル名をrandomにするとランダムに切り替え。
 
 \[SSP 2.9.35\] シェル名の代わりに、シェルの[UUID](../../propertysystem/property-system/general-property/uuid.md)も指定できる。

@@ -2,12 +2,12 @@
 
 **カテゴリ:** Wait command
 
-Waits until the specified named synchronization object (Mutex, Semaphore, Event, or WaitableTimer (since 2.8.28) on Windows) is signaled.<br />
-A Mutex is released after waiting; a Semaphore is released once after waiting; an Event or WaitableTimer is left unchanged after being acquired.
+Waits until the named synchronization object (Mutex, Semaphore, Event, or WaitableTimer on Windows; WaitableTimer is supported from 2.8.28) becomes signaled.<br />
+A Mutex is released after the wait, a Semaphore is released once after the wait, and no further action is taken on an Event or WaitableTimer after it is acquired.
 
 The following options can be specified.
 
-- Number or --timeout=number……Timeout duration. If omitted or set to 0, waits indefinitely (until the script is interrupted); if set to 1 or greater, waits for the specified number of milliseconds.
-- --reset=0 or 1……Whether to release the mutex and semaphore immediately after waiting. 1 releases them (default); 0 does not release them.
+- **number or --timeout=number**: Timeout. If omitted or 0, waits indefinitely (until a script break); a value of 1 or greater specifies the wait time in milliseconds. In 2.8.28～2.9.52, the wait may be indefinite even if a timeout is specified.
+- **--reset=0 or 1**: Whether to release a mutex or semaphore immediately after the wait. 1 releases it (default); 0 does not.
 
 **対応:** SSP

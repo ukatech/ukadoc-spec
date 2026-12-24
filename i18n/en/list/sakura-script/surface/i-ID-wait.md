@@ -2,8 +2,10 @@
 
 **カテゴリ:** Surface command
 
-Display the surface animation with the specified ID, waiting for it to finish.<br />
+Displays the surface animation with the specified ID and waits for it to finish.<br />
 A string defined by animation\*.name in surfaces.txt can be used instead of the ID.
+
+If `wait` is omitted, this behaves like [`\i[ID番号]`](i-ID.md) and continues without waiting.
 
 **対応:** SSP
 

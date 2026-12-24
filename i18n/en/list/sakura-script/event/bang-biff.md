@@ -2,11 +2,11 @@
 
 **カテゴリ:** Event command
 
-Starts a mail-check event.<br />
-Using `\![biff,アカウント名]` runs a mail check for a specific account name.<br />
-The account name is provided by [configuredbiffname](../../shiori-event/notify/configuredbiffname.md).
+Starts a mail check event. If the account name is omitted, all accounts are checked.<br />
+Use `\![biff,アカウント名]` to check mail for a specific account.<br />
+Account names are reported by [configuredbiffname](../../shiori-event/notify/configuredbiffname.md).
 
-**対応:** Materia / SSP (account name supported in 2.5) / CROW
+**対応:** Materia / SSP (name specification 2.5) / CROW
 
 ## 記述例
 

@@ -10,7 +10,7 @@
 - **right**: 右部に吸着。
 - **free**: 吸着なし。
 - **osuwari,オプション,…**: \[SSP 2.9.33\] 他のウインドウ（前面のウインドウ・指定したウインドウ）や画面の矩形に追尾する（お座り）。オプションは`--名前=値`の形で、`--target=` `--origin=` `--target-origin=` `--x=` `--y=` `--interval=` `--xmove` `--ymove` `--noclip` `--area=` `--side=` `--margin=` `--zorder=`がある。すべて省略できる。詳しくは[`\![set,alignmenttodesktop,osuwari]`について](bang-set-alignmenttodesktop.note.md)。
-- **default**: ゴーストのデフォルト設定に戻す。
+- **default**: ゴーストのデフォルト設定（descript.txtの[seriko.alignmenttodesktop](../../../descript/shell/descript-txt/seriko.alignmenttodesktop.md)など）に戻す。
 
 上または下に吸着した場合、上下方向へのドラッグ移動ができなくなる。<br />
 左または右に吸着した場合、左右方向へのドラッグ移動ができなくなる。

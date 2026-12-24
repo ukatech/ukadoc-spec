@@ -1,9 +1,9 @@
 # `\f[shadowcolor,色指定]`
 
-**カテゴリ:** Text formatting commands
+**カテゴリ:** Text formatting command
 
-Change the text shadow color.<br />
-For the specification method, see [※below](../choice-marker/note-1.md#形状指定の方法).
+Changes the text shadow color.<br />
+See [below](../choice-marker/note-1.md#文字色指定の方法) for how to specify it.
 
 **対応:** SSP
 

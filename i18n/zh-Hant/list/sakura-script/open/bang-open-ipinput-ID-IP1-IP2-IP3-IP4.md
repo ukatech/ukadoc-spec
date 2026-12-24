@@ -2,12 +2,13 @@
 
 **カテゴリ:** 開啟指令
 
-開啟 IP 位址輸入用的 InputBox。<br />
-在 Windows 上，由於輸入框的限制，只能接受 IPv4 位址。<br />
-可使用 --option=○○ 的格式指定[※選項](bang-close-textareabox-ID.note.md)。
+開啟 IP 位址輸入 InputBox。<br />
+各段為初始值，省略的段為0。<br />
+在 Windows 上，受輸入框限制，僅接受 IPv4 位址。<br />
+可使用 --option=○○ 的形式指定[※選項](bang-close-textareabox-ID.note.md)。
 
 <br />
-其他行為與[inputbox](bang-open-inputbox-ID.md)相同。
+其他行為與 [inputbox](bang-open-inputbox-ID.md) 相同。
 
 **対応:** SSP
 
@@ -18,5 +19,5 @@
 ```
 
 ```sakurascript
-\![open,ipinput,IP入力テスト,--timeout=30000,--text="192,168,0,1"]
+\![open,ipinput,IP入力テスト,--timeout=30000,"--text=192,168,0,1"]
 ```

@@ -2,13 +2,11 @@
 
 **カテゴリ:** Surface command
 
-Change the surface's scale factor.
-
-Change the surface's scale factor. The unit is %.<br />
-The scale factor is relative to the user-configured scale, which is treated as 100%.<br />
+Changes the surface scale to the same value horizontally and vertically, in percent.<br />
+The scale is relative to the user-configured scale, which is treated as 100%.<br />
 Negative values are allowed; -100 flips the surface along the corresponding axis.
 
-Effective until the ghost ends.
+Effective until the ghost exits.
 
 **対応:** SSP / CROW
 

@@ -2,8 +2,8 @@
 
 **カテゴリ:** Balloon, text command
 
-Clears the specified number of lines on the current scope, starting from the cursor position in the balloon.<br />
-Text divided by `\_l[x,y]`, `\n`, `\n[half]`, or `\n[パーセント]` is treated as “lines.” However, divisions that contain no text, such as `\n\n` or divisions made by anything other than `\_l[x,y]`, are not treated as lines.<br />
+Clears the specified number of lines from the balloon's cursor position in the current scope. The number defaults to 1.<br />
+A "line" is a segment of talk separated by `\_l[x,y]`, `\n`, `\n[half]`, or `\n[パーセント]`. However, empty segments separated by anything other than `\_l[x,y]`, such as those in `\n\n`, are not considered lines.<br />
 As with `\c[char,数値]`, the order of appearance in the script is used.
 
 **対応:** SSP

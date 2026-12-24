@@ -1,29 +1,31 @@
 # `\![execute,schedule-add,オプション,オプション,オプション...]`
 
-**カテゴリ:** Unclassified command
+**カテゴリ:** Uncategorized command
 
-Register one event in the ghost calendar. Registered events appear in the SSP calendar and, like the user's events, are included in today's events and in [OnSchedule5MinutesToGo](../../shiori-event/calendar/OnSchedule5MinutesToGo.md).<br />
-The ghost calendar is stored in a separate file (data/schedule/ghost/schedule.ics) from the user's events and the schedule sensor, and is shared by all ghosts. Events registered by other ghosts can also be overwritten or deleted.<br />
-Users can view these events in the calendar but cannot edit them. They can be deleted all at once from the calendar menu: “Delete All” → “Ghost-registered events”.<br />
-The result is reported through [OnExecuteScheduleComplete](../../shiori-event/other-communication/OnExecuteScheduleComplete.md), and failures through [OnExecuteScheduleFailure](../../shiori-event/other-communication/OnExecuteScheduleFailure.md). This command cannot be run from scripts sent externally, such as via SSTP.
+Registers one event in the schedule for ghosts. The registered event appears in the SSP calendar and, like user events, is included in today's events and can trigger [OnSchedule5MinutesToGo](../../shiori-event/calendar/OnSchedule5MinutesToGo.md).<br />
+The schedule for ghosts is stored in a separate file (data/schedule/ghost/schedule.ics) from user events and schedule sensors, and is shared by all ghosts. Events registered by other ghosts can also be overwritten or deleted.<br />
+Users can view events on the calendar but cannot edit them. They can delete them all using the calendar menu: "Delete all" → "Events registered by ghosts".<br />
+The result is reported by [OnExecuteScheduleComplete](../../shiori-event/other-communication/OnExecuteScheduleComplete.md), or [OnExecuteScheduleFailure](../../shiori-event/other-communication/OnExecuteScheduleFailure.md) on failure. It cannot be executed by scripts sent externally, such as via SSTP.
 
-Options (--summary and --start are required)<br />
---summary=title : Event title (SUMMARY).<br />
---start=date/time : Start date and time. yyyymmdd specifies an all-day event; yyyymmddThhmm or yyyymmddThhmmss specifies a time (local time). The - and : separators are ignored.<br />
---end=date/time : End date and time. The format is the same as for --start. If omitted, the event lasts for one day, starting on the start date.<br />
---uid=UID : Event identifier. Only single-byte alphanumeric characters and symbols, with no spaces, are allowed. Replaces any event with the same UID. If omitted, SSP assigns one and returns it through OnExecuteScheduleComplete.<br />
---description=description : DESCRIPTION.<br />
---location=location : LOCATION.<br />
---url=URL : URL.<br />
---categories=categories : CATEGORIES. Separate multiple values with commas (they are saved as-is as the value of iCal CATEGORIES).<br />
---status=status : STATUS (CONFIRMED / TENTATIVE / CANCELLED).<br />
---type=type : Event type. Included in Reference0 of [OnSchedule5MinutesToGo](../../shiori-event/calendar/OnSchedule5MinutesToGo.md) and other events.<br />
---rrule=rule : Recurrence rule (the value portion of RRULE; for example, FREQ=WEEKLY;BYDAY=MO).<br />
---exdate=date : Date to exclude from the recurrence (yyyymmdd). Separate multiple dates with commas.<br />
---notify=minutes : How many minutes in advance to notify. If omitted, SSP settings are used.<br />
---script=script : Sakura Script to attach to the event. It runs when notifying the user and when reading the event.<br />
---event=event ID : If an ID starting with On is specified, the result event uses that ID as its name (on failure, Failure is appended to the ID).<br />
-When specifying values that contain commas (such as --rrule, --exdate, and --categories), enclose the entire argument in " ".
+The options are as follows. `--summary=` and `--start=` are required.
+
+- **--summary=title**: The event title (SUMMARY).
+- **--start=date and time**: The start date and time. yyyymmdd specifies an all-day event; yyyymmddThhmm or yyyymmddThhmmss specifies an event with a time (local time). The separators - and : are ignored.
+- **--end=date and time**: The end date and time. The format is the same as --start. If omitted, the event lasts only for the start date.
+- **--uid=UID**: The event identifier. Only single-byte alphanumeric characters and symbols without whitespace are allowed. If an event with the same UID exists, it is replaced. If omitted, SSP assigns one and returns it in OnExecuteScheduleComplete.
+- **--description=description**: DESCRIPTION. None if omitted.
+- **--location=location**: LOCATION. None if omitted.
+- **--url=URL**: URL. None if omitted.
+- **--categories=categories**: CATEGORIES. Separate multiple values with commas (saved as-is as the iCal CATEGORIES value). None if omitted.
+- **--status=status**: STATUS (CONFIRMED / TENTATIVE / CANCELLED). None if omitted.
+- **--type=type**: The event type. Passed in Reference0 of events such as [OnSchedule5MinutesToGo](../../shiori-event/calendar/OnSchedule5MinutesToGo.md). None if omitted.
+- **--rrule=rule**: Recurrence rule (the value portion of RRULE, e.g. FREQ=WEEKLY;BYDAY=MO). None if omitted.
+- **--exdate=date**: Dates to exclude from recurrence (yyyymmdd). Separate multiple dates with commas. None if omitted.
+- **--notify=minutes**: How many minutes in advance to notify. If omitted, uses the SSP setting.
+- **--script=script**: Sakura Script attached to the event. Executed when notification occurs and when the event is read. None if omitted.
+- **--event=event ID**: If an ID beginning with On is specified, the result event uses that ID as its name (on failure, the name is the ID followed by Failure). If omitted, events such as [OnExecuteScheduleComplete](../../shiori-event/other-communication/OnExecuteScheduleComplete.md) occur.
+
+When specifying a value containing commas (such as --rrule, --exdate, or --categories), enclose the entire argument in " ".
 
 **対応:** SSP 2.8.91
 

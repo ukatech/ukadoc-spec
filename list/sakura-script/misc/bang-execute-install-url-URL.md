@@ -8,11 +8,11 @@
 
 種別は省略可能。省略した場合はContent-Typeとファイルの中身から自動判別される。
 
-- nar……narファイルとしてインストールする
-- feed……[ヘッドラインセンサ](../../../descript/install/install-txt/type.md)(RSSFeed)として登録する
-- homeurl……そのURLをhomeurlとみなしてネットワーク更新を実行する
-- ical……iCal(.ics)を購読する[スケジュールセンサ](../../../descript/install/install-txt/type.md)として登録する。カレンダー用フォルダ内にdescript.txtが自動生成され、以後カレンダーの表示や[OnScheduleTodayNotify](../../shiori-event/calendar/OnScheduleTodayNotify.md)の対象になる
-- ssf……SSFファイルとして取得し、トークを再生する
+- **nar**: narファイルとしてインストールする
+- **feed**: [ヘッドラインセンサ](../../../descript/install/install-txt/type.md)(RSSFeed)として登録する
+- **homeurl**: そのURLをhomeurlとみなしてネットワーク更新を実行する
+- **ical**: iCal(.ics)を購読する[スケジュールセンサ](../../../descript/install/install-txt/type.md)として登録する。カレンダー用フォルダ内にdescript.txtが自動生成され、以後カレンダーの表示や[OnScheduleTodayNotify](../../shiori-event/calendar/OnScheduleTodayNotify.md)の対象になる
+- **ssf**: SSFファイルとして取得し、トークを再生する
 
 **対応:** SSP
 

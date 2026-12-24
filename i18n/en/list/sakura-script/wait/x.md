@@ -2,8 +2,10 @@
 
 **カテゴリ:** Wait command
 
-Waits for a balloon click.<br />
-After the click, the scope is reset to `\0`, and the effects of Sakura Script commands in the `\f` (text decoration) family are also cleared. Sakura Script commands that are cleared by `\e` continue to apply.
+Makes the balloon wait for a click.<br />
+After the click, the scope resets to `\0`, and the effects of `\f` (text formatting) Sakura Script commands are cleared. Sakura Script effects cleared by `\e` remain active.
+
+To retain the contents after the click, use [`\x[noclear]`](x-noclear.md).
 
 **対応:** Materia / SSP / CROW / Ninix
 

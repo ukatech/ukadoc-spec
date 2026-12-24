@@ -1,4 +1,6 @@
-# 修改選項標記指令
+# 選項標記變更指令
+
+變更僅在該腳本中有效。未指定的項目會依照 balloon 的 descript.txt 設定。省略第二個及後續引數的標籤不會執行任何動作。
 
 ## 一覧
 
@@ -27,4 +29,4 @@
 - [`\f[anchorvisitedpencolor,色指定]`](f-anchorvisitedpencolor.md)
 - [`\f[anchorvisitedfontcolor,色指定]`](f-anchorvisitedfontcolor.md)
 - [`\f[anchorvisitedmethod,描画方法]`](f-anchorvisitedmethod.md)
-- [補充](note-1.md)
+- [補充說明](note-1.md)
