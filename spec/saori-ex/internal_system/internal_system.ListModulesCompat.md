@@ -15,9 +15,9 @@
 ```
 Argument0: ListModulesCompat
 
-→ Result: houchi,clipcopy,textcopy,saori_ip,saori_cpuid,mciaudio,mciaudior,dsaudio,cpuusage,httpc,string,hanayu,osuwari
+→ Result: houchi,freeze,clipcopy,textcopy,saori_ip,saori_cpuid,mciaudio,mciaudior,dsaudio,cpuusage,httpc,string,hanayu,osuwari,bln
 → Value0: houchi
-→ Value1: clipcopy
+→ Value1: freeze
 …
 ```
 

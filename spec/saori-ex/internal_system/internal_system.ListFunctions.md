@@ -6,7 +6,7 @@
 
 - 内蔵モジュール（`internal_`で始まる名前）は、関数名を正規の綴り（大文字小文字）で返す。
 - \[SSP 2.9.40\] [互換モジュール](../compat.md)は、`Argument0`に渡せる命令名を返す（`string`なら`match`、`replace`、`trim`など）。綴りは小文字で、受け付ける命令の有無を調べるためのものである。引数の数や意味は返さず、[Describe](internal_system.Describe.md)も使えない。<br />
-  `Argument0`が命令名でない互換モジュール（`houchi` `clipcopy` `textcopy` `saori_cpuid` `httpc`）は、返す名前がないので、結果が空の204になる。
+  `Argument0`が命令名でない互換モジュール（`houchi` `freeze` `clipcopy` `textcopy` `saori_cpuid` `httpc`）は、返す名前がないので、結果が空の204になる。
 - 登録のない名前は400（`unknown module`）。
 
 SSP 2.9.39以前は、互換モジュールの名前を渡すと400（`unknown module`）だった。
